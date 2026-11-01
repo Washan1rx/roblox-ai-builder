@@ -126,7 +126,7 @@ const client = new Client({name:'hypercar-builder',version:'1.0.0'});
 try {
   await client.connect(new StdioClientTransport({
     command:'cmd.exe',
-    args:['/c','cd /d "%LOCALAPPDATA%\\Roblox" && .\\mcp.bat'],
+    args:['/c','mcp.bat'],
     cwd:join(process.env.LOCALAPPDATA,'Roblox'),
     stderr:'inherit'
   }));
