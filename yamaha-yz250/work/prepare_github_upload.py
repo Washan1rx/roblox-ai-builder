@@ -62,4 +62,10 @@ shutil.copy2(root/'outputs/YZ250_REALISM_09/CREDITS_AND_SOURCE.txt',target/'CRED
 
 Указание авторства и разрешения исходной модели сохранено в [CREDITS_AND_SOURCE.txt](CREDITS_AND_SOURCE.txt). Ссылки на фотографии и схемы находятся в `REFERENCES.json` соответствующих версий. Права на сторонние фотографии, модели и товарные знаки принадлежат их владельцам; наличие файлов в этом репозитории не создаёт новой общей лицензии на них.
 ''',encoding='utf-8')
+latest_file=root/'outputs/YZ250_CHAT_CONTROL/latest_result.json'
+if latest_file.exists():
+ latest=json.loads(latest_file.read_text(encoding='utf-8'));current=pathlib.Path(latest['blend']);relative=current.relative_to(root).as_posix();version=latest.get('version',9)
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ readme=readme.replace('outputs/YZ250_REALISM_09',current.parent.relative_to(root).as_posix()).replace('YZ250_SUPERMOTO_REALISM_09',current.stem).replace('YZ250_09_ALL_SIDES',f'YZ250_{version}_ALL_SIDES').replace('версия 09',f'версия {version}').replace('Версия 09',f'Версия {version}')
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

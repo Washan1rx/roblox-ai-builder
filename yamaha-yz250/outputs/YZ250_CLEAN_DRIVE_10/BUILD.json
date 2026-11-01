@@ -1,0 +1,50 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_REALISM_09\\YZ250_SUPERMOTO_REALISM_09.blend",
+  "source_sha256": "402227d462383dfa7dfbf21bf6911afa2656e72fce14b0ab65131efe3156de6a",
+  "removed_objects": [
+    "R09_Chain_guide_0_head",
+    "R09_Chain_guide_0_washer",
+    "R09_Chain_guide_1_head",
+    "R09_Chain_guide_1_washer",
+    "R09_CHAIN_GUIDE_BOTTOM",
+    "R09_CHAIN_GUIDE_INNER",
+    "R09_CHAIN_GUIDE_OUTER",
+    "R09_GRIP_LOCKWIRE_-1_0",
+    "R09_GRIP_LOCKWIRE_-1_1",
+    "R09_GRIP_LOCKWIRE_1_0",
+    "R09_GRIP_LOCKWIRE_1_1",
+    "R09_RADIATOR_CHANNELS_-1",
+    "R09_RADIATOR_CHANNELS_1",
+    "R09_RADIATOR_FIN_ROWS_-1",
+    "R09_RADIATOR_FIN_ROWS_1",
+    "R09_Radiator_top_-1_0_head",
+    "R09_Radiator_top_-1_0_washer",
+    "R09_Radiator_top_-1_1_head",
+    "R09_Radiator_top_-1_1_washer",
+    "R09_Radiator_top_1_0_head",
+    "R09_Radiator_top_1_0_washer",
+    "R09_Radiator_top_1_1_head",
+    "R09_Radiator_top_1_1_washer"
+  ],
+  "pruned_swingarm_components_vertices": [
+    16,
+    16,
+    24
+  ],
+  "removed_old_vent_components": [
+    32
+  ],
+  "sprocket": {
+    "teeth": 44,
+    "center": [
+      0.04688199982047081,
+      0.07900000363588333,
+      0.2874630093574524
+    ],
+    "pitch_radius_m": 0.11126423998761754,
+    "tip_radius_m": 0.1145,
+    "thickness_m": 0.0045,
+    "note": "44T visual supermoto fit to existing chain contour, not claimed stock gearing"
+  },
+  "pad": "Renthal P275 official design rectified from source photo"
+}

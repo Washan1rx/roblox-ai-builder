@@ -592,8 +592,8 @@
     },
     {
       "path": "outputs/YZ250_CHAT_CONTROL/latest_result.json",
-      "bytes": 992,
-      "sha256": "38aa2521a6ecb42d509297915ca224a8145e598d717369912d4b4927efc27c67"
+      "bytes": 884,
+      "sha256": "cfeaaaa033b5f97f597220c0440f223ddf21e78c07923cd3669f78a0dd7866df"
     },
     {
       "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/_blender_worker.py",
@@ -769,6 +769,131 @@
       "path": "outputs/YZ250_CHAT_CONTROL.py",
       "bytes": 6892,
       "sha256": "b668ae5b406b4317458b80816d79ed6ae7c846d4f4f7006e7628674a356c1f4e"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/01_RIGHT.png",
+      "bytes": 789706,
+      "sha256": "9b655eae2a62aeca24f9d4e2fe08ec9dd8c4f703422464210c9d8793e5d263af"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/02_FRONT_RIGHT.png",
+      "bytes": 874500,
+      "sha256": "4e6bdeebc6bf9250181b2f3e80564fcea746bd0a67a741ade72675fb9eafcf11"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/03_FRONT.png",
+      "bytes": 447806,
+      "sha256": "715d7245e77ac31f4548237a265fe5406cde46de350423ae23d27aee95a4a484"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/04_FRONT_LEFT.png",
+      "bytes": 866528,
+      "sha256": "2d372175fa500561f92410ee6e23bbb9040deff0a444754f9fb016d547ab5fd7"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/05_LEFT.png",
+      "bytes": 786443,
+      "sha256": "dfa087a2c975ef034660859bd888116474587cbc2151ab171834d5f58114683b"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/06_REAR_LEFT.png",
+      "bytes": 870844,
+      "sha256": "da9f967200ba7d591d854ebd406f35e69a9f154ff930c34890dece4304c9de1d"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/07_REAR.png",
+      "bytes": 516209,
+      "sha256": "7625e76ea8f58225b8974d3a871f53ae0c0f87addf01b44564c5fffc0602b6f2"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/08_REAR_RIGHT.png",
+      "bytes": 892994,
+      "sha256": "6751f9d5c1967998198b1ae4eef80767a5b5a2bfee43a382b24a29b05fc64e25"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES/09_TOP.png",
+      "bytes": 732802,
+      "sha256": "c168cf2e3376ca889f99b92eedfb06c05af1f494faa78503193fde83e503375a"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/BUILD.json",
+      "bytes": 1581,
+      "sha256": "e5600cc1473227e12925a3c146058e1b7c1de47bb3bdd43cc041b2f77d2eba20"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/CHAIN_DRIVE.png",
+      "bytes": 1678468,
+      "sha256": "00cf06470c69a45e66776b0690d76e1f24ad2979c38d4210d031420f7267946e"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/CREDITS_AND_SOURCE.txt",
+      "bytes": 776,
+      "sha256": "a6b3a8fe2bbecc5b2c20513b9eaefe6655328f47f883e25bd756d828d22b45d8"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/FBX_ROUNDTRIP.json",
+      "bytes": 246,
+      "sha256": "30cefc744f99a03a75a2421cb64b1187c744733ea8658a42781b241f1237508f"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/LEFT.png",
+      "bytes": 768959,
+      "sha256": "9ede8be4cafd6d6ec858823b29fe361f2166ebf356f691b4cd3b0910f7a666cb"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/PREVIEW.png",
+      "bytes": 745633,
+      "sha256": "f459a3d5ce7427614ab50f97a19050092a624143944e9e9c51bc2ee26c64cd34"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/REFERENCES.json",
+      "bytes": 925,
+      "sha256": "81d9a9c2cd1d1dfcc45ab33ca42d9f3cf1aa1a840af21734b278c9e7277178d9"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/RENT_HAL_PAD.png",
+      "bytes": 996913,
+      "sha256": "0b0c6a35c3458b2ca1766adfd156cba2faf935db366485afdad5914b0d44d7bb"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/textures/RENTHAL_P275_OFFICIAL_REFERENCE.jpg",
+      "bytes": 146141,
+      "sha256": "9d1dfa498cb6453f2b7d0ed55de79fe54b2424f9192033364a7dbc799e73557b"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/TOP_CLEAN.png",
+      "bytes": 1422963,
+      "sha256": "9d688fbc6a51d97967ff81c516d362a23127d31f95674e252121649695fbdb26"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/VERIFIED.json",
+      "bytes": 884,
+      "sha256": "cfeaaaa033b5f97f597220c0440f223ddf21e78c07923cd3669f78a0dd7866df"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/YZ250_10_ALL_SIDES.zip",
+      "bytes": 6761239,
+      "sha256": "8162fe9ad90147eaf473383366ef688c183adbcf603aebd282b3f7dff6ee173d"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/YZ250_SUPERMOTO_CLEAN_DRIVE_10.blend",
+      "bytes": 27773618,
+      "sha256": "b863388cbf2383eb175cc8554833ba5dcee1773f553b92c40a9d05049ac1f9c6"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/YZ250_SUPERMOTO_CLEAN_DRIVE_10.blend1",
+      "bytes": 30725828,
+      "sha256": "1ba8e1dbd193dfd1fe7316a2de9c12041433fa95f4d22930c9a8085c463d9ccc"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/YZ250_SUPERMOTO_CLEAN_DRIVE_10.fbx",
+      "bytes": 14050284,
+      "sha256": "8ddc3fcb127c052153068992179cd83dd895878843866dc8bb018be731486108"
+    },
+    {
+      "path": "outputs/YZ250_CLEAN_DRIVE_10/ПРОЧТИ.md",
+      "bytes": 2235,
+      "sha256": "44a321eefed3f7cd3e2c0766973a1a05e1e3cfb670ff9b19b1efc1968dfa238a"
     },
     {
       "path": "outputs/YZ250_DETAIL_05/CONTROLS_CLOSEUP.png",
@@ -1586,6 +1711,16 @@
       "sha256": "01fe5f3b60ab70d83d2512bbb3da77c0d269a011d86fce1f139c13c53bbad22b"
     },
     {
+      "path": "work/audit10.json",
+      "bytes": 2892,
+      "sha256": "164e9204f5698b78677b0c43d0862ad12d03b25fa6698a480cfd48744aa9a179"
+    },
+    {
+      "path": "work/audit_cleanup10.py",
+      "bytes": 1067,
+      "sha256": "10ca57c69fff6bb9df7dbb3c20d00e35c0323ff2a2b1097a2f5b418b0eab12f1"
+    },
+    {
       "path": "work/audit_realism09.py",
       "bytes": 1125,
       "sha256": "3b6bb42ea06555563fc41969e79ac3b5089ed4e4283e0275468ed2e0f3b3e060"
@@ -1684,6 +1819,11 @@
       "path": "work/check_wheel_gaps.py",
       "bytes": 473,
       "sha256": "267355545e19382a79f468ae7a717867f3a7f72f488bc2068ada4c563560805e"
+    },
+    {
+      "path": "work/cleanup_and_drive10.py",
+      "bytes": 10711,
+      "sha256": "055183d3bf99e3c175f44ef5bedb306b91f419c175ffc51c0797ff79c5be2d39"
     },
     {
       "path": "work/collect_360.py",
@@ -1801,6 +1941,11 @@
       "sha256": "39fca2789eebfba78b7874f1f32d0e896ef7f62127e231f2261bd6cacf8e7c7f"
     },
     {
+      "path": "work/fix_pad_top10.py",
+      "bytes": 815,
+      "sha256": "655b58bdb9a157cf796e39a926792a3cc7de68796516644b6457bc40cb6bd36f"
+    },
+    {
       "path": "work/head_surface.py",
       "bytes": 552,
       "sha256": "def3ff566d328d797046c3a95f6670697c22f2fd57d8ca23aae76258f597170a"
@@ -1907,8 +2052,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 5867,
-      "sha256": "9f8bbb6adbaa8541102bcb972d18111b1b219a22352db143d3934bac8bed7feb"
+      "bytes": 6559,
+      "sha256": "86410b3e0f11e1d7afa683dde16c4fe426c19fe83871913cb9f7ca278daf68f7"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2003,7 +2148,12 @@
     {
       "path": "work/render_turnaround09.py",
       "bytes": 923,
-      "sha256": "f566d4a240e8380c5eaaac186f1206c772b51cbcab29e570ce65b02fb5aa7c8e"
+      "sha256": "2df460812354aec029ea91e758969ffc6c06d32e64cb02d22b0e5f9c4102ac65"
+    },
+    {
+      "path": "work/renthal_p275_reference.jpg",
+      "bytes": 146141,
+      "sha256": "9d1dfa498cb6453f2b7d0ed55de79fe54b2424f9192033364a7dbc799e73557b"
     },
     {
       "path": "work/reopen.py",
@@ -2014,6 +2164,11 @@
       "path": "work/repair_perforated_parts.py",
       "bytes": 1655,
       "sha256": "92ad5eee5fe874fbe6ae2cf19833021d78cd2914871d30b994abf25a0fcb69eb"
+    },
+    {
+      "path": "work/roundtrip_drive10.py",
+      "bytes": 1039,
+      "sha256": "5d5db243f7325a356bea7495d9d7a74a21f97bc6a79881bdbca1edfe8a56939f"
     },
     {
       "path": "work/roundtrip_realism09.py",
@@ -2141,6 +2296,11 @@
       "sha256": "66c1d735123a5dc6b571aaae0f9991b55f020d5cac811dedf7b86286ba00c390"
     },
     {
+      "path": "work/verify_drive10.py",
+      "bytes": 3854,
+      "sha256": "1a8c22571fe0a4bb7fa50c6559e00a4100751503787708cb2cac74da06ce8916"
+    },
+    {
       "path": "work/verify_export_bay.py",
       "bytes": 2744,
       "sha256": "08e7220e1cedf502a05aa1b1277f89f17a8cb2a0a982004001893a9d1ea841a9"
@@ -2181,7 +2341,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 436,
-  "total_bytes": 606483411,
+  "file_count": 468,
+  "total_bytes": 698505039,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
