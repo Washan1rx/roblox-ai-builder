@@ -143,8 +143,13 @@ try {
   const output=await client.callTool({name:'execute_luau',arguments:{
     studio_id:studios[0].id,datamodel_type:'Edit',code:LUAU
   }});
-  for(const item of output.content||[]) if(item.type==='text') console.log(item.text);
-  if(output.isError) process.exitCode=1;
+  console.log('Studio execution response:', JSON.stringify(output, null, 2));
+  if(output.isError) {
+    console.error('Studio reported an execution error.');
+    process.exitCode=1;
+  } else {
+    console.log('MCP request finished. Verify the car in Workspace; a nil response alone does not confirm success.');
+  }
 } catch(err) {
   console.error('Hypercar builder failed:',err.message);
   process.exitCode=1;
