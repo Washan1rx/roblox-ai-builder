@@ -1,0 +1,37 @@
+{
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_CONTROLS_REPAIR_12\\YZ250_SUPERMOTO_CONTROLS_REPAIR_12.blend",
+  "sha256": "0e8ea6c5a6eefcb06e38714a6cc7d8147e89fd7fe352715fb32b71ecc2734e74",
+  "version": 12,
+  "source_11_preserved": true,
+  "original_preserved": true,
+  "parts": {
+    "H12_ROUND_GRIP_-1": {
+      "faces": 11778,
+      "nonmanifold_edges": 0
+    },
+    "H12_ROUND_GRIP_1": {
+      "faces": 11778,
+      "nonmanifold_edges": 0
+    },
+    "H12_LOWER_FORK_CLAMP_-1": {
+      "faces": 384,
+      "nonmanifold_edges": 0
+    },
+    "H12_LOWER_FORK_CLAMP_1": {
+      "faces": 384,
+      "nonmanifold_edges": 0
+    }
+  },
+  "seated_control_screws": 4,
+  "max_screw_surface_error_m": 1.1920928955078125e-07,
+  "legacy_grips_and_lower_clamp_replaced": true,
+  "core_uvs_and_custom_normals": true,
+  "packed_source_images": 4,
+  "span_m": [
+    2.0428809821605682,
+    0.7877364754676819,
+    1.236405372619629
+  ],
+  "fbx_mesh_objects": 263,
+  "roblox_import_tested": false
+}

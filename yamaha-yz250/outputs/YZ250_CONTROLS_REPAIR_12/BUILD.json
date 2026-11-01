@@ -1,0 +1,138 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_JOINT_REPAIR_11\\YZ250_SUPERMOTO_JOINT_REPAIR_11.blend",
+  "source_sha256": "e45364991b1d42eb29446cb8bce1b9628f137ecb78a1d6f5d65bb38b519be507",
+  "native_components_replaced": [
+    80,
+    80,
+    88
+  ],
+  "removed_addons": [
+    "R09_Bar_end_-1",
+    "R09_Bar_end_1",
+    "R09_Lever_pivot_-1_head",
+    "R09_Lever_pivot_-1_washer",
+    "R09_Lever_pivot_1_head",
+    "R09_Lever_pivot_1_washer",
+    "R09_Reservoir_lid_0.985_head",
+    "R09_Reservoir_lid_0.985_head.001",
+    "R09_Reservoir_lid_0.985_washer",
+    "R09_Reservoir_lid_0.985_washer.001",
+    "R09_Reservoir_lid_1.012_head",
+    "R09_Reservoir_lid_1.012_head.001",
+    "R09_Reservoir_lid_1.012_washer",
+    "R09_Reservoir_lid_1.012_washer.001"
+  ],
+  "grips": [
+    {
+      "side": -1,
+      "start": [
+        1.003000020980835,
+        -0.28200000524520874,
+        1.18340003490448
+      ],
+      "axis": [
+        -0.18705856800079346,
+        -0.982307493686676,
+        -0.009002817794680595
+      ],
+      "length_m": 0.1115,
+      "body_radius_m": 0.0146,
+      "flange_radius_m": 0.024
+    },
+    {
+      "side": 1,
+      "start": [
+        1.003000020980835,
+        0.28200000524520874,
+        1.18340003490448
+      ],
+      "axis": [
+        -0.18705856800079346,
+        0.982307493686676,
+        -0.009002817794680595
+      ],
+      "length_m": 0.1115,
+      "body_radius_m": 0.0146,
+      "flange_radius_m": 0.024
+    }
+  ],
+  "lower_clamp_centers": [
+    [
+      1.1633000373840332,
+      -0.09000000357627869,
+      0.8999999761581421
+    ],
+    [
+      1.1633000373840332,
+      0.09000000357627869,
+      0.8999999761581421
+    ]
+  ],
+  "fork_axis": [
+    -0.4879333972930908,
+    0.0,
+    0.8728808760643005
+  ],
+  "control_screws": [
+    {
+      "name": "CAP_REAR",
+      "surface": [
+        0.9879999756813049,
+        -0.25600001215934753,
+        1.2143186330795288
+      ],
+      "normal": [
+        -0.3435302674770355,
+        0.06773053109645844,
+        0.9366961121559143
+      ],
+      "face": 879,
+      "base_offset_m": 0.00015
+    },
+    {
+      "name": "CAP_FRONT",
+      "surface": [
+        1.0140000581741333,
+        -0.25600001215934753,
+        1.2255027294158936
+      ],
+      "normal": [
+        -0.4655917286872864,
+        -0.08355334401130676,
+        0.8810465335845947
+      ],
+      "face": 880,
+      "base_offset_m": 0.00015
+    },
+    {
+      "name": "RIGHT_LEVER",
+      "surface": [
+        1.0399999618530273,
+        -0.25099998712539673,
+        1.1853877305984497
+      ],
+      "normal": [
+        0.3283219337463379,
+        -0.0712163895368576,
+        0.9418773651123047
+      ],
+      "face": 224,
+      "base_offset_m": 0.00015
+    },
+    {
+      "name": "LEFT_LEVER",
+      "surface": [
+        1.0410000085830688,
+        0.25099998712539673,
+        1.1850100755691528
+      ],
+      "normal": [
+        0.4381612539291382,
+        0.10539212822914124,
+        0.8926965594291687
+      ],
+      "face": 910,
+      "base_offset_m": 0.00015
+    }
+  ]
+}

@@ -592,8 +592,8 @@
     },
     {
       "path": "outputs/YZ250_CHAT_CONTROL/latest_result.json",
-      "bytes": 732,
-      "sha256": "10da04513cf96fb2a197207916656d826995de05f05b67f8ccb2c2764fc27730"
+      "bytes": 1092,
+      "sha256": "30e1d232514a0dff28f111b7df8f3416c1fcf5569a8c246844d67b63704a2ef3"
     },
     {
       "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/_blender_worker.py",
@@ -894,6 +894,121 @@
       "path": "outputs/YZ250_CLEAN_DRIVE_10/ПРОЧТИ.md",
       "bytes": 2235,
       "sha256": "44a321eefed3f7cd3e2c0766973a1a05e1e3cfb670ff9b19b1efc1968dfa238a"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/01_RIGHT.png",
+      "bytes": 789175,
+      "sha256": "05063c092bc6028b8e576390343abd6ee3011bc924fdaab360609852796d97a6"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/02_FRONT_RIGHT.png",
+      "bytes": 874067,
+      "sha256": "9e1ac17a486001fd7a701a4bb301df0bd08a5095ff149b9d071498b4f709f590"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/03_FRONT.png",
+      "bytes": 447355,
+      "sha256": "4595bc6063fd46041a62a77ada9a379ef666a1c91ef5bb093d4b88fe2a8b902a"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/04_FRONT_LEFT.png",
+      "bytes": 866067,
+      "sha256": "a880daafaee5a6be654672ec65d59b9ea7f6150ba3991a8a6b241d8fcab5bbdb"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/05_LEFT.png",
+      "bytes": 785861,
+      "sha256": "056c541aa833556f461ff043369f8a99642251492a5aa732e9f1f30d37318b0a"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/06_REAR_LEFT.png",
+      "bytes": 871294,
+      "sha256": "6588b7616467666f0c626ff6f0123b7606c64c2d6b56edf2a8e11fb53f7174ad"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/07_REAR.png",
+      "bytes": 517219,
+      "sha256": "d088cad09a2290e7569890173b979eb8eaff8c1188a40d46b93212dd69226d7d"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/08_REAR_RIGHT.png",
+      "bytes": 893575,
+      "sha256": "0efafa7861f4b68d680ae87d826da3174096d1feaad6dc056fec74744ac1eeab"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ALL_SIDES/09_TOP.png",
+      "bytes": 732171,
+      "sha256": "8c0fd0d17842985c74b083efb1810201cef0bb144b44f0a0dd73df394d6be65d"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/BUILD.json",
+      "bytes": 3245,
+      "sha256": "68c1907aecb31484ace04f227a54de5c8f40fac86440031ffe3c536dd2f384db"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/COCKPIT.png",
+      "bytes": 992305,
+      "sha256": "42b7f2cbe6a5ae08cb38d59a32d6cc786d2c08becb51c608839e455e19671b74"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/CREDITS_AND_SOURCE.txt",
+      "bytes": 776,
+      "sha256": "a6b3a8fe2bbecc5b2c20513b9eaefe6655328f47f883e25bd756d828d22b45d8"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/FBX_ROUNDTRIP.json",
+      "bytes": 261,
+      "sha256": "a395cb18406f3f8fa64c91bb62df877d4c53df895a46e6e0094587e205d6e6e8"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/FRONT_PLATE.png",
+      "bytes": 950358,
+      "sha256": "d13244e74f085e6b48a7f29304aedc0b39a87fc4ada8789e62b24657ef852b2f"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/LEFT_GRIP.png",
+      "bytes": 1269942,
+      "sha256": "fca400b5c755b7cd7d27494b8c15bfdf4629daf72232fb026f40df048366765a"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/PREVIEW.png",
+      "bytes": 745111,
+      "sha256": "357d6dc544652849a3b1e702c7774389281fa9d089ebabc3bd2906491805e917"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/REFERENCES.json",
+      "bytes": 925,
+      "sha256": "81d9a9c2cd1d1dfcc45ab33ca42d9f3cf1aa1a840af21734b278c9e7277178d9"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/RIGHT_GRIP.png",
+      "bytes": 1231913,
+      "sha256": "b1cd4306e53da928c912ef7604a7fc46e53280427cb4dbe56ac7783ef9e4d1e6"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/VERIFIED.json",
+      "bytes": 1092,
+      "sha256": "30e1d232514a0dff28f111b7df8f3416c1fcf5569a8c246844d67b63704a2ef3"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_12_ALL_SIDES.zip",
+      "bytes": 6760084,
+      "sha256": "5a27af8bb8db3ef8c75e30d9a50f7294a7d7af7c95877098a1dc61d723d872cd"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.blend",
+      "bytes": 30749389,
+      "sha256": "0e8ea6c5a6eefcb06e38714a6cc7d8147e89fd7fe352715fb32b71ecc2734e74"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.fbx",
+      "bytes": 15297660,
+      "sha256": "1194f1e53597f773dfddbee0dd85215df04058404607a13208fcd332fbc5356a"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/ПРОЧТИ.md",
+      "bytes": 1794,
+      "sha256": "9328f52a3364c78e1fc54200c51c398c1c623e4f97febf62c6e2a36977a48b58"
     },
     {
       "path": "outputs/YZ250_DETAIL_05/CONTROLS_CLOSEUP.png",
@@ -1956,6 +2071,11 @@
       "sha256": "9f00836487b2abcf1e1e9e23b7a3797b17959bfceb94164c5ec2044da4cd04ac"
     },
     {
+      "path": "work/controls12.json",
+      "bytes": 6364,
+      "sha256": "c3ee1a4e839bd9e318580564a73cf7a5793fcbd29e1b97a310434448941a8db9"
+    },
+    {
       "path": "work/decode_asset_maps.py",
       "bytes": 788,
       "sha256": "08db0a2795d82ba1a2f234993860f12b5fb83242317ab6cab3b721b33e9a4ec7"
@@ -2066,6 +2186,11 @@
       "sha256": "655b58bdb9a157cf796e39a926792a3cc7de68796516644b6457bc40cb6bd36f"
     },
     {
+      "path": "work/GRIP_BEFORE12.png",
+      "bytes": 1233211,
+      "sha256": "9603f4fccbe9985d789cd7298a3e0763bf67acb25479e15a3a35d0bcf205830e"
+    },
+    {
       "path": "work/head_surface.py",
       "bytes": 552,
       "sha256": "def3ff566d328d797046c3a95f6670697c22f2fd57d8ca23aae76258f597170a"
@@ -2119,6 +2244,11 @@
       "path": "work/inspect_catalog_assets.py",
       "bytes": 608,
       "sha256": "6f179962e5b798b77580b80feb4026b4e4e800b98f2012c7670b1874ef268c6e"
+    },
+    {
+      "path": "work/inspect_controls12.py",
+      "bytes": 1228,
+      "sha256": "165b9205e5558832847dcc0d0e3ec5424f358df28dade5d1cfc7df633ab1d053"
     },
     {
       "path": "work/inspect_engine_bay.py",
@@ -2184,6 +2314,11 @@
       "path": "work/pick_seat11.py",
       "bytes": 862,
       "sha256": "7bce78399d7406020a2076a9b8b22dba86cd82dbdd4bb74e0e231079b6443351"
+    },
+    {
+      "path": "work/PLATE_BEFORE12.png",
+      "bytes": 960757,
+      "sha256": "fc591a5eee1ee319844fcd933352ce54e76cd32f02d40c28ad93a29358e6fb44"
     },
     {
       "path": "work/prepare_front.py",
@@ -2301,6 +2436,11 @@
       "sha256": "3db776c10cdf50e507d370a2c7759d15e6405cfc2bf6650669cab9a6ce76d315"
     },
     {
+      "path": "work/repair_controls12.py",
+      "bytes": 7399,
+      "sha256": "c20ff2a604499e191cd9f7a4b979c4c8731f3f3385a374268248bd3fd7e3c555"
+    },
+    {
       "path": "work/repair_joints11.py",
       "bytes": 8163,
       "sha256": "1f46a34d8bacc3f930a3cb6453185909a41e8aa154d7cca54cc13e706e9c6343"
@@ -2309,6 +2449,11 @@
       "path": "work/repair_perforated_parts.py",
       "bytes": 1655,
       "sha256": "92ad5eee5fe874fbe6ae2cf19833021d78cd2914871d30b994abf25a0fcb69eb"
+    },
+    {
+      "path": "work/roundtrip_controls12.py",
+      "bytes": 1138,
+      "sha256": "f6bab53ddef91332a2ccec5b14f1bea15d3215d7d624a89c74338fe44a53c0fe"
     },
     {
       "path": "work/roundtrip_drive10.py",
@@ -2466,6 +2611,11 @@
       "sha256": "66c1d735123a5dc6b571aaae0f9991b55f020d5cac811dedf7b86286ba00c390"
     },
     {
+      "path": "work/verify_controls12.py",
+      "bytes": 3452,
+      "sha256": "5fdd59b71b3513573069131f8c2ce2a8f24c01cdad8c3bc20349459f5ed3dbf9"
+    },
+    {
       "path": "work/verify_drive10.py",
       "bytes": 3854,
       "sha256": "1a8c22571fe0a4bb7fa50c6559e00a4100751503787708cb2cac74da06ce8916"
@@ -2516,7 +2666,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 503,
-  "total_bytes": 792311406,
+  "file_count": 533,
+  "total_bytes": 859306954,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
