@@ -1,0 +1,33 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_AI_WORK\\run_ub5mgupd\\working_001.blend",
+  "source_sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4",
+  "wheels": [
+    {
+      "wheel": "FRONT",
+      "axle": [
+        1.4850000143051147,
+        0.0,
+        0.3440000116825104
+      ],
+      "outer_radius": 0.34869998693466187,
+      "rim_radius": 0.2687000036239624,
+      "width": 0.08,
+      "spokes": 36
+    },
+    {
+      "wheel": "REAR",
+      "axle": [
+        0.0,
+        0.0,
+        0.3440000116825104
+      ],
+      "outer_radius": 0.3422999978065491,
+      "rim_radius": 0.24330000579357147,
+      "width": 0.11,
+      "spokes": 36
+    }
+  ],
+  "new_objects": 22,
+  "output": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_MOTORCYCLE_STAGE01\\YZ250_STAGE01_WHEELS.blend",
+  "notes": "Axles and diameters from project guides; widths and detail layout are approximate artistic modeling choices, not factory measurements."
+}

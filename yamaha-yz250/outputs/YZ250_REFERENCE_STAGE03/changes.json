@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_MOTORCYCLE_STAGE01\\YZ250_STAGE02_ROLLING_CHASSIS.blend",
+  "source_sha256": "9b387f2f2510a24ed82395397cd915e9c664a284fee2b6c55d9b13041b15f1d8",
+  "output": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_REFERENCE_STAGE03\\YZ250_STAGE03_REFERENCE.blend",
+  "reference": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_REFERENCE_STAGE03\\PRIMARY_REFERENCE.png",
+  "changes": [
+    "blue fork guards",
+    "front plate moved forward/down",
+    "handlebar and fork tops raised",
+    "larger tread blocks",
+    "front brake hose"
+  ],
+  "accuracy": "visual approximation from a single perspective reference"
+}

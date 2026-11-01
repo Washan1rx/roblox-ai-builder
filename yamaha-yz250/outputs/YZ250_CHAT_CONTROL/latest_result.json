@@ -1,0 +1,31 @@
+{
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_REALISM_09\\YZ250_SUPERMOTO_REALISM_09.blend",
+  "sha256": "402227d462383dfa7dfbf21bf6911afa2656e72fce14b0ab65131efe3156de6a",
+  "reopened": true,
+  "source_08_preserved": true,
+  "original_preserved": true,
+  "uvs_and_packed_atlas": true,
+  "body_custom_normals": true,
+  "front_disc_side": "left",
+  "tires": {
+    "FRONT": {
+      "vertices": 89088,
+      "faces": 89088,
+      "nonmanifold_edges": 0,
+      "ground_clearance_m": 0.00034999847412109375
+    },
+    "REAR": {
+      "vertices": 89088,
+      "faces": 89088,
+      "nonmanifold_edges": 0,
+      "ground_clearance_m": 0.00034999847412109375
+    }
+  },
+  "span_m": [
+    2.0428809821605682,
+    0.7919999957084656,
+    1.236405372619629
+  ],
+  "fbx_mesh_objects": 238,
+  "scope": "Photo-based refinement of the existing hybrid game asset; factory CAD accuracy is not claimed."
+}

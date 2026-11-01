@@ -1,0 +1,11 @@
+[
+  {
+    "summary": "Added a small red cube named OLLAMA_TEST_CUBE at [0.7,0,1.2] with size 0.15.",
+    "results": [
+      {
+        "name": "OLLAMA_TEST_CUBE",
+        "ok": true
+      }
+    ]
+  }
+]

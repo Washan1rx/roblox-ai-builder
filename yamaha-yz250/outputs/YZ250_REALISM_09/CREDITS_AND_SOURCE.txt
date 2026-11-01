@@ -1,0 +1,11 @@
+Base model: YZ Hybrid Mod / YZ Premixers
+Author release: https://forum.mxsimulator.com/viewtopic.php?t=19679
+Released by yzmxer608 (yzed).
+Original 2010 Yamaha model: DJ/Wilson.
+250 expansion chamber: HAMMERDOWN, edited by yzmxer608.
+Other original credits: DJ, p2sta, JvDL; see release post for full acknowledgements.
+Author permission excerpt: Feel free to use whatever you want however you want, just give proper credit.
+
+Adaptation in this project: restored materials, meter-scale orientation, road wheels, axle alignment, gold fork material, blue/white shroud marks and replacement bar pad.
+The model is based on an older-generation community game asset, not a newly built or factory-accurate 2026 YZ250.
+Brand names/artwork belong to their respective owners.

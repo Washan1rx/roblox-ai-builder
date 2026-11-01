@@ -1,0 +1,9 @@
+{
+  "blend_file": "C:\\Users\\vladr\\Downloads\\Yamahayz250.blend",
+  "blender_exe": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Blender\\blender.exe",
+  "planner_model": "qwen3:8b",
+  "vision_model": "",
+  "iterations": 1,
+  "ollama_url": "http://127.0.0.1:11434",
+  "reference_image": ""
+}

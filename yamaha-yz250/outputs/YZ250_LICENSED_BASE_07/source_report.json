@@ -1,0 +1,15 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\work\\source_asset\\extracted\\neun_neun_neun_neun\\YZ's Hybrid Mod (by yzed)\\YZ's Hybrid Mod.blend",
+  "source_sha256": "5159f8929258e339ad5128f0b1fd72c976dfdb4d0e4d5c2dd4a5c045877aff77",
+  "author_post": "https://forum.mxsimulator.com/viewtopic.php?t=19679",
+  "kept_assemblies": [
+    "250_Stock",
+    "ForkLower",
+    "ForkUpper_Fat",
+    "Frame",
+    "Seat_Regular",
+    "Swingarm"
+  ],
+  "scale": 0.3048,
+  "status": "Candidate base under inspection"
+}

@@ -1,0 +1,7 @@
+{
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_REBUILD_04\\YZ250_REBUILD_04.blend",
+  "sha256": "c3f18cdb555d7025d879548d5c18b91492e042259faab1554d91d2bc13388228",
+  "stage": "04 major geometry rebuild",
+  "validation": "Reopened; required assemblies; finite coordinates and valid face indices; manifold exhaust, water jacket and frame spars; incorrect cooling fins hidden; original and prior version hashes unchanged",
+  "limitations": "Reference-based approximation. Full silhouette matching, factory dimensions, UV and complete materials/detail pass remain incomplete."
+}

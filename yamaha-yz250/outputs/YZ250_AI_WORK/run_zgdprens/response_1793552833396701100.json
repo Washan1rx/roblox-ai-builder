@@ -1,0 +1,17 @@
+{
+  "model": "qwen3:8b",
+  "created_at": "2026-11-01T17:07:15.4022468Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\"summary\":\"Added a small red cube named OLLAMA_TEST_CUBE at [0.7,0,1.2] with size 0.15.\",\"operations\":[{\"type\":\"add_cube\",\"name\":\"OLLAMA_TEST_CUBE\",\"location\":[0.7,0,1.2],\"size\":0.15,\"color\":[1,0,0,1]}]}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1981309700,
+  "load_duration": 8408600,
+  "prompt_eval_count": 2741,
+  "prompt_eval_cached_count": 4,
+  "prompt_eval_duration": 698238000,
+  "eval_count": 79,
+  "eval_duration": 909352000
+}

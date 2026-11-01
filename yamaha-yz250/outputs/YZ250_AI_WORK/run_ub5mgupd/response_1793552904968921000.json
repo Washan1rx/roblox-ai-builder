@@ -1,0 +1,17 @@
+{
+  "model": "qwen3:8b",
+  "created_at": "2026-11-01T17:08:26.4055443Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\"summary\":\"Красный куб TEST_CUBE добавлен в точку [0.7, 0, 1.2] размером 0.15 метра. Существующие объекты не изменены.\",\"operations\":[{\"type\":\"add_cube\",\"name\":\"TEST_CUBE\",\"location\":[0.7,0,1.2],\"size\":0.15,\"color\":[1,0,0,1]}]}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1411899800,
+  "load_duration": 8071900,
+  "prompt_eval_count": 2747,
+  "prompt_eval_cached_count": 2691,
+  "prompt_eval_duration": 337329000,
+  "eval_count": 91,
+  "eval_duration": 1037359999
+}

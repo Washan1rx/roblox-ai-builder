@@ -1,0 +1,95 @@
+# Replace toroidal tires with a more realistic crown/shoulder profile and five tread rows.
+for kind,axle_name,rim_name,tire_name,width in [('FRONT','FRONT_AXLE','GUIDE_FRONT_RIM_21in','GUIDE_FRONT_TIRE_NOMINAL',.08),('REAR','REAR_AXLE','GUIDE_REAR_RIM_19in','GUIDE_REAR_TIRE_NOMINAL',.11)]:
+    hide(bpy.data.objects['S13_'+kind+'_TIRE']);hide(bpy.data.objects['S13_'+kind+'_TREAD'])
+    c=bpy.data.objects[axle_name].matrix_world.translation;R=max(bpy.data.objects[tire_name].dimensions)/2;rim=max(bpy.data.objects[rim_name].dimensions)/2
+    half=[(rim-.006,width*.28),(rim+.012,width*.43),(R-.043,width*.52),(R-.020,width*.49),(R-.010,width*.36),(R-.008,0)]
+    profile=half+[(r,-y) for r,y in reversed(half[:-1])]
+    o=revolve('R04_'+kind+'_TIRE',c,profile,rubber,128)
+    m=o.modifiers.new('Tire profile smoothing','SUBSURF');m.levels=1
+    vs=[];fs=[]
+    for row in range(5):
+        shoulder=abs(row-2)==2;y=(row-2)*width*.235
+        radius=R-(.021 if shoulder else .004)
+        for k in range(44):
+            a=(k+(row%2)*.5)*math.tau/44
+            radial=Vector((math.cos(a),0,math.sin(a)));tangent=Vector((-math.sin(a),0,math.cos(a)));across=Vector((0,1,0))
+            normal=(radial+across*(.70*(1 if y>0 else -1) if shoulder else 0)).normalized()
+            lateral=normal.cross(tangent).normalized();p=c+radial*radius+across*y;offset=len(vs)
+            for h in (-1,1):
+                for t,w in ((-1,-1),(1,-1),(1,1),(-1,1)):
+                    vs.append(tuple(p+normal*h*.0055+tangent*t*(.013 if row%2 else .015)+lateral*w*width*.105))
+            fs.extend([tuple(offset+i for i in f) for f in ((3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7))])
+    o=obj('R04_'+kind+'_TREAD_220_BLOCKS',vs,fs,rubber,False);m=o.modifiers.new('Molded tread radii','BEVEL');m.width=.001;m.segments=2
+# Actual perforations in annular brake rotors, sized from official specifications.
+for kind,axle_name,radius,hubwidth in [('FRONT','FRONT_AXLE',.135,.065),('REAR','REAR_AXLE',.120,.095)]:
+    hide(bpy.data.objects['S13_'+kind+'_BRAKE_ROTOR'])
+    center=bpy.data.objects[axle_name].matrix_world.translation;center.y=-hubwidth/2-.012
+    vs=[];faces=[];holes=30;inn=radius-.031;out=radius
+    for sector in range(holes):
+        angle=sector*math.tau/holes;start=len(vs);N=16
+        for thickness in (-.0016,.0016):
+            for hole in (False,True):
+                for j in range(N):
+                    a=j*math.tau/N;ca,sa=math.cos(a),math.sin(a)
+                    if hole:r=(inn+out)/2+sa*.0041;theta=angle+ca*.0041/((inn+out)/2)
+                    else:
+                        scale=1/max(abs(ca),abs(sa));r=(inn+out)/2+sa*scale*(out-inn)/2;theta=angle+ca*scale*math.pi/holes
+                    r+=.0015*math.sin(theta*10)*(max(0,(r-inn)/(out-inn)))
+                    vs.append(tuple(center+Vector((r*math.cos(theta),thickness,r*math.sin(theta)))))
+        for j in range(N):
+            k=(j+1)%N
+            faces.extend([(start+j,start+k,start+N+k,start+N+j),(start+2*N+j,start+3*N+j,start+3*N+k,start+2*N+k),(start+N+j,start+N+k,start+3*N+k,start+3*N+j),(start+j,start+2*N+j,start+2*N+k,start+k)])
+    o=obj('R04_'+kind+'_270mm_ROTOR' if kind=='FRONT' else 'R04_REAR_240mm_ROTOR',vs,faces,disc,False)
+    # Hub carrier arms reach the new annulus.
+    old=bpy.data.objects['S13_'+kind+'_ROTOR_ARMS'];hide(old)
+    seg=[]
+    for i in range(6):
+        a=i*math.tau/6;seg.append((center+Vector((.035*math.cos(a),0,.035*math.sin(a))),center+Vector(((inn+.008)*math.cos(a+.08),0,(inn+.008)*math.sin(a+.08)))))
+    cylinders_mesh('R04_'+kind+'_ROTOR_CARRIER',seg,.0045,disc,8)
+# Correct drive-side chain, with separate side plates and rollers.
+A=Vector((0,.157,.344));B=Vector((.5404,.157,.4245));ra=.113;rb=.035
+for name in ('S6_countershaft sprocket','S6_rear sprocket','S6_upper chain','S6_lower chain'):
+    if bpy.data.objects.get(name):hide(bpy.data.objects[name])
+revolve('R04_REAR_SPROCKET',A,[(.065,-.003),(.108,-.003),(.114,0),(.108,.003),(.065,.003)],alu,96)
+revolve('R04_FRONT_SPROCKET',B,[(.012,-.003),(.034,-.003),(.038,0),(.034,.003),(.012,.003)],steel,48)
+d=B-A;u=d.normalized();perp=Vector((-u.z,0,u.x));ratio=(ra-rb)/d.length
+nu=u*ratio+perp*math.sqrt(1-ratio*ratio);nl=u*ratio-perp*math.sqrt(1-ratio*ratio)
+if nu.z<nl.z:nu,nl=nl,nu
+points=[]
+def line(a,b,n):
+    for i in range(n):points.append(a.lerp(b,i/n))
+def arc(c,r,start,end,n):
+    while end>start:end-=math.tau
+    for i in range(n):a=start+(end-start)*i/n;points.append(c+Vector((r*math.cos(a),0,r*math.sin(a))))
+line(A+nu*ra,B+nu*rb,90)
+arc(B,rb,math.atan2(nu.z,nu.x),math.atan2(nl.z,nl.x),35)
+line(B+nl*rb,A+nl*ra,90)
+arc(A,ra,math.atan2(nl.z,nl.x),math.atan2(nu.z,nu.x),90)
+lengths=[0]
+for a,b in zip(points,points[1:]+points[:1]):lengths.append(lengths[-1]+(b-a).length)
+count=round(lengths[-1]/.0127);sample=[];cursor=0
+for i in range(count):
+    dist=i*lengths[-1]/count
+    while cursor+1<len(lengths)-1 and lengths[cursor+1]<dist:cursor+=1
+    sample.append(points[cursor].lerp(points[(cursor+1)%len(points)],(dist-lengths[cursor])/(lengths[cursor+1]-lengths[cursor])))
+vs=[];fs=[];rollers=[]
+for i,p in enumerate(sample):
+    q=sample[(i+1)%count];t=(q-p).normalized();n=Vector((-t.z,0,t.x));mid=(p+q)*.5
+    for side in (-1,1):
+        c=mid+Vector((0,side*.006,0));offset=len(vs)
+        for depth in (-.0015,.0015):
+            for aa,bb in ((-1,-1),(1,-1),(1,1),(-1,1)):vs.append(tuple(c+t*aa*.006+n*bb*.0035+Vector((0,depth,0))))
+        fs.extend([tuple(offset+k for k in f) for f in ((3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7))])
+    rollers.append((p+Vector((0,-.009,0)),p+Vector((0,.009,0))))
+obj('R04_CHAIN_SIDE_PLATES',vs,fs,gold,False)
+cylinders_mesh('R04_CHAIN_ROLLERS',rollers,.003,steel,10)
+# Subtle rubber and cloth microtexture: geometry remains independent of lighting.
+for mat,scale,depth in [(rubber,500,.0003),(seatmat,650,.00025)]:
+    nodes=mat.node_tree.nodes;bs=next(n for n in nodes if n.type=='BSDF_PRINCIPLED')
+    noise=nodes.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=scale
+    bump=nodes.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.22;bump.inputs['Distance'].default_value=depth
+    mat.node_tree.links.new(noise.outputs['Fac'],bump.inputs['Height']);mat.node_tree.links.new(bump.outputs['Normal'],bs.inputs['Normal'])
+# Keep cast cover names legible in close views.
+for side in (-1,1):
+    c=bpy.data.curves.new('R04_CastYamaha','FONT');c.body='YAMAHA';c.size=.015;c.align_x='CENTER';c.extrude=.0004
+    o=bpy.data.objects.new('R04_CAST_YAMAHA_'+str(side),c);collection.objects.link(o);o.location=(.746,side*.13,.48);o.rotation_mode='QUATERNION';o.rotation_quaternion=Matrix(((1 if side==-1 else -1,0,0),(0,0,side),(0,1,0))).to_quaternion();c.materials.append(frame)

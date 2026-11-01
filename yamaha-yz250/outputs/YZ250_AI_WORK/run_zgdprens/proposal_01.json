@@ -1,0 +1,21 @@
+{
+  "summary": "Added a small red cube named OLLAMA_TEST_CUBE at [0.7,0,1.2] with size 0.15.",
+  "operations": [
+    {
+      "type": "add_cube",
+      "name": "OLLAMA_TEST_CUBE",
+      "location": [
+        0.7,
+        0,
+        1.2
+      ],
+      "size": 0.15,
+      "color": [
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

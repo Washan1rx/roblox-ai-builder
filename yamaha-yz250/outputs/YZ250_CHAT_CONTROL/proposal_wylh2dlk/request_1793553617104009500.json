@@ -1,0 +1,126 @@
+{
+  "model": "qwen3:8b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Return a JSON object with summary and operations. Follow the supplied whitelist. Never return code."
+    },
+    {
+      "role": "user",
+      "content": "Respond as JSON {\"summary\":\"...\",\"operations\":[...]}. Allowed operations ONLY: {\"type\":\"add_cube\",\"name\":\"TEST_CUBE\",\"location\":[0.7,0,1.2],\"size\":0.15,\"color\":[1,0,0,1]}, {\"type\":\"hide\",\"name\":\"EXACT EXISTING OBJECT NAME\",\"value\":true}, {\"type\":\"move\",\"name\":\"EXACT EXISTING OBJECT NAME\",\"delta\":[x,y,z]}, {\"type\":\"scale\",\"name\":\"EXACT EXISTING OBJECT NAME\",\"factor\":1.1}, {\"type\":\"tube\",\"name\":\"UNIQUE NAME\",\"points\":[[x,y,z],...],\"radii\":[0.02,...]}, {\"type\":\"mesh\",\"name\":\"UNIQUE NAME\",\"vertices\":[[x,y,z],...],\"faces\":[[0,1,2],...]}. Coordinates in meters; X forward, Y width, Z up. Maximum 8 operations per iteration. add_cube is supported: use it for a cube, never approximate a cube with mesh. For analysis-only tasks return operations: [] and put your analysis in summary. If the task is already completed, return operations: [] with an explanation. Do not repeat successful operations from history. Do not hide photo or guides. For exhaust tube use a continuous tapered pipe and avoid loops. Existing objects may be hidden when replaced.\nPartial scene inventory: [{\"name\":\"TEST_CUBE\",\"location\":[0.7,0.0,1.2],\"dimensions\":[0.15,0.15,0.15],\"hidden\":false},{\"name\":\"S12_EXPANSION_CHAMBER_COMPACT\",\"location\":[0.0,0.0,0.0],\"dimensions\":[0.4089,0.1408,0.2812],\"hidden\":false},{\"name\":\"S09_EXHAUST_STATIC_PIVOT\",\"location\":[0.83,-0.15,0.55],\"dimensions\":[0.0,0.0,0.0],\"hidden\":true},{\"name\":\"S09_Expansion_Chamber\",\"location\":[0.0,0.0,0.0],\"dimensions\":[0.3259,0.1781,0.3381],\"hidden\":true},{\"name\":\"S10_Compact_Expansion_Chamber\",\"location\":[0.0,0.0,0.0],\"dimensions\":[0.2893,0.1773,0.2753],\"hidden\":true},{\"name\":\"S10_EXHAUST_PIVOT__DO_NOT_EXPORT\",\"location\":[0.84,-0.15,0.57],\"dimensions\":[0.0,0.0,0.0],\"hidden\":true},{\"name\":\"S11_Tapered_Expansion_Chamber\",\"location\":[0.0,0.0,0.0],\"dimensions\":[0.3208,0.1488,0.262],\"hidden\":true},{\"name\":\"S12_EXHAUST_JOINT_0\",\"location\":[0.814,-0.128,0.677],\"dimensions\":[0.0483,0.0483,0.0483],\"hidden\":false},{\"name\":\"S12_EXHAUST_JOINT_1\",\"location\":[0.618,-0.148,0.604],\"dimensions\":[0.0315,0.0315,0.0315],\"hidden\":false},{\"name\":\"S5_Expansion_chamber\",\"location\":[0.0,0.0,0.0],\"dimensions\":[0.3047,0.15,0.312],\"hidden\":true},{\"name\":\"S5_silencer\",\"location\":[0.0,0.0,0.0],\"dimensions\":[0.3288,0.0819,0.186],\"hidden\":true},{\"name\":\"S5_silencer_tip\",\"location\":[0.0,0.0,0.0],\"dimensions\":[0.0563,0.054,0.0632],\"hidden\":true}]\nMeasured focused geometry: [{\"name\":\"S12_EXPANSION_CHAMBER_COMPACT\",\"vertices\":2904,\"faces\":2882,\"components\":1,\"boundary_edges\":0,\"nonmanifold_edges\":0,\"bounds_world_m\":[[0.607961,-0.248951,0.418388],[1.0169,-0.108159,0.699584]]}]\nTASK: Подготовь ровно одну операцию hide с name TEST_CUBE и value true: скрыть тестовый куб из вида и рендера. Это обратимая уборка тестового объекта. Не менять выхлоп, мотоцикл, фотографии и остальные объекты. В summary по-русски напиши, что это только план, ещё не выполнено. Не добавлять никаких других операций."
+    }
+  ],
+  "stream": false,
+  "format": {
+    "type": "object",
+    "properties": {
+      "summary": {
+        "type": "string"
+      },
+      "operations": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "add_cube",
+                "hide",
+                "move",
+                "scale",
+                "tube",
+                "mesh"
+              ]
+            },
+            "name": {
+              "type": "string"
+            },
+            "location": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "size": {
+              "type": "number"
+            },
+            "color": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "delta": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "factor": {
+              "type": "number"
+            },
+            "value": {
+              "type": "boolean"
+            },
+            "points": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "radii": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "vertices": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "faces": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "required": [
+            "type",
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "summary",
+      "operations"
+    ],
+    "additionalProperties": false
+  },
+  "think": false,
+  "keep_alive": "2m",
+  "options": {
+    "temperature": 0.1,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  }
+}

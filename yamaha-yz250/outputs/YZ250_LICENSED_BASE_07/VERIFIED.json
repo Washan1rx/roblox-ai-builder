@@ -1,0 +1,27 @@
+{
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_LICENSED_BASE_07\\YZ250_SUPERMOTO_AUTHOR_BASE.blend",
+  "sha256": "5cf95b2455921426153f4bf06b293c67d94f21ceb2c2874d430381c996f4a7c0",
+  "bounds_m": [
+    [
+      -0.24017369747161865,
+      -0.3927970230579376,
+      0.00040727853775024414
+    ],
+    [
+      1.802548885345459,
+      0.3933736979961395,
+      1.23675537109375
+    ]
+  ],
+  "span_m": [
+    2.0427225828170776,
+    0.7861707210540771,
+    1.2363480925559998
+  ],
+  "uvs": "present on all six author assemblies",
+  "maps": "three 2048px images packed",
+  "original_preserved": true,
+  "author_source_preserved": true,
+  "provenance": "https://forum.mxsimulator.com/viewtopic.php?t=19679",
+  "quality": "Adaptation of an older community game model, not an exact 2026 factory model."
+}

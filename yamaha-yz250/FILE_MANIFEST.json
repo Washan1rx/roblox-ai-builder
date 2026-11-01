@@ -1,0 +1,2182 @@
+{
+  "files": [
+    {
+      "path": "outputs/ROBLOX_QUALITY_REFERENCE/BIKE.png",
+      "bytes": 607246,
+      "sha256": "f8b64cf405910f18e9d095845d98dd711056e4896c832e51d55f9a85aab251ad"
+    },
+    {
+      "path": "outputs/ROBLOX_QUALITY_REFERENCE/COCKPIT.png",
+      "bytes": 326468,
+      "sha256": "513dbff76850c926eac254cd51a8ea75368057aa4f11e0874d45509cb5a8f367"
+    },
+    {
+      "path": "outputs/ROBLOX_QUALITY_REFERENCE/ОРИЕНТИР.md",
+      "bytes": 1749,
+      "sha256": "e8acb69df93c392d55f85d504bef7b6ff9b95ae0b6e30dac13216318712f275b"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/_blender_worker.py",
+      "bytes": 9921,
+      "sha256": "e830ff5ed96a4b59765a5efdb5d474450c71ae197cc2121588de758241ec6de1"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/config.json",
+      "bytes": 307,
+      "sha256": "a72cfc4a7d45eec3d795b9c98d902f1a97176e7ac56e94286969e2ba5cbfe7c6"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_9yf342h8/_blender_worker.py",
+      "bytes": 4782,
+      "sha256": "fd065aa3f998ef9dba8c1a3f4dc5e07e8128a57e89b21845c6b8d51c94e5b2d2"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_9yf342h8/inspect_01.log",
+      "bytes": 260,
+      "sha256": "240eca66caec0828b7dd647b591f4b6f1ba016bb878c58e291f268d6e5444fba"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_9yf342h8/inspect_01_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_9yf342h8/inspect_01_report.json",
+      "bytes": 39636,
+      "sha256": "440a2f5bf04ff00ae0b9ecad0285ee10f5cf81019f842d373342c1fb6164162c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_9yf342h8/request_1793552747981477300.json",
+      "bytes": 38813,
+      "sha256": "4bdd4ccd586a1787f7152540d3bcd9c1caba753d8ab6c7075f5e5520be8c7c2b"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_9yf342h8/response_1793552747981477300.json",
+      "bytes": 10830,
+      "sha256": "00ba57aa8cea82f67eaaa0a5db17adb8743eed2a738c15f075dd4b5abb6d44d3"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_9yf342h8/working_000.blend",
+      "bytes": 901739,
+      "sha256": "0e9fc872d362746e401c70a11ac29ee495527fdc1282fc35ed9e09701c0b7cb9"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/_blender_worker.py",
+      "bytes": 4782,
+      "sha256": "fd065aa3f998ef9dba8c1a3f4dc5e07e8128a57e89b21845c6b8d51c94e5b2d2"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/inspect_01.log",
+      "bytes": 260,
+      "sha256": "48b2dc1802af396b457dd249ad15ceb16e793f1ef6f2e515555124861df2b099"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/inspect_01_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/inspect_01_report.json",
+      "bytes": 39794,
+      "sha256": "79df78a76d5c76c2039c8c1c0fb2870b75b3796aa0688523f6a48fb293937d1a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/proposal_01.json",
+      "bytes": 403,
+      "sha256": "705dfa1c9e13d90ada94e43734258b8cfcdd31293821155f18f2b144c2f2bd9b"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/request_1793553023969597900.json",
+      "bytes": 9917,
+      "sha256": "da96f77e1bc26e7034ceb06248bb76fbbede8bb520157ecc87687b2477759783"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/response_1793553023969597900.json",
+      "bytes": 804,
+      "sha256": "1bc84f17a69edb0669564068c5fb36121ed4389c34aad650c46c7693215cc1d1"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_arihyzq4/working_000.blend",
+      "bytes": 880980,
+      "sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/_blender_worker.py",
+      "bytes": 9921,
+      "sha256": "e830ff5ed96a4b59765a5efdb5d474450c71ae197cc2121588de758241ec6de1"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry.log",
+      "bytes": 1003,
+      "sha256": "16d9c6285fbf9e8169916c6d5e8b1ec4a95d1c2d107fec749bf487ef0b037f0a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry_job.json",
+      "bytes": 42,
+      "sha256": "1ae09e0aa4e7590d7b281f355776ad797040dc2b83c7df218aa36b0fed7a929d"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry_report.json",
+      "bytes": 5077,
+      "sha256": "1084641709227c6c2f6ab36989904c4c525c17b838f62c0a9feb272f058db381"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry_report_front.png",
+      "bytes": 528368,
+      "sha256": "e87f119931f0ad79a21fd56a755ec5581446d15d13cf8bd999320d201e41c38b"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry_report_meshes.json",
+      "bytes": 329373,
+      "sha256": "36854d0f82b837ad8229216bd2e30a9804c60bcb74cc3f10c4e6f1c1f8db3f82"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry_report_perspective.png",
+      "bytes": 560823,
+      "sha256": "5a85ce5cb7e479b1568a0b7e124c7466649a8305e14d480f8fca8abbc0c5e0c2"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/GEOMETRY_REPORT_RU.md",
+      "bytes": 4637,
+      "sha256": "901cdf931d57a4e12cb2b2d68e83ee4f1c1d94cbfd48703d2272afb2e9878e12"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry_report_side.png",
+      "bytes": 540180,
+      "sha256": "8ea0547981b4133aa2de1c572061206d04c33a007d2bcfddf6135d732d4fa813"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/geometry_report_top.png",
+      "bytes": 508808,
+      "sha256": "ba1155096c83a19597d9db4afa4f9056e4c09b015700b3eb1e33d36ff82a8cb6"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_jfx0k480/working_000.blend",
+      "bytes": 880980,
+      "sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/_blender_worker.py",
+      "bytes": 4782,
+      "sha256": "fd065aa3f998ef9dba8c1a3f4dc5e07e8128a57e89b21845c6b8d51c94e5b2d2"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/edit_01.log",
+      "bytes": 675,
+      "sha256": "16d0e2af6349cf296ca8069bf2ed02fbde5bc05eae54a3eb97c5d19533bbb699"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/edit_01_job.json",
+      "bytes": 459,
+      "sha256": "0d27c46373152ab4191f9c1aeb231d079c5fa1d1cc9edf72297a0990435d1ba4"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/edit_01_report.json",
+      "bytes": 39830,
+      "sha256": "dc46ee0cb47e6a449db97f5b9b46335c94f9fee7546781f7d61d669ba70b182c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/history.json",
+      "bytes": 166,
+      "sha256": "6e597967eb86355476fb63b701303d1d734aac96542e87e0ae465f59ba59bab7"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/inspect_01.log",
+      "bytes": 260,
+      "sha256": "12f6b9a806e4b5eb86a779f45d06dc477ba89cf55f4922bb5baa1b4741476c77"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/inspect_01_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/inspect_01_report.json",
+      "bytes": 39636,
+      "sha256": "440a2f5bf04ff00ae0b9ecad0285ee10f5cf81019f842d373342c1fb6164162c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/proposal_01.json",
+      "bytes": 319,
+      "sha256": "93310339fe93202219c84b45d4bbe4dbfa7d03507750da6e6a79c9e27ca8174e"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/render_001.png",
+      "bytes": 443614,
+      "sha256": "4edb6e497e089fdc6e87d73da0d736579610ca6cd91773af4f28e15be76090cb"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/working_000.blend",
+      "bytes": 901739,
+      "sha256": "0e9fc872d362746e401c70a11ac29ee495527fdc1282fc35ed9e09701c0b7cb9"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_mdo3vv32/working_001.blend",
+      "bytes": 880782,
+      "sha256": "2a320ba2ca7f570a32f51b0f6f2574cdecfac9c8a0c090e5f364b572993dbd44"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/_blender_worker.py",
+      "bytes": 4669,
+      "sha256": "1883fb4eea65b3a1ff55a09462859b1c71f3a1df470ca55ae940058fab57118f"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/edit_01.log",
+      "bytes": 1256,
+      "sha256": "8fe2df0742bf98f8f3f2f9a1479c9796623e043e51dbd2afb827f582523cd964"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/edit_01_job.json",
+      "bytes": 459,
+      "sha256": "14df807e1125dcf4fea297a77deb7c9384afafdd6adfee1f7085d34254b63881"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/edit_01_report.json",
+      "bytes": 602,
+      "sha256": "e230181f20e585f98846995552305d44aa13658c065e75c29022b61a39713109"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/inspect_01.log",
+      "bytes": 260,
+      "sha256": "c35c53dd9062178255e90439ac3ae0bec70c01ff68bed64783adc4f515286520"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/inspect_01_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/inspect_01_report.json",
+      "bytes": 39636,
+      "sha256": "440a2f5bf04ff00ae0b9ecad0285ee10f5cf81019f842d373342c1fb6164162c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/proposal_01.json",
+      "bytes": 319,
+      "sha256": "93310339fe93202219c84b45d4bbe4dbfa7d03507750da6e6a79c9e27ca8174e"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/working_000.blend",
+      "bytes": 901739,
+      "sha256": "0e9fc872d362746e401c70a11ac29ee495527fdc1282fc35ed9e09701c0b7cb9"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_s25y4qkj/working_001.blend",
+      "bytes": 880781,
+      "sha256": "f3b6c2506291edf13f8c9dbc4db09bb65af7a242ed63e243a3ed704bbc2ab773"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/_blender_worker.py",
+      "bytes": 9921,
+      "sha256": "e830ff5ed96a4b59765a5efdb5d474450c71ae197cc2121588de758241ec6de1"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01.log",
+      "bytes": 1007,
+      "sha256": "61d5d2f7d93b288a7b899153adf6dad6676b9b4ffaee7e86fa32b40c7ae5d516"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01_job.json",
+      "bytes": 42,
+      "sha256": "1ae09e0aa4e7590d7b281f355776ad797040dc2b83c7df218aa36b0fed7a929d"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01_report.json",
+      "bytes": 5082,
+      "sha256": "aac6bde89993953f4fbdbd4b2aeb00829a45e226db4371e33613583511f4e53b"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01_report_front.png",
+      "bytes": 528368,
+      "sha256": "4c429c522479cca655fe2464925c7204f2ffc69dcde6e984908c9e2acf9827e3"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01_report_meshes.json",
+      "bytes": 329373,
+      "sha256": "36854d0f82b837ad8229216bd2e30a9804c60bcb74cc3f10c4e6f1c1f8db3f82"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01_report_perspective.png",
+      "bytes": 560823,
+      "sha256": "51480d3d687fd0cc2870c4b5136cd6bae0c6c4a779e82a6233a3158b26a09393"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01_report_side.png",
+      "bytes": 540180,
+      "sha256": "4650de43dc35e23b1aaa5f0998a6ccaa4b8b360742145b19caa14a3a5ba91f59"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/before_01_report_top.png",
+      "bytes": 508808,
+      "sha256": "09e86df41902b2b1617008d4f5b3442941549c28f60fc5e1cbe20e80a3a85651"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/BEFORE_01_RU.md",
+      "bytes": 4646,
+      "sha256": "90451cfddc9dd3ad827424adeb2a0eeb712a1f57471c93ce5fc4aff790a44806"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/edit_01.log",
+      "bytes": 675,
+      "sha256": "95f720f74fb1cc0be6c957d591772ff31a0560d1bc29c98589fcd5153b50940d"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/edit_01_job.json",
+      "bytes": 459,
+      "sha256": "3e940508021dafbb8275acb258fe9ce4e670a9bfc49a3beca1ce229e559fbade"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/edit_01_report.json",
+      "bytes": 39988,
+      "sha256": "739b68956380e8b4009f617348d1ccba0714136c432492d94579500f2aa2a097"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01.log",
+      "bytes": 1015,
+      "sha256": "d3bd1e691073fca98c9f73ca2f44436661694781269cd72406198a1fd4b46f10"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01_job.json",
+      "bytes": 42,
+      "sha256": "1ae09e0aa4e7590d7b281f355776ad797040dc2b83c7df218aa36b0fed7a929d"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01_report.json",
+      "bytes": 5092,
+      "sha256": "f9a2d795dec3e2b8e546268314d94e55a7742e305896945482ca0f7661723c7e"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01_report_front.png",
+      "bytes": 528368,
+      "sha256": "52650a0303fb3ac59511ed8b53cd1653abbcab8c60c625681f94e2f388bee6ac"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01_report_meshes.json",
+      "bytes": 329373,
+      "sha256": "36854d0f82b837ad8229216bd2e30a9804c60bcb74cc3f10c4e6f1c1f8db3f82"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01_report_perspective.png",
+      "bytes": 560823,
+      "sha256": "8a41b1ced7fa0bcac9a07bedaff34bf0187d50844c49ca1b026e639a2e140239"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01_report_side.png",
+      "bytes": 540180,
+      "sha256": "df81c03c335768b976911d437acb5db4904d8146a96595e1d422f789653269e5"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/geometry_01_report_top.png",
+      "bytes": 508808,
+      "sha256": "089c1c377d2f03bb448866ebf667441f83988f50cc452c2ec1cd72ca49d0c717"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/GEOMETRY_01_RU.md",
+      "bytes": 4664,
+      "sha256": "dae4c6651dfdb9cb568c66f4f5c49fc78445f82dbe6fb97bc6aa356982504733"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/history.json",
+      "bytes": 166,
+      "sha256": "6e597967eb86355476fb63b701303d1d734aac96542e87e0ae465f59ba59bab7"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/inspect_01.log",
+      "bytes": 260,
+      "sha256": "096c556913fb71d49de9987de98730fc75a5012b4c97361f2afde7fca4ee5422"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/inspect_01_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/inspect_01_report.json",
+      "bytes": 39794,
+      "sha256": "79df78a76d5c76c2039c8c1c0fb2870b75b3796aa0688523f6a48fb293937d1a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/proposal_01.json",
+      "bytes": 319,
+      "sha256": "93310339fe93202219c84b45d4bbe4dbfa7d03507750da6e6a79c9e27ca8174e"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/render_001.png",
+      "bytes": 443614,
+      "sha256": "afa68068c89ace1ee4e22bce71348358a108b3b719b33d641d3d878141da31de"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/working_000.blend",
+      "bytes": 880980,
+      "sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_u4d9whqq/working_001.blend",
+      "bytes": 883028,
+      "sha256": "71fe495a3c82e7c54c19b39432c3781bbe9cf292e1a7a758665f27814898644c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/_blender_worker.py",
+      "bytes": 4782,
+      "sha256": "fd065aa3f998ef9dba8c1a3f4dc5e07e8128a57e89b21845c6b8d51c94e5b2d2"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/edit_01.log",
+      "bytes": 503,
+      "sha256": "759237461bb6858b505d8cc542545ad2925a7cb726fa14f0dea719a65b5cee1b"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/edit_01_job.json",
+      "bytes": 453,
+      "sha256": "6491bae12480928fc1c25178aa3f353389cd7a284ff658bea4732df3552eadc9"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/edit_01_report.json",
+      "bytes": 39818,
+      "sha256": "b581b68f2acfffb83f8ab43bd0bc827568305601e936d4a84992bae681621363"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/history.json",
+      "bytes": 300,
+      "sha256": "b29d33b5e5003c092f06b783aa01e9623786998cd4dbc028b1c4b779faecf6de"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/inspect_01.log",
+      "bytes": 260,
+      "sha256": "81a62a33399cf3261191fbaca66ee61eca205a22df70aff29ad5d1a2e61fde5f"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/inspect_01_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/inspect_01_report.json",
+      "bytes": 39636,
+      "sha256": "440a2f5bf04ff00ae0b9ecad0285ee10f5cf81019f842d373342c1fb6164162c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/proposal_01.json",
+      "bytes": 453,
+      "sha256": "c1797695522f9fbf1069e6ffa59efaeae14a3b1fd337285af672c06efda0a400"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/render_001.png",
+      "bytes": 443614,
+      "sha256": "b2ab8f367cbb2d6bcce70337621488d80c1819294e366031819e893ed674017c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/request_1793552904968921000.json",
+      "bytes": 9814,
+      "sha256": "5db7c048020277561d0d35a50d725a2ff5baa9cec23ba211b830b430fd66535b"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/response_1793552904968921000.json",
+      "bytes": 720,
+      "sha256": "ec4e50adcbf431e73f894bd06d5216eeae33f11a7b28b11aaf5a413cc283382a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/working_000.blend",
+      "bytes": 901739,
+      "sha256": "0e9fc872d362746e401c70a11ac29ee495527fdc1282fc35ed9e09701c0b7cb9"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/working_001.blend",
+      "bytes": 856844,
+      "sha256": "61868fdf8951e6c709ffdda5781931d4d37c64b1722b42215c9b225b86b90131"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_ub5mgupd/working_001.blend1",
+      "bytes": 880980,
+      "sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/_blender_worker.py",
+      "bytes": 4782,
+      "sha256": "fd065aa3f998ef9dba8c1a3f4dc5e07e8128a57e89b21845c6b8d51c94e5b2d2"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/edit_01.log",
+      "bytes": 503,
+      "sha256": "359ebe211aa7faa6dc1aefb197be2857d4e7e72d5b0b87c09bf74aa76b215294"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/edit_01_job.json",
+      "bytes": 460,
+      "sha256": "63d322ac6a1acc46bdff2a477fe46b0ff8165bea902d5625ccccf48e3e1eb3f9"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/edit_01_report.json",
+      "bytes": 39832,
+      "sha256": "a966c0b061f58ee4cde763b4731c3e73b9c7c55b065e2303aa9fc4249145d4ac"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/history.json",
+      "bytes": 210,
+      "sha256": "147eccbae68394df3dfcfd068f71715ee4c37984f719f29106bba9bf825ca0c4"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/inspect_01.log",
+      "bytes": 260,
+      "sha256": "089ef4bc4b1fe53a96de3be631a99d8f498f3c219c746e051bfc43cfc6544bc6"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/inspect_01_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/inspect_01_report.json",
+      "bytes": 39636,
+      "sha256": "440a2f5bf04ff00ae0b9ecad0285ee10f5cf81019f842d373342c1fb6164162c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/proposal_01.json",
+      "bytes": 363,
+      "sha256": "5e3d59621b70384313b1022cf60d0c8cfc2a2a25a48a8428fe7fa6942d489f60"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/render_001.png",
+      "bytes": 443614,
+      "sha256": "e1b7f7b13507472461aedaf863d6b246d17781bded6ec6480c666737f0441903"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/reopen_verify.log",
+      "bytes": 260,
+      "sha256": "8765a3903953946f585bc668baa3ff5dcd0887ba5d522178dbe7ebd59fed569c"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/reopen_verify_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/reopen_verify_report.json",
+      "bytes": 39801,
+      "sha256": "6d9ccc91a924d44c3f584538f9dad2896b9ebaa91bfe1c0278c8c14ba52b2e5a"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/request_1793552833396701100.json",
+      "bytes": 9752,
+      "sha256": "acfa210530397336b2028a2256662cef7e2bebfff0d32dc174a470d2affbc178"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/response_1793552833396701100.json",
+      "bytes": 626,
+      "sha256": "1e8cd3298423b150928fc19371531f000f9e75b4dd676977ded724067c2dc590"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/working_000.blend",
+      "bytes": 901739,
+      "sha256": "0e9fc872d362746e401c70a11ac29ee495527fdc1282fc35ed9e09701c0b7cb9"
+    },
+    {
+      "path": "outputs/YZ250_AI_WORK/run_zgdprens/working_001.blend",
+      "bytes": 880880,
+      "sha256": "14c4b0e4da16e8c2dbe015bb19499b2473197d78fa480897dc77ea2346f4cb62"
+    },
+    {
+      "path": "outputs/YZ250_AUTO_AGENT_FIXED.py",
+      "bytes": 17680,
+      "sha256": "275932dcece9e5f37ba3caddfda7c213570f36e3d158419e712d6271be6e2093"
+    },
+    {
+      "path": "outputs/YZ250_AUTO_AGENT_GEOMETRY.py",
+      "bytes": 27188,
+      "sha256": "d47eb5e1d3dbfb9fa6c27fbe7bca1b791a339064899f931403f6aa4fc79a72c0"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/latest_result.json",
+      "bytes": 992,
+      "sha256": "38aa2521a6ecb42d509297915ca224a8145e598d717369912d4b4927efc27c67"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/_blender_worker.py",
+      "bytes": 9921,
+      "sha256": "e830ff5ed96a4b59765a5efdb5d474450c71ae197cc2121588de758241ec6de1"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before.log",
+      "bytes": 1039,
+      "sha256": "4ef5effa45b0dac5dda7a3bb225fbecadaa161f22be5de573feb410d1413d1e0"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before_job.json",
+      "bytes": 42,
+      "sha256": "1ae09e0aa4e7590d7b281f355776ad797040dc2b83c7df218aa36b0fed7a929d"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before_report.json",
+      "bytes": 5117,
+      "sha256": "2bbf4671169a0b8e46f5da38204a06a14ccdd1409afb0848a49602846674ce98"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before_report_front.png",
+      "bytes": 528372,
+      "sha256": "3296fb38b61a355a0483016ccd5ed3f6fc51affb7a314fea0f52078d268a791d"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before_report_meshes.json",
+      "bytes": 329373,
+      "sha256": "36854d0f82b837ad8229216bd2e30a9804c60bcb74cc3f10c4e6f1c1f8db3f82"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before_report_perspective.png",
+      "bytes": 560827,
+      "sha256": "4e1c816a4df02ca3be239507031daca525436d2bcda81c81c27f59f95029cd47"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before_report_side.png",
+      "bytes": 540184,
+      "sha256": "3cc1ce5ebb801ae11cfd16f69d6f46face40df70b4155ed503c1ed385e3581f9"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/before_report_top.png",
+      "bytes": 508812,
+      "sha256": "a60b5ef994f9265e1373d58fcbd837f61ffb1c676973051fd3dc7d15459d2e04"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/BEFORE_RU.md",
+      "bytes": 4629,
+      "sha256": "38e5c6b1dd4cce70a474c58c6c9b67170d003d076e3290aab7ae619d32704a81"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/input.blend",
+      "bytes": 880980,
+      "sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/inspect.log",
+      "bytes": 264,
+      "sha256": "6b61f918ec15138df8e06e7e0898bcb0f6469d03122e2885f15acb8f5ad3323d"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/inspect_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/inspect_report.json",
+      "bytes": 39794,
+      "sha256": "79df78a76d5c76c2039c8c1c0fb2870b75b3796aa0688523f6a48fb293937d1a"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/plan.json",
+      "bytes": 1710,
+      "sha256": "24133f9d81d7ed5a1dc4d07536d445ee1621f0e74816159ff92abeb0736ceb3b"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/request_1793553573714720300.json",
+      "bytes": 6437,
+      "sha256": "c39a482021730f2587899d090b484b67949c4f79e74acb1c9717d04d47e4df9d"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/response_1793553573714720300.json",
+      "bytes": 779,
+      "sha256": "be72192645f2d75831a648c5ef51725aaf62a7361e7ac3abf8f573cc913b6ea2"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/_blender_worker.py",
+      "bytes": 9921,
+      "sha256": "e830ff5ed96a4b59765a5efdb5d474450c71ae197cc2121588de758241ec6de1"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before.log",
+      "bytes": 1039,
+      "sha256": "c70aeb87de1244b1c707bef8804b3ad5aab0cb588ba5a211f7020a0d10c7d299"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before_job.json",
+      "bytes": 42,
+      "sha256": "1ae09e0aa4e7590d7b281f355776ad797040dc2b83c7df218aa36b0fed7a929d"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before_report.json",
+      "bytes": 5117,
+      "sha256": "98077e39ba9cccc433feebd0cc55684b7b6f8251b4383a92c702c00682ff5030"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before_report_front.png",
+      "bytes": 528372,
+      "sha256": "b7a158fda34049ce97c6edf20844f1ff443c748b58002bc53cb86ca121a79165"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before_report_meshes.json",
+      "bytes": 329373,
+      "sha256": "36854d0f82b837ad8229216bd2e30a9804c60bcb74cc3f10c4e6f1c1f8db3f82"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before_report_perspective.png",
+      "bytes": 560827,
+      "sha256": "49d07ae32dfc8bd8e3a3c2ef099d3ce55e17c724d4e0aa89bd9bd365dd21eced"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before_report_side.png",
+      "bytes": 540184,
+      "sha256": "c2c0f319a1cb36aafb27182ff559561819eace238aca027cd543b2e3e79de4c8"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/before_report_top.png",
+      "bytes": 508812,
+      "sha256": "ded683f321b216c272d5eb1109434346481fab2133c5ec6a31b73708c47c1682"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/BEFORE_RU.md",
+      "bytes": 4629,
+      "sha256": "93070d915fcc3dc1374a8b568456be3363295bed9596a08e135a8d0382866a36"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/input.blend",
+      "bytes": 880980,
+      "sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/inspect.log",
+      "bytes": 264,
+      "sha256": "e1f47767bfd38edd350aa794e45a222c4c9bd56fe955ed11a2969c78acabf7d2"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/inspect_job.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/inspect_report.json",
+      "bytes": 39794,
+      "sha256": "79df78a76d5c76c2039c8c1c0fb2870b75b3796aa0688523f6a48fb293937d1a"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/plan.json",
+      "bytes": 1405,
+      "sha256": "a2c97f40e94d939e8522fab4fbaee0668009f6f92210fd6aaf07719eddd32360"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/request_1793553617104009500.json",
+      "bytes": 6283,
+      "sha256": "132ff5e8aa51828cf10206ba7f4597b04892c8383d713bf0799d353e32baf32d"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL/proposal_wylh2dlk/response_1793553617104009500.json",
+      "bytes": 557,
+      "sha256": "ee6ff677cce5a736bc90c5f79ec10e0fa88cd87732436c2cd1c7abfd610de7fa"
+    },
+    {
+      "path": "outputs/YZ250_CHAT_CONTROL.py",
+      "bytes": 6892,
+      "sha256": "b668ae5b406b4317458b80816d79ed6ae7c846d4f4f7006e7628674a356c1f4e"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/CONTROLS_CLOSEUP.png",
+      "bytes": 1963696,
+      "sha256": "2e1c318c47999caf32e55677c63baad0dd7d5de978a7ced1b8ba2c948efa6a78"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/details_report.json",
+      "bytes": 869,
+      "sha256": "a39604f14b93e0a39ff461ac67b0bdc63fc06b4a3bea6bf748a6a5a098f008ca"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/ENGINE_CLOSEUP.png",
+      "bytes": 2412349,
+      "sha256": "a967820dc2498fc341c57b6a7954aa22a2266ed1d07ffa615926bf48e8a07310"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/FRONT_BODY_CLOSEUP.png",
+      "bytes": 2243488,
+      "sha256": "b9e76b68680dc79c002960e54bc877d2a0aab9621cbb72aec52a08f7376e93cb"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/FRONT_WHEEL_CLOSEUP.png",
+      "bytes": 2182353,
+      "sha256": "e53323bacecc78e70d6092fc3f160e1992a3b14a5ac11d5d4b648971b21c800f"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/OVERALL.png",
+      "bytes": 1798722,
+      "sha256": "f5fdb25d25cb8fc08204694e9a59fcabb883f3b17c1d35df23f43b818aa15191"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/VERIFIED.json",
+      "bytes": 692,
+      "sha256": "cfc652af46c33496303ee546dd1e41e65d2d2dbbca09cad98992affcc5304d1d"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/YZ250_DETAIL_05.blend",
+      "bytes": 3022207,
+      "sha256": "08dd0ffbff155514f89f9fb8d71a8a3cc706e399b4397091489c24ee1976d65e"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/YZ250_DETAIL_05.blend1",
+      "bytes": 3021767,
+      "sha256": "27a8df3b647f7d3e2e7b7ba22f1820a1be9aaaf3280d0f6a1ecf71bd6ad3aaed"
+    },
+    {
+      "path": "outputs/YZ250_DETAIL_05/ПРОЧТИ.md",
+      "bytes": 3430,
+      "sha256": "40b7b1cfe1504d8ee018e6c28f23f39bef7b030ff2b48f1328f014b7d27feba6"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/BUILD.json",
+      "bytes": 463,
+      "sha256": "378651ba75a5dd7453aab50c8fb6f5487c1df953f5001268078c41b313978668"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/CREDITS_AND_SOURCE.txt",
+      "bytes": 776,
+      "sha256": "a6b3a8fe2bbecc5b2c20513b9eaefe6655328f47f883e25bd756d828d22b45d8"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/ENGINE_LEFT.png",
+      "bytes": 1713817,
+      "sha256": "65170ddbb321ffd83d2e32ff1be8bc1dda68df611e6d03f6beedfa5bad67e4f6"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/ENGINE_RIGHT.png",
+      "bytes": 1766499,
+      "sha256": "1ebfebba408b6b36fec1552fb1aeceaac2f03a4a64707af72e889692afaf49e8"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/FBX_ROUNDTRIP.json",
+      "bytes": 177,
+      "sha256": "6b8766554e542e1b3f13509ea19023314670ade8cf6154ad1da867d405c8285b"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/PREVIEW.png",
+      "bytes": 737725,
+      "sha256": "e8ccd2c9f23021a521d9b80464fd9df17a45bb0cf5b053af88f61fc822d90c18"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/REFERENCES.json",
+      "bytes": 406,
+      "sha256": "41350ac257708c9af76911d59d02ff403ec91d5c3f483317384f739e93280f14"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/VERIFIED.json",
+      "bytes": 772,
+      "sha256": "22b43036f1bbb3faf09ac5b82f1cb764d1e87119448d63c9895b0de4b233dfb6"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/YZ250_SUPERMOTO_ENGINE_DETAIL.blend",
+      "bytes": 17501373,
+      "sha256": "6815f717eb01f9f0c82d97d151c40e6a273f3655649e9e72b94e81a9097550de"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/YZ250_SUPERMOTO_ENGINE_DETAIL.blend1",
+      "bytes": 17501373,
+      "sha256": "14e76021ec845152e19a3eb6c47440622bdfd7b1835c43f03961686056f8cef2"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/YZ250_SUPERMOTO_ENGINE_DETAIL.fbx",
+      "bytes": 8360844,
+      "sha256": "31a7ad552da3818301c22da80cb2a3cb29cc6ad9c83d4a5a1efd6d2f0ea1b85c"
+    },
+    {
+      "path": "outputs/YZ250_ENGINE_BAY_08/ПРОЧТИ.txt",
+      "bytes": 741,
+      "sha256": "91e705c4c80b52889c716fe16df69ac019f4ef47160f98ac1ae96be55f15370d"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/adaptation.json",
+      "bytes": 555,
+      "sha256": "f03e864396ad128d594747c2fcbf45c4390027414406ba5498613f088ec01166"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/CREDITS_AND_SOURCE.txt",
+      "bytes": 776,
+      "sha256": "a6b3a8fe2bbecc5b2c20513b9eaefe6655328f47f883e25bd756d828d22b45d8"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/FBX_ROUNDTRIP.json",
+      "bytes": 239,
+      "sha256": "2f7c2c5232edeadb6ae5c1485ac434b3fd7489229ca71e9377c8cc97c053400e"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/FINAL_COCKPIT.png",
+      "bytes": 956938,
+      "sha256": "29ac20de227280bcd23aae6aa609f442fb01e8b20ec4d05b890b2e254c32e443"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/FINAL_PREVIEW.png",
+      "bytes": 733644,
+      "sha256": "cd39dff731efdf501de6d3192188aaaaf9d1986ecdae2a4e02e0671aa13c0616"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/FINAL_SIDE.png",
+      "bytes": 525671,
+      "sha256": "63a63b026b54fb27c99de01bf6a00853b0ce89fbaabbff23a93ac80fbb73a5ca"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/OPPOSITE.png",
+      "bytes": 723690,
+      "sha256": "207702ba10e9b4fd93d0842fac0cf7c47e364a5d743e482a95666c49be8d173d"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/PREVIEW.png",
+      "bytes": 730748,
+      "sha256": "23e6150dbe316c9c37bf0d5cdd2884f445a572add9125cae28891161d49a8c0f"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/SIDE.png",
+      "bytes": 632050,
+      "sha256": "fd82b2b7523c0baa558c31835fb6ad85710e82b98761ec1ae5bab1a96a3d4371"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/source_report.json",
+      "bytes": 580,
+      "sha256": "306c634eba8b8dee3b892a3f20a49fd440b6da5a687eead2641a44fc099332a8"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/textures/YZ's Hybrid Mod Diffuse.png",
+      "bytes": 3769008,
+      "sha256": "bb191d7ff3a810a508e2202cd2dd52c0ab06cbc3668ac916304931194e90c1f0"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/textures/YZ's Hybrid Mod Norm.png",
+      "bytes": 1524627,
+      "sha256": "72c3d28326d780328348a88f493dfe47a0453683711f02c975d20833c806946a"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/textures/YZ's Hybrid Mod Spec.png",
+      "bytes": 2152029,
+      "sha256": "933807cab56937969183f66aaebf340869449848153a49c235bf8cef3c05e1c8"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/VERIFIED.json",
+      "bytes": 894,
+      "sha256": "dfd4341260be2835c41d510991ada3f8f676a8cffbfd16879ffece553b054906"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/YZ250_AUTHOR_BASE_07.blend",
+      "bytes": 13891948,
+      "sha256": "b84c4e518ed6aa1b424459742578b0def2ddfe08adf2d343b0dbe95d1fa4e965"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/YZ250_AUTHOR_BASE_07.blend1",
+      "bytes": 13891228,
+      "sha256": "a261a66b03d52183130647309092071fae621303407c1cfe81933082ac27ecd1"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/YZ250_SUPERMOTO_AUTHOR_BASE.blend",
+      "bytes": 13925825,
+      "sha256": "5cf95b2455921426153f4bf06b293c67d94f21ceb2c2874d430381c996f4a7c0"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/YZ250_SUPERMOTO_AUTHOR_BASE.blend1",
+      "bytes": 13928277,
+      "sha256": "702420d34b94d72d1b05e83084f400a1c15c426e43b0cd8ccc8f39555cabad91"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/YZ250_SUPERMOTO_STATIC.fbx",
+      "bytes": 7780972,
+      "sha256": "ac04673bae94104b28ecc5fe44a502d29430d09e683dc28aa75db5b86d0d2fe3"
+    },
+    {
+      "path": "outputs/YZ250_LICENSED_BASE_07/ПРОЧТИ.md",
+      "bytes": 4266,
+      "sha256": "a17455b8e7c020617ed73523c318e6f71ee179cf07d2f0e414ef723b04a056d6"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/build_report.json",
+      "bytes": 1131,
+      "sha256": "5077bc57a2494571054822a4ee97f78d4a60063dd8f2def0158a32c651eab95c"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/CHASSIS_FRONT.png",
+      "bytes": 811087,
+      "sha256": "2443dc558fb9f10d835cdeaa8690e4bd2c9ce3b13ee1c082523f6ec0209662c2"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/CHASSIS_SIDE.png",
+      "bytes": 1056346,
+      "sha256": "82b5b97f7b78a935642db1481660735a40f5375ab3263bec57f49c9e976feb95"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/CHASSIS_THREE_QUARTER.png",
+      "bytes": 1088355,
+      "sha256": "303104b0a98ffb85f3a54fef0c57912538d2fbd2455507e5d6cd63436cac0d11"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/FRONT.png",
+      "bytes": 800491,
+      "sha256": "10b2130c5e5260a2ec3ea5a916bccaaa34ba9897b388106f2f469ae5dd7c5195"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/SIDE.png",
+      "bytes": 1043602,
+      "sha256": "2a45f9ea74fe85109d5258fb397b61161bdfc9cd8ad252810d273c8159874e9b"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/THREE_QUARTER.png",
+      "bytes": 1066913,
+      "sha256": "512ee51db4ef85a3c50e0a82cf72e2788540922f91517675919b343629ae9c06"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/VERIFIED.json",
+      "bytes": 428,
+      "sha256": "0c031ae10b8c154e6a7806250a9e65c2c59c646c358c944d87d7989ccc266ef5"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/YZ250_STAGE01_WHEELS.blend",
+      "bytes": 1095144,
+      "sha256": "26abb9bce5e30528768d5dea42c75753d43984533e3db9e5c971b7e3f5fa1adf"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/YZ250_STAGE02_ROLLING_CHASSIS.blend",
+      "bytes": 1118641,
+      "sha256": "9b387f2f2510a24ed82395397cd915e9c664a284fee2b6c55d9b13041b15f1d8"
+    },
+    {
+      "path": "outputs/YZ250_MOTORCYCLE_STAGE01/YZ250_STAGE02_ROLLING_CHASSIS.blend1",
+      "bytes": 1118648,
+      "sha256": "73161f509b00998f37e8516955f399d092061df0961a86beb7cd6e43a5ace7cc"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/01_RIGHT.png",
+      "bytes": 792323,
+      "sha256": "f7a4dfb15807cba45e2b64337b0c5c999935a22b96dfd2f403bab98fd97a6eb0"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/02_FRONT_RIGHT.png",
+      "bytes": 868959,
+      "sha256": "07cb0649bce707db4f1fdfeaf0ae0bcd1892211f833441a034ce8eac70d44225"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/03_FRONT.png",
+      "bytes": 445861,
+      "sha256": "6c96f64fd4ac0cca5a69df294aca7a7959c0416c15fc912711eff2325013a7c3"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/04_FRONT_LEFT.png",
+      "bytes": 862457,
+      "sha256": "4bce6038d0be43c8b91780e2a57d1bcd210d448aa8424b330d58d3c0d04cb087"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/05_LEFT.png",
+      "bytes": 795093,
+      "sha256": "99397d8ba3836d4d49a043a25e5886e54a51152bf55a7f958226ef0b0ff2ee8d"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/06_REAR_LEFT.png",
+      "bytes": 868158,
+      "sha256": "9d0b7de49ef77482e6a684586fd0d34e52d659a68b09113abc1293f5e3989f5f"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/07_REAR.png",
+      "bytes": 509199,
+      "sha256": "162826a59199ddf5395467f7d2b9f54bc2d9402ca07f0333b8e1bfa321c9fe0b"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/08_REAR_RIGHT.png",
+      "bytes": 886837,
+      "sha256": "206cc97e43722ba026ee4c8f3712b5023a47e5f4b858550ce54635020c7b90ea"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ALL_SIDES/09_TOP.png",
+      "bytes": 722880,
+      "sha256": "afd8f1c02dc6360555ade96937eea3dbe89cf598a1b1bcd0669d453245067120"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/BUILD.json",
+      "bytes": 322,
+      "sha256": "b387898f32d7834d71ed8342a0002e2ffcee3ab0e9b6d6b0772c9faa161dd805"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/CHANGES.json",
+      "bytes": 718,
+      "sha256": "61f5ce6110c3ae4fb933fd83fa73f24a1ba9df5e6ad3551944671a908394d93d"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/COCKPIT.png",
+      "bytes": 917502,
+      "sha256": "e82f7c8d9f290e49d98b2212044aa41c869dda4f7528a1280145d661f2922efc"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/CREDITS_AND_SOURCE.txt",
+      "bytes": 776,
+      "sha256": "a6b3a8fe2bbecc5b2c20513b9eaefe6655328f47f883e25bd756d828d22b45d8"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/FBX_ROUNDTRIP.json",
+      "bytes": 217,
+      "sha256": "f1d2706d1ad0cf39daf3b2579a59a621e8442b37d086fee0ce6edb89c4a28d30"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/FRONT_BRAKE.png",
+      "bytes": 1330593,
+      "sha256": "2e5be9d015f251843bb9e748abd45df1f4166234768755f4c8a081627c273a4f"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/LEFT.png",
+      "bytes": 916986,
+      "sha256": "80dbeeb2c56b9446671e5f7d2e2ccc2f260b12d2d7b4bc161d415ce8c72fe67e"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/PREVIEW.png",
+      "bytes": 741846,
+      "sha256": "2246dc6ecaef77072f4058ff65622000769e3a30e00d6027a9df36f86105b4de"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/REAR_DETAIL.png",
+      "bytes": 1511379,
+      "sha256": "94f0c0d4ea03ab853fd566e15227a3e374bfb515523603537c0c46da0019cbbe"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/REFERENCES.json",
+      "bytes": 532,
+      "sha256": "fc9f7a7f0227512eaa92f4e467f7ff272548915b6e1c02a91ee4ccbbf6347f11"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/RIGHT.png",
+      "bytes": 928896,
+      "sha256": "307c4b47b7cf98510f0bcff17e5792b4c33f31af6a1756414fee31928306bf26"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/VERIFIED.json",
+      "bytes": 992,
+      "sha256": "38aa2521a6ecb42d509297915ca224a8145e598d717369912d4b4927efc27c67"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/YZ250_09_ALL_SIDES.zip",
+      "bytes": 6734995,
+      "sha256": "46e4f02fef3c8a4352f29ee2e190ccd99be0d15545e8d3d84caf1ce3734437f9"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.blend",
+      "bytes": 30267183,
+      "sha256": "402227d462383dfa7dfbf21bf6911afa2656e72fce14b0ab65131efe3156de6a"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.blend1",
+      "bytes": 30267183,
+      "sha256": "1da720b940492519546a7fe331debd79a64e2235cbbae9f6d9aa1a3e54d870ee"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.fbx",
+      "bytes": 13215644,
+      "sha256": "7d3be3935a458064cd2233fa864b243c2ae0b59a3486197b8b79a19669231a88"
+    },
+    {
+      "path": "outputs/YZ250_REALISM_09/ПРОЧТИ.txt",
+      "bytes": 528,
+      "sha256": "197f7ffc51dd5b9c740c17fa638bc90e5d3e9153b11e53578765acf3cad7e8e0"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/changes.json",
+      "bytes": 530,
+      "sha256": "a90e9b7bca5dd52ad8add9bfdd048cd4f3b13c08aea8970ab0e3735a43a2d353"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/FRONT.png",
+      "bytes": 1158634,
+      "sha256": "b083c110be082bf050a2f3e61da53ccca174a2272463f376a6eecfdb81be7b16"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/LEFT.png",
+      "bytes": 1499532,
+      "sha256": "1b86d2e3c10b02b798654c341089aface2d328cc752ea48241539a247e49dc73"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/RIGHT.png",
+      "bytes": 1527482,
+      "sha256": "46ccbc920fd9ee2c9179032ed1170ef1cfe314d8c55ed93d0384fdc7f7f414c3"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/STUDIO.png",
+      "bytes": 1527954,
+      "sha256": "f4dda9a832de5ab4b3f74ee547343136d7ce5cc0726df58b69dd1b1bfb13b01f"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/THREE_QUARTER.png",
+      "bytes": 1574152,
+      "sha256": "a60b74efbfbfe63ec458c8767c17cf01ee47fa1e8d738e08375ea7d3c5530510"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/VERIFIED.json",
+      "bytes": 654,
+      "sha256": "56a18b210a91afe43380615db90bd5e2c132c1b154deab897a271ff84c8f531a"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/YZ250_REBUILD_04.blend",
+      "bytes": 2421455,
+      "sha256": "c3f18cdb555d7025d879548d5c18b91492e042259faab1554d91d2bc13388228"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/YZ250_REBUILD_04.blend1",
+      "bytes": 2422031,
+      "sha256": "64f53cd10e09a94a850040fc5db6c65f47007a1416ebc2db1b4040a1756ca359"
+    },
+    {
+      "path": "outputs/YZ250_REBUILD_04/ПРОЧТИ.md",
+      "bytes": 2973,
+      "sha256": "b5ae8dbd2df1e6af7a759221b26d31d4cbaa9545022c1aae0850d7d7ffa9e5e3"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/11-2026-YZ250TL-DPBSE-US-01-YY-07-RGB.JPG.webp",
+      "bytes": 43844,
+      "sha256": "81ae8e0248a95f11abaf8f26d245d9364cd6d856100a061d875c5b0a2c808d12"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/11-2026-YZ250TL-DPBSE-US-03-YY-08-RGB.JPG.webp",
+      "bytes": 153480,
+      "sha256": "adf31d905d3521b56c31d6655479af559e46192816afc6940c60da215b28874e"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/11-2026-YZ250TL-DPBSE-US-04-YY-09-RGB.JPG.webp",
+      "bytes": 137480,
+      "sha256": "dd988c385bbbc80bcceb7053160cad5fa59d4e08f6e33b7a85acf2c12d8d74a7"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/11-2026-YZ250TL-DPBSE-US-05-YY-10-RGB.JPG.webp",
+      "bytes": 45384,
+      "sha256": "4900c7b574a7782d43dfa2eb81ef9fa9d3f83dfb04774c5eb99a52706832d9be"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/11-2026-YZ250TL-DPBSE-US-06-YY-11-RGB.JPG.webp",
+      "bytes": 136900,
+      "sha256": "4e6d8547ecb24faafebb58de82a5e3e05c07db4cd44077ac3588e7581bf7fc9a"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/11-2026-YZ250TL-DPBSE-US-07-YY-12-RGB.JPG.webp",
+      "bytes": 153600,
+      "sha256": "0bdfba9ad586dcf5df45cee1136883d685b50a94a3c6f79b21688030afce7585"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-001-03.jpg",
+      "bytes": 167074,
+      "sha256": "fd53f6e68f326054a30a56730750203660d24cc1935b0878efaefe88a86c138f"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-002-03.jpg",
+      "bytes": 175555,
+      "sha256": "b8e62cb26321563cf308708973509628dd8845db63f0fa2ce25ddecc6eb78c2b"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-003-03.jpg",
+      "bytes": 179077,
+      "sha256": "4f6f8b4dd715134849b86f6c10788b5b643b69a15c38e15abd4a904e5a8b8578"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-004-03.jpg",
+      "bytes": 181042,
+      "sha256": "925ec80257cd67913358a3f7708f73d4c37961a35c6ed05a96c3728788bbd4a3"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-005-03.jpg",
+      "bytes": 180918,
+      "sha256": "c5e1b1bdb1ce54631512b13102f98fbc68bb2aea006b4e2d3e2fe65c1d8a7ce5"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-006-03.jpg",
+      "bytes": 177015,
+      "sha256": "723b64e5b218790606bdec5b1dddd715547e8255e6e740dfb983ec9d0dafcfed"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-007-03.jpg",
+      "bytes": 173772,
+      "sha256": "967146083106de53c810c381f096aeb4eeaa883e93402efeea0bec4ba4ed35bf"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-008-03.jpg",
+      "bytes": 169658,
+      "sha256": "8466780f1c0f192475ce449369bd9fb650256797471d991d5a3c4faac5960d4b"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-009-03.jpg",
+      "bytes": 163051,
+      "sha256": "b4408b990ce6d0a28a42f450260fb46ffa6c32ad8162da573afe2a0b59c59a44"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-010-03.jpg",
+      "bytes": 153393,
+      "sha256": "07d19c7e8a77cd6c2b93f93216b5fe50df15393a9a2aef837f814459b6232aa8"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-011-03.jpg",
+      "bytes": 137447,
+      "sha256": "e8fec50c886fe9e280d7f2d0b1efc288b60cb04adc62da4d9cfdfa7077dbe1db"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-012-03.jpg",
+      "bytes": 112926,
+      "sha256": "af21ed8e10a014f601802ca1ee4a84c6aaa11970f3b690f9cd0bbab22b670680"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-013-03.jpg",
+      "bytes": 88605,
+      "sha256": "5ae1ac8117e3b98438c3dcd1cdce2fdaeda2dfcca2f69f53d467df299f2161bb"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-014-03.jpg",
+      "bytes": 72080,
+      "sha256": "3235fb9e6aaabd8244cdc5a67f7545dc360fc2d57bbe2b27e295d8d228b05eaf"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-015-03.jpg",
+      "bytes": 92182,
+      "sha256": "0dde5034db80064984e4f311e60acc23a1c149d53091ef6fb5f9fb0559586041"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-016-03.jpg",
+      "bytes": 116670,
+      "sha256": "e9a1be5db890b08a90e6e10ba0558fc1288c786479dc2706d97d739111bc7fdb"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-017-03.jpg",
+      "bytes": 139528,
+      "sha256": "47e7a1a5ed71f2db963a2a53966988dfecb068e1f7570c79abb578a20161fc6f"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-018-03.jpg",
+      "bytes": 157023,
+      "sha256": "ccfaa6ff7451567fe7348d605861f9d1035af751028c222b2a3c2cdc33af82bc"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-019-03.jpg",
+      "bytes": 170319,
+      "sha256": "c5f2dbc4d310a4bf06c88f2d21739d19d69a2558268f48b555cf34d5c77e6bec"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-020-03.jpg",
+      "bytes": 178208,
+      "sha256": "b011d877ed626787c27d8f58d28f0925cd5493eb07f1cde75576ecbc4ce78be7"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-021-03.jpg",
+      "bytes": 182932,
+      "sha256": "6c692eba3c1fee963bb5480d16831b2fb786f038afae6944e29e86894d63d6a9"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-022-03.jpg",
+      "bytes": 182255,
+      "sha256": "b75ad74d902070ed245701d42297b9b6e3c08400ab35d55cbae4be5afc4d947f"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-023-03.jpg",
+      "bytes": 179886,
+      "sha256": "447a9cf2fbdf6084e45a01c7f894891020859dd8fcd8267e4583fecca4f63c50"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-024-03.jpg",
+      "bytes": 177059,
+      "sha256": "ca0097c31f1c91af6ed70fe68516935367cd2421d66c017a1d31f17c6b2d0e08"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-025-03.jpg",
+      "bytes": 172476,
+      "sha256": "d03e67f99c3f73ead108f1f4fb6acd3bd97e029c2f5970abd8f402cf9848d46d"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-026-03.jpg",
+      "bytes": 169069,
+      "sha256": "f85b1957c4a77e89e16d482241931795a4acf49970486ac770b8c8debe4035ba"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-027-03.jpg",
+      "bytes": 160759,
+      "sha256": "a8e4d34915a984b0628090d0d5347ab5e1e9c2909205b5c50bf2d35cf79f983b"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-028-03.jpg",
+      "bytes": 150153,
+      "sha256": "d1be857b890bd3e916cfd2dd58233f06b03772c8a60a5a8cdc1babff5603918a"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-029-03.jpg",
+      "bytes": 135704,
+      "sha256": "376f9feb182fe97283f56dd5b42e1994481ae48788dd0d83e9cf9f6b8d275ee9"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-030-03.jpg",
+      "bytes": 112372,
+      "sha256": "9170cf8f182b1250b2976fa85d026965b1466791af4f0d3e8fd18a6abec1fa32"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-031-03.jpg",
+      "bytes": 88305,
+      "sha256": "9469b92b19eec440318ae02f5a1ea1ecf5cd68176aac09b9c8f62eb44f1478c9"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-032-03.jpg",
+      "bytes": 70662,
+      "sha256": "97b6ccb3c75a7ab74487045286b873d16e07a4daf72aa6d64ed266851ba0e904"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-033-03.jpg",
+      "bytes": 88751,
+      "sha256": "4adcbb800ee6d8a11edd349823c1546fbcee638c5cfc8f83a4e5217951bd2b48"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-034-03.jpg",
+      "bytes": 113168,
+      "sha256": "15ab0085ba7155e22ccbc55ef078bb34dac6909f904a534df7b9ff5058bc0034"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-035-03.jpg",
+      "bytes": 136721,
+      "sha256": "4496124f8bc9a6d6b9eb648e0a8e121e493eef05c6dc06337a734444baadcbcb"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-360-Degrees-036-03.jpg",
+      "bytes": 153691,
+      "sha256": "311d26d624b066491ad38c582e2543f66e29f7abac010f5ed8385132b22ad9af"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-Studio-001-03.jpg",
+      "bytes": 165104,
+      "sha256": "7a9449779d1f84e96bebb35e57a891518684a6911f4ee2770b917ffc401c47f8"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-Studio-002-03.jpg",
+      "bytes": 178506,
+      "sha256": "6c67905031cef8723fb55accd10a38ce0483f2e2febc162b36dd836b5b44235a"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-Studio-004-03.jpg",
+      "bytes": 71982,
+      "sha256": "24c3f46fc9716843936cfc93fdff105c141c1e44faaea8338feda39c6aaa8f46"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-Studio-006-03.jpg",
+      "bytes": 179931,
+      "sha256": "85696934d5cd9021502cf8128308b807e4b4a8d2f0bf06c9fc657e57e1adbeb8"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-Studio-007-03.jpg",
+      "bytes": 164818,
+      "sha256": "d9021deacc4b93166748922b1a9cb2b0c9cc4f2da51e84f55fd2990e4d4d6c55"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/2026-Yamaha-YZ250LC-EU-Icon_Blue-Studio-008-03.jpg",
+      "bytes": 70349,
+      "sha256": "83e0a6396f5b8150b79d30d7a874d7ccbbf7ebb099d71fb56d62b7cb6089333e"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/sources.json",
+      "bytes": 16149,
+      "sha256": "29cc2a450274670f6967e0313ae48b00b9cd0dcca50cdf21c6d57a6569abfc22"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/workspace_report.json",
+      "bytes": 510,
+      "sha256": "5bb242f353bc51aa04eff1b872f08c2144e8c47f6862630df843fcacd3a29866"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/YZ250_MULTIVIEW_WORKSPACE.blend",
+      "bytes": 6471254,
+      "sha256": "4bf1634d5bed5998cde3f2a615cd767bfebf89326aaa31f10056c74b5e835f9b"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_LIBRARY/РЕФЕРЕНСЫ_И_РАСХОЖДЕНИЯ.md",
+      "bytes": 4978,
+      "sha256": "73cf8f15e1eeff9a23f33850c7dca3123268c3edc7a0d5f06ee9c326e0201cfe"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/changes.json",
+      "bytes": 861,
+      "sha256": "058b3a323d29a6fa8889417074f3559b383e6bcd8d4462181d36c4203125db11"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/FRONT.png",
+      "bytes": 807708,
+      "sha256": "882cffed539efafd9dda699943a0a00ae8806a51dc508503a16a2e6b521446a8"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/PRIMARY_REFERENCE.png",
+      "bytes": 898121,
+      "sha256": "02e50eb402c7a0d9aea2998035e5429d38052ce9965ea3643cfde16e62536dde"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/SIDE.png",
+      "bytes": 1059462,
+      "sha256": "212f25f9ad8580b3ec65cd7612310916120b559b9e35c0c0d29b96f155943ff5"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/THREE_QUARTER.png",
+      "bytes": 1087679,
+      "sha256": "ee367ea7b411f502aa922c35a727f0ac418b2cefda6f623564f0522cc4ce763f"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/VERIFIED.json",
+      "bytes": 427,
+      "sha256": "a9f0e9134f25f382554b57393734e8f1868904781318fa92b5f15179c343a2b7"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/YZ250_STAGE03_REFERENCE.blend",
+      "bytes": 2008107,
+      "sha256": "3b5c66e90c0eff11139c11bbe5d1e8afc8fd6ea850d1654a51d59e50b92ca4e2"
+    },
+    {
+      "path": "outputs/YZ250_REFERENCE_STAGE03/YZ250_STAGE03_REFERENCE.blend1",
+      "bytes": 1117900,
+      "sha256": "330bf63ee2ab5903d8a65c72b81608f04766c9db44a7632db232686984599f20"
+    },
+    {
+      "path": "outputs/YZ250_SUPERMOTO_06/COCKPIT.png",
+      "bytes": 1825792,
+      "sha256": "839e68ef3ae9318ee0e4a92414bb4268799efd48d19d20a8d87b3f6814bb53a8"
+    },
+    {
+      "path": "outputs/YZ250_SUPERMOTO_06/OVERALL.png",
+      "bytes": 1762855,
+      "sha256": "a7fdde17cdd3cf6b6a39a2a0fcbe2ee7134251b045e7cef11cb2695c8d8785bf"
+    },
+    {
+      "path": "outputs/YZ250_SUPERMOTO_06/SIDE_LEFT.png",
+      "bytes": 1556416,
+      "sha256": "b8bac16c0e9b8a47a7e0f046b62ce475782f9fbd53cb1da45f0dcb06a70514fa"
+    },
+    {
+      "path": "outputs/YZ250_SUPERMOTO_06/variant_report.json",
+      "bytes": 721,
+      "sha256": "3148d3902e6b11dabbdb22348d70dfb37de1844e0da954a301f3b006d5e07c72"
+    },
+    {
+      "path": "outputs/YZ250_SUPERMOTO_06/YZ250_SUPERMOTO_06.blend",
+      "bytes": 4183306,
+      "sha256": "e25fe1aeeef140f235aaf93d990b714ba21814528ed567f2ceb5b565c2acc61d"
+    },
+    {
+      "path": "outputs/ГЕОМЕТРИЯ_ЗАПУСК.md",
+      "bytes": 4215,
+      "sha256": "34df3399e299b9204d45e73369235fd6ce5b3442eb6e3a88a9a474f0ad3b8177"
+    },
+    {
+      "path": "outputs/ЗАПУСК_И_ИСПРАВЛЕНИЯ.md",
+      "bytes": 6162,
+      "sha256": "ab59bce48cf1a5f7674924c28123605d87e1314fc2ce02d2f10d9d848ee89751"
+    },
+    {
+      "path": "work/adapt_author_base.py",
+      "bytes": 6452,
+      "sha256": "cc9c409342d873a07cfbf7f08270bbae813f4bbb42d548806f3f09ea9632d52f"
+    },
+    {
+      "path": "work/assemble_author_base.py",
+      "bytes": 7870,
+      "sha256": "e27f02542f6b08b9e3050f9ea444861df5946364f41bab09c284e88b5f22f285"
+    },
+    {
+      "path": "work/audit09/COCKPIT.png",
+      "bytes": 982858,
+      "sha256": "8f354664cc55e4b9d803e5734118d39da485539e6977b5f53172bf42c77ca616"
+    },
+    {
+      "path": "work/audit09/FRONT.png",
+      "bytes": 495198,
+      "sha256": "915a5cb7f692d2bc4cfaa2eef919f5b1c989dd18bd40723907181309e9584248"
+    },
+    {
+      "path": "work/audit09/LEFT.png",
+      "bytes": 815302,
+      "sha256": "6c45619b7c5f0dfb42e75f22ba9a97a51640268b6f5d7023dea313f4a3958f04"
+    },
+    {
+      "path": "work/audit09/objects.json",
+      "bytes": 37628,
+      "sha256": "c338e5cddecfa48564424659e5a05e4841d5ee71dbd34764f8f8d446db2ed7d4"
+    },
+    {
+      "path": "work/audit09/REAR.png",
+      "bytes": 670461,
+      "sha256": "01fe5f3b60ab70d83d2512bbb3da77c0d269a011d86fce1f139c13c53bbad22b"
+    },
+    {
+      "path": "work/audit_realism09.py",
+      "bytes": 1125,
+      "sha256": "3b6bb42ea06555563fc41969e79ac3b5089ed4e4283e0275468ed2e0f3b3e060"
+    },
+    {
+      "path": "work/bay_before_-1.png",
+      "bytes": 1180375,
+      "sha256": "9eb45ddbbc8e1c4bad6a4c932a68a6d10b730dee46f093a6a9bd67ceeb7e845a"
+    },
+    {
+      "path": "work/bay_before_1.png",
+      "bytes": 1162940,
+      "sha256": "06572f880b0f708c30e0bac1d779937dca22f0278f2199e440405f643a80f661"
+    },
+    {
+      "path": "work/bay_diagnostic.py",
+      "bytes": 479,
+      "sha256": "60af88a64115e242749ff38ed1e7f80a4e9cc71880be8e5e9087b7b0aafd2fe6"
+    },
+    {
+      "path": "work/bay_labels.png",
+      "bytes": 449132,
+      "sha256": "656b8accfaec5f2dfb9e43e08f8ea124bbbcd0bb63e204a0d8cd9f616aec5a9f"
+    },
+    {
+      "path": "work/bay_labels.py",
+      "bytes": 1306,
+      "sha256": "29dc95cb3fe01d8c10c3cadb72e8cc7422572228ccded6c006e94adf04eac517"
+    },
+    {
+      "path": "work/bay_refs/11-2026-YZ250TL-DPBSE-US-10-YY-00461.JPG.webp",
+      "bytes": 660344,
+      "sha256": "f18265cb2b9b091777b13860b14e13448f269342cad79419b869ed6461d9cdab"
+    },
+    {
+      "path": "work/bay_refs/11-2026-YZ250TL-DPBSE-US-10-YY-00464.JPG.webp",
+      "bytes": 197420,
+      "sha256": "3de27e74e2679898792f626c7b38111a68d826a1f44e7bb5f71425f397514aaf"
+    },
+    {
+      "path": "work/bay_refs/11-2026-YZ250TL-DPBSE-US-10-YY-00492.JPG.webp",
+      "bytes": 517954,
+      "sha256": "7cdfd6402bc1209600a23313b74c0cd6e4fc71f10ddbc25f909d4f3b8b3b9458"
+    },
+    {
+      "path": "work/bay_refs/11-2026-YZ250TL-DPBSE-US-10-YY-00504.JPG.webp",
+      "bytes": 381796,
+      "sha256": "afc86c203a899d01602c016744ad042dcb6b9abcf55378bd18c2c657b02190cc"
+    },
+    {
+      "path": "work/bay_refs/11-2026-YZ250TL-DPBSE-US-10-YY-00510.JPG.webp",
+      "bytes": 536266,
+      "sha256": "96962ab9ac0533513755dd97ef3ec17dcf4d04afffc8269795a021af7274256b"
+    },
+    {
+      "path": "work/bay_refs/11-2026-YZ250TL-DPBSE-US-10-YY-00527.JPG.webp",
+      "bytes": 272620,
+      "sha256": "bb7ecd944f9e36b6dc8d974f90c6309c09aa4416ce26779ef58d35ee9613a139"
+    },
+    {
+      "path": "work/build_fix.py",
+      "bytes": 8182,
+      "sha256": "ee7c69cd2a7017ed59f93b3c36c4971e73f7dc0606d077a210aae03ceeec0875"
+    },
+    {
+      "path": "work/build_front_assembly.py",
+      "bytes": 7844,
+      "sha256": "d9bdfdfeb2e7718ef628e8f3885cdfc611df6cd79a35883b41facbea04e3da78"
+    },
+    {
+      "path": "work/build_multiview_workspace.py",
+      "bytes": 5388,
+      "sha256": "48ce534c82463487b93df8ca0e7ac827b5d52989f9237f5ea9779477152472a5"
+    },
+    {
+      "path": "work/build_reference_stage.py",
+      "bytes": 9185,
+      "sha256": "b61277f7d1285de693211c2e31d1d8f88d114cb0a9dd7bba00a15ae4d26f34fd"
+    },
+    {
+      "path": "work/build_supermoto.py",
+      "bytes": 15809,
+      "sha256": "6388328d0dc990a466f96c28cd91b683c2c539920f57b7e11d9e1cebfc7a86eb"
+    },
+    {
+      "path": "work/build_wheels.py",
+      "bytes": 8862,
+      "sha256": "ee6d51177b50f4ee72c1efb368cf14886b89c16e3a2e3ac2b24f280b857f036a"
+    },
+    {
+      "path": "work/check_detail_mesh.py",
+      "bytes": 254,
+      "sha256": "e948d658147e136e4ac1cda336e60d4f0e356246e48715849575834ca892e69b"
+    },
+    {
+      "path": "work/check_wheel_gaps.py",
+      "bytes": 473,
+      "sha256": "267355545e19382a79f468ae7a717867f3a7f72f488bc2068ada4c563560805e"
+    },
+    {
+      "path": "work/collect_360.py",
+      "bytes": 1060,
+      "sha256": "d05b0d50ec3308e391f595638c9541889f4ee3d15cf773b0625b1895e4cf7a57"
+    },
+    {
+      "path": "work/collect_references.py",
+      "bytes": 992,
+      "sha256": "9f00836487b2abcf1e1e9e23b7a3797b17959bfceb94164c5ec2044da4cd04ac"
+    },
+    {
+      "path": "work/decode_asset_maps.py",
+      "bytes": 788,
+      "sha256": "08db0a2795d82ba1a2f234993860f12b5fb83242317ab6cab3b721b33e9a4ec7"
+    },
+    {
+      "path": "work/detail_engine_bay.py",
+      "bytes": 9406,
+      "sha256": "4feb22997251c9a41a0cd23b96e261535f29dfc1658e24e31ec070b8c2a6ddd1"
+    },
+    {
+      "path": "work/detail_insert.txt",
+      "bytes": 6777,
+      "sha256": "1e6a124ad749138972e7529f26819bbb42c3d2787f1011cd92c057cbea0a4d49"
+    },
+    {
+      "path": "work/diagnose_flange.py",
+      "bytes": 272,
+      "sha256": "a9109c8eb931455e6a3c7013695f2e7ca2e3bb0db41dec4109cbac1baa09eaf5"
+    },
+    {
+      "path": "work/download_author_asset.py",
+      "bytes": 1289,
+      "sha256": "3f621155769ee5b929911d81d8f467e8dcd3fbb8e59c341ec1c756bcdaa751ca"
+    },
+    {
+      "path": "work/eu_product.json",
+      "bytes": 45869,
+      "sha256": "a60d061bacc6e7b68c957ffcfe6e346c496515a7f197b2045eb341962c2845d5"
+    },
+    {
+      "path": "work/eu_reference_model.json",
+      "bytes": 54946,
+      "sha256": "7c0661ee59c331c408f5990c62af04ab32ee603d2e221ec88632f8d1109fa1d3"
+    },
+    {
+      "path": "work/extend_geometry.py",
+      "bytes": 11613,
+      "sha256": "e8c110ce724f32703957ab0eb66077b73a32b0f252f804e731abd16066fc02db"
+    },
+    {
+      "path": "work/extract_author_asset.py",
+      "bytes": 640,
+      "sha256": "202fcafba397d688d15068362188ccf22aa0ebbb8ee201597b1ecb931fe5eb10"
+    },
+    {
+      "path": "work/extract_refs.py",
+      "bytes": 631,
+      "sha256": "dea2020f704faf56478b169e4b1258c6a180d24a6746413cba993e004a3c22e3"
+    },
+    {
+      "path": "work/extract_specs.py",
+      "bytes": 361,
+      "sha256": "90e849bfbea35fe4b4efd2c2f248d09ff94a0ffc370b5184daaecf78c13fcfdf"
+    },
+    {
+      "path": "work/fetch_bay_refs.py",
+      "bytes": 493,
+      "sha256": "91ffa587b8ce87f35081ad78011c872c7b216b2ef9fe8694aff48d85939225d4"
+    },
+    {
+      "path": "work/finalize_author_base.py",
+      "bytes": 3896,
+      "sha256": "cbcf549efeec2a1f78d54e920561256fed38411a3ba5deb6e4bc56a869fa3e3e"
+    },
+    {
+      "path": "work/find_catalog.py",
+      "bytes": 438,
+      "sha256": "e9d6a1e16e573097714fbb0dd1a2c988cf4d8e6b547a0822e8c541763229215a"
+    },
+    {
+      "path": "work/find_official_refs.py",
+      "bytes": 640,
+      "sha256": "96a0a38772cf1f5e1e577dc823be4d9f22a4d834d990f6fdc012837b83df03e7"
+    },
+    {
+      "path": "work/find_rear_anchor.py",
+      "bytes": 761,
+      "sha256": "ccc0027fa72689f973ef8aa554f93247a6bfe7e7710bac9547bc0549543b6b8f"
+    },
+    {
+      "path": "work/finish_author_pad.py",
+      "bytes": 4931,
+      "sha256": "2f96261caaf74f3abcc3ffb536062678e6215be6857ed8e672beab85eee90310"
+    },
+    {
+      "path": "work/finish_detail_viewport.py",
+      "bytes": 1141,
+      "sha256": "dc83a9e6d856122426f889d73f7ee63882689135cdc65de186c6d7ccafb90e57"
+    },
+    {
+      "path": "work/fix_author_collections.py",
+      "bytes": 553,
+      "sha256": "5c41a4c7d4722f5eca95c53d9bc93dc62eaa3af0d0a6e88e97951239595bc77a"
+    },
+    {
+      "path": "work/fix_author_pose.py",
+      "bytes": 407,
+      "sha256": "2efe08b25a7924090a069dd96ec1abbea426863574d223f0ff0200bdea66d66f"
+    },
+    {
+      "path": "work/fix_hub_alignment.py",
+      "bytes": 825,
+      "sha256": "39fca2789eebfba78b7874f1f32d0e896ef7f62127e231f2261bd6cacf8e7c7f"
+    },
+    {
+      "path": "work/head_surface.py",
+      "bytes": 552,
+      "sha256": "def3ff566d328d797046c3a95f6670697c22f2fd57d8ca23aae76258f597170a"
+    },
+    {
+      "path": "work/high_detail.py",
+      "bytes": 25303,
+      "sha256": "411176c56c3e8de7721ca9b2cc658eb918303a09319c55bb4891bc5751c33d7d"
+    },
+    {
+      "path": "work/improve_surfaces.py",
+      "bytes": 1568,
+      "sha256": "d6b5cc33087b19897b7901255f86bcee1bc0b9c1eee2256b8d6eadc424914ed1"
+    },
+    {
+      "path": "work/insert_detail.py",
+      "bytes": 302,
+      "sha256": "17ebeb105d5518fd14c104a43ec98820fd11312f20fe6c5dd023b23798aa17ab"
+    },
+    {
+      "path": "work/inspect_asset_anchors.py",
+      "bytes": 361,
+      "sha256": "d266bfb6188bfc6bd76e77a0498ef639eb70d8ea9de47e05f2a368b613f3d77b"
+    },
+    {
+      "path": "work/inspect_asset_graphics.py",
+      "bytes": 774,
+      "sha256": "5b310cca750d982ca214fb4d4e3dd8a12136668abc4ed68943662877691469f5"
+    },
+    {
+      "path": "work/inspect_asset_pose.py",
+      "bytes": 370,
+      "sha256": "b6da1cb1e793255fab5e3edc452697c1405745ee7306f0a57e1b7e578b958409"
+    },
+    {
+      "path": "work/inspect_author_blend.py",
+      "bytes": 832,
+      "sha256": "d0ba8b9dc44a7dc0e065510acf69f2c5ee09107bc6ef38aa75431bd2eca90ba3"
+    },
+    {
+      "path": "work/inspect_catalog_assets.py",
+      "bytes": 608,
+      "sha256": "6f179962e5b798b77580b80feb4026b4e4e800b98f2012c7670b1874ef268c6e"
+    },
+    {
+      "path": "work/inspect_engine_bay.py",
+      "bytes": 767,
+      "sha256": "218d11757978cbde020621c38a9cdb7e9b1fcbde6bfb4d73f08ec66407965337"
+    },
+    {
+      "path": "work/inspect_eu.py",
+      "bytes": 349,
+      "sha256": "538f222edaa2c4440e5e633a23d5edd2cd5ed5007925b9359bfdd0fdf6b39beb"
+    },
+    {
+      "path": "work/inspect_fork_components.py",
+      "bytes": 683,
+      "sha256": "f642d0f049a6a0e8afcc63823efa89305ecfe2b7ffaca69909bcb5b84f3196c6"
+    },
+    {
+      "path": "work/inspect_pad_component.py",
+      "bytes": 875,
+      "sha256": "9f630fb851e8b0b2a138124145f6be4eb2e4b9c65e8c60b466a5d10dede57dfd"
+    },
+    {
+      "path": "work/inspect_renthal_uv.py",
+      "bytes": 489,
+      "sha256": "81b06bfb081b494cb9432efe0a1dd93315628163286577289ccb5619c98df085"
+    },
+    {
+      "path": "work/inspect_swing_components.py",
+      "bytes": 669,
+      "sha256": "2f16a1481840a415a99c72736b1c42f6a31ed9dca47a20c31e06db688d198571"
+    },
+    {
+      "path": "work/parts09.py",
+      "bytes": 772,
+      "sha256": "f4b85f05a6f8e4f6f0a33836502020025916cb3c37d8c43b67240f56ade4a47b"
+    },
+    {
+      "path": "work/patch.py",
+      "bytes": 852,
+      "sha256": "1204226cf1ccca0538fc335d11454dec533788c0acdeec780d41fbab0e4093be"
+    },
+    {
+      "path": "work/patch_rebuild.py",
+      "bytes": 439,
+      "sha256": "3dd7dfb707dd895324dd16abf572d0b8678de26ace67480e5cc935b7104e5e34"
+    },
+    {
+      "path": "work/patch_repair.py",
+      "bytes": 869,
+      "sha256": "f25723e1c493632879713a5e96975fe8aa6bb0523017282d146072a4690e319b"
+    },
+    {
+      "path": "work/patch_wheels.py",
+      "bytes": 400,
+      "sha256": "7bd64ceddab68184f483f72aa31e174d184f694b325b7d018d8b26dd2dc08065"
+    },
+    {
+      "path": "work/prepare_front.py",
+      "bytes": 3690,
+      "sha256": "326d11c2aad7e681dd81c77f0e44eecf367c8660f935a59a4c308cda2035ba6c"
+    },
+    {
+      "path": "work/prepare_github_upload.py",
+      "bytes": 5347,
+      "sha256": "a7bff3988b6249f98ff4144712e6480da677a4dd2793f1c9e2a655964e019140"
+    },
+    {
+      "path": "work/prepare_highdetail.py",
+      "bytes": 908,
+      "sha256": "e465481435c43ea11b894f8d1a8d19c616e985ccfb0cc69a158669f6f5bc32b2"
+    },
+    {
+      "path": "work/prepare_plastic_detail.py",
+      "bytes": 692,
+      "sha256": "daaa1abfd0ad80e05965a8c99f3beac32845904ce4b7ed4725f299216ad48e6c"
+    },
+    {
+      "path": "work/prepare_rebuild.py",
+      "bytes": 235,
+      "sha256": "b9fb2baa96880915588b891bf6ceec43af197def20469e772d35a1c7b75c3b4a"
+    },
+    {
+      "path": "work/prepare_reference.py",
+      "bytes": 5102,
+      "sha256": "b96653cc36269f494dd8892d154fe51013f420ea02d23faaa8903cfc8c0478d0"
+    },
+    {
+      "path": "work/prepare_supermoto.py",
+      "bytes": 880,
+      "sha256": "643ca28f4cd6d6f994e21201401c58e6fba7246a2167e3483150c0e9ea2939a7"
+    },
+    {
+      "path": "work/prioritize_plan.py",
+      "bytes": 567,
+      "sha256": "009cec0ae3b985a506606511ee3225228b38a1d6832405bd0ebe60edd7a9c510"
+    },
+    {
+      "path": "work/rebuild_color.py",
+      "bytes": 836,
+      "sha256": "482cd2af8d568e6e7e2c411f107a69cee8937b0188126d99795a430e365d9bb0"
+    },
+    {
+      "path": "work/rebuild_helpers.txt",
+      "bytes": 3281,
+      "sha256": "2952cde45f490aad81ec2780f29573396f894678c4843fe3af41323b57349772"
+    },
+    {
+      "path": "work/rebuild_realism.py",
+      "bytes": 25280,
+      "sha256": "bafcb4943d2550548db4a22621c42132f01a14bd0786a30a71c77213d326f865"
+    },
+    {
+      "path": "work/ref_page_0.html",
+      "bytes": 8596,
+      "sha256": "a80fd92e3a602c5b3f2a1e07415cd1d7aac4f80e9f31e1788f8493e9c0e6f6ea"
+    },
+    {
+      "path": "work/ref_page_1.html",
+      "bytes": 311738,
+      "sha256": "33a98630b560c17e75e33ccc5b6f0f1f6b70f7cdcaa2adfb0ad52392c45ad6c9"
+    },
+    {
+      "path": "work/ref_page_2.html",
+      "bytes": 68814,
+      "sha256": "1270cc69fae54e06b1ed5781cdf4ad6f4f427e360c0b4b65a48eabf38ba0673e"
+    },
+    {
+      "path": "work/reference_bounds.py",
+      "bytes": 359,
+      "sha256": "adb2ca412f091e1bf145643b03313038c3cfeab67a6d309520d59c6e834aa24b"
+    },
+    {
+      "path": "work/refine_detail_plastic.py",
+      "bytes": 9212,
+      "sha256": "85cac9bee635d01eb97b741645dee14d623020978d1f84e458f7c14d2640bcdb"
+    },
+    {
+      "path": "work/refine_realism09.py",
+      "bytes": 17522,
+      "sha256": "2ca7ca2cef0591bdcaeb2e52ab26f4888b3ff624429c3f76ce31979b315993a9"
+    },
+    {
+      "path": "work/refine_rebuild.py",
+      "bytes": 2323,
+      "sha256": "5b283e83ac7961a9d4fe12d5692fa0cb7800b41bcb92622266d45927f2910720"
+    },
+    {
+      "path": "work/render_axial09.py",
+      "bytes": 523,
+      "sha256": "bb480371e76810542f30638b2c482bfb1aec7a80707bd46c550150e22ef8b0bf"
+    },
+    {
+      "path": "work/render_rebuild_studio.py",
+      "bytes": 2196,
+      "sha256": "f7984e65aeca0de32fb46ef7c656fc5a36a7f8c64b172904a90213ec4f3ea753"
+    },
+    {
+      "path": "work/render_turnaround09.py",
+      "bytes": 923,
+      "sha256": "f566d4a240e8380c5eaaac186f1206c772b51cbcab29e570ce65b02fb5aa7c8e"
+    },
+    {
+      "path": "work/reopen.py",
+      "bytes": 1681,
+      "sha256": "3db776c10cdf50e507d370a2c7759d15e6405cfc2bf6650669cab9a6ce76d315"
+    },
+    {
+      "path": "work/repair_perforated_parts.py",
+      "bytes": 1655,
+      "sha256": "92ad5eee5fe874fbe6ae2cf19833021d78cd2914871d30b994abf25a0fcb69eb"
+    },
+    {
+      "path": "work/roundtrip_realism09.py",
+      "bytes": 1136,
+      "sha256": "e990eda030b0829684f5aff30844b29799d0df3727a6fd7521d1695b9c3ae069"
+    },
+    {
+      "path": "work/source_asset/DJ's Yamahas Ilabb Appetite Template.png",
+      "bytes": 698464,
+      "sha256": "36c404971c9caaee603463467fcfe980f9c209f2c90517f79ae12bd08efaa202"
+    },
+    {
+      "path": "work/source_asset/download_page.html",
+      "bytes": 335815,
+      "sha256": "82cf055b0562406379f5d222919324955a642e78f54e32fac2d03b24447ba56e"
+    },
+    {
+      "path": "work/source_asset/extracted/neun_neun_neun_neun/DJ's Yamahas Ilabb Appetite Template.psd",
+      "bytes": 35604930,
+      "sha256": "0f40442c79bb08dbea7f0f2cc68223296e503ce60950e91325395f23f042076e"
+    },
+    {
+      "path": "work/source_asset/extracted/neun_neun_neun_neun/YZ's Hybrid Mod (by yzed)/Fork Graphics Explanation.png",
+      "bytes": 421514,
+      "sha256": "8e296a447d73e6c2667cd9173def4201792dd6d40511413c815f43196165c7c6"
+    },
+    {
+      "path": "work/source_asset/extracted/neun_neun_neun_neun/YZ's Hybrid Mod (by yzed)/PSD'S/YZ's Hybrid Mod Diffuse.psd",
+      "bytes": 136742131,
+      "sha256": "7219fe431fa0d2b5fac34467fd34f589f87cf418414317a32a4bdf940902101c"
+    },
+    {
+      "path": "work/source_asset/extracted/neun_neun_neun_neun/YZ's Hybrid Mod (by yzed)/PSD'S/YZ's Hybrid Mod Norm.psd",
+      "bytes": 23473776,
+      "sha256": "01e73330b71ea63665779ad55688cc3c7bbcddddd90588d6096f2656e51bded5"
+    },
+    {
+      "path": "work/source_asset/extracted/neun_neun_neun_neun/YZ's Hybrid Mod (by yzed)/PSD'S/YZ's Hybrid Mod Spec.psd",
+      "bytes": 25417997,
+      "sha256": "459763744eeea4af55e83a3f78e79ae369bd58702ad79d9e1bf57a43d65ddb56"
+    },
+    {
+      "path": "work/source_asset/extracted/neun_neun_neun_neun/YZ's Hybrid Mod (by yzed)/PSD'S/YZ's Hybrid Mod UV.psd",
+      "bytes": 11221640,
+      "sha256": "ecad019a7dc5abe4e8a90dfdd5296885ff737bcae3047c81e4a1e1c50d834f4a"
+    },
+    {
+      "path": "work/source_asset/extracted/neun_neun_neun_neun/YZ's Hybrid Mod (by yzed)/YZ's Hybrid Mod.blend",
+      "bytes": 3270752,
+      "sha256": "5159f8929258e339ad5128f0b1fd72c976dfdb4d0e4d5c2dd4a5c045877aff77"
+    },
+    {
+      "path": "work/source_asset/inspection.json",
+      "bytes": 8100,
+      "sha256": "0613acb6f7c83118f6cb65f24296a64d5cb34d50fea3e5cb4923d23a39593aef"
+    },
+    {
+      "path": "work/source_asset/provenance.json",
+      "bytes": 545,
+      "sha256": "b2cc5376665e3f57156f4532fd972ce72cdb34daf4a76c071b9fd2ebd6afbb15"
+    },
+    {
+      "path": "work/source_asset/YZ's Hybrid Mod Diffuse.png",
+      "bytes": 3769008,
+      "sha256": "bb191d7ff3a810a508e2202cd2dd52c0ab06cbc3668ac916304931194e90c1f0"
+    },
+    {
+      "path": "work/source_asset/YZ's Hybrid Mod Norm.png",
+      "bytes": 1524627,
+      "sha256": "72c3d28326d780328348a88f493dfe47a0453683711f02c975d20833c806946a"
+    },
+    {
+      "path": "work/source_asset/YZ's Hybrid Mod Spec.png",
+      "bytes": 2152029,
+      "sha256": "933807cab56937969183f66aaebf340869449848153a49c235bf8cef3c05e1c8"
+    },
+    {
+      "path": "work/source_asset/YZ's Hybrid Mod UV.png",
+      "bytes": 1637988,
+      "sha256": "a253ec2f336ebb7b9d8f0587684a014e898dd4b32a610b3d785ca4db187fcdfc"
+    },
+    {
+      "path": "work/source_asset/YZ_premixers_author_source.7z",
+      "bytes": 37095892,
+      "sha256": "f537c3a10422ae943f38762aeb555f9f56976febb511c7b4437cfe93b6dc5f98"
+    },
+    {
+      "path": "work/structured.py",
+      "bytes": 1805,
+      "sha256": "cfb4e15df88ed22046e073e5caef66c2158f70e34d1788782806469b12dc4555"
+    },
+    {
+      "path": "work/test_chat_control.py",
+      "bytes": 1832,
+      "sha256": "ac9757afc7f2581bdf9017167dd43a429aa7be9e1ecce812456522d54fdd2f0b"
+    },
+    {
+      "path": "work/tidy_front.py",
+      "bytes": 408,
+      "sha256": "1c0ba917c2c763aee94708f89e342a2a7343ac793467029cf37b218b75ac6d99"
+    },
+    {
+      "path": "work/us_reference_urls.json",
+      "bytes": 3044,
+      "sha256": "4aeef25c1de2325741f17811ce436d03ac99a61d2c798bd3cb70fb3af07c06c6"
+    },
+    {
+      "path": "work/verify.py",
+      "bytes": 988,
+      "sha256": "2dfdb08b2057f875f64b54538049bab84782b9f5a67b82769692ffacaa28a2a5"
+    },
+    {
+      "path": "work/verify_author_fbx.py",
+      "bytes": 1234,
+      "sha256": "eac3badf459e3a98dae425e24ad3d7d367e8c223c5f39628a6596908ff8a501d"
+    },
+    {
+      "path": "work/verify_author_result.py",
+      "bytes": 2182,
+      "sha256": "eaa6a2ea69821fed52df6e9dccafb5bbce36c3dc2600d8cbea8aac586e749bee"
+    },
+    {
+      "path": "work/verify_bay_fbx.py",
+      "bytes": 1035,
+      "sha256": "66c1d735123a5dc6b571aaae0f9991b55f020d5cac811dedf7b86286ba00c390"
+    },
+    {
+      "path": "work/verify_export_bay.py",
+      "bytes": 2744,
+      "sha256": "08e7220e1cedf502a05aa1b1277f89f17a8cb2a0a982004001893a9d1ea841a9"
+    },
+    {
+      "path": "work/verify_finish_detail.py",
+      "bytes": 4058,
+      "sha256": "406c83ea67f008d8cfac6f0f9f803c3bcdd5ca95fa17f4eb6fa0468a2bc1b77b"
+    },
+    {
+      "path": "work/verify_geometry.py",
+      "bytes": 1606,
+      "sha256": "05ef34f221c34fa7874cc804de2aa8fe079d4721608f124ad1f654cf38cfb593"
+    },
+    {
+      "path": "work/verify_motorcycle.py",
+      "bytes": 2019,
+      "sha256": "362840e525e3f31fa577e6e0eaeac72fbeaafe97c1d9195b4625982d3fe38452"
+    },
+    {
+      "path": "work/verify_multiview.py",
+      "bytes": 459,
+      "sha256": "d6e00f82375f17c1ee33c31f3fc93c34946e9df4bb212a65600981e27a8aa78e"
+    },
+    {
+      "path": "work/verify_realism09.py",
+      "bytes": 3474,
+      "sha256": "42adff36393b757dda161c572fa4b0c010670e67e433268bda80f6f83473d3be"
+    },
+    {
+      "path": "work/verify_rebuild.py",
+      "bytes": 2198,
+      "sha256": "9a7afcbc5ea413e71a8e636c65dcb31c4f3424f9674dc523f4155cc900074667"
+    },
+    {
+      "path": "work/verify_reference.py",
+      "bytes": 1296,
+      "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
+    }
+  ],
+  "file_count": 435,
+  "total_bytes": 606482494,
+  "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
+}

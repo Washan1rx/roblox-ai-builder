@@ -1,0 +1,21 @@
+{
+  "summary": "Deterministic red cube smoke test",
+  "operations": [
+    {
+      "type": "add_cube",
+      "name": "YZ250_TEST_CUBE",
+      "location": [
+        0.7,
+        0,
+        1.2
+      ],
+      "size": 0.15,
+      "color": [
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

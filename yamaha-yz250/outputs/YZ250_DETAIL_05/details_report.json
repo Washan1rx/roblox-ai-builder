@@ -1,0 +1,21 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_REBUILD_04\\YZ250_REBUILD_04.blend",
+  "source_sha256": "c3f18cdb555d7025d879548d5c18b91492e042259faab1554d91d2bc13388228",
+  "output": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_DETAIL_05\\YZ250_DETAIL_05.blend",
+  "new_objects": 503,
+  "wheels": [
+    {
+      "wheel": "FRONT",
+      "spokes": 36,
+      "perforated_flange_holes": 36,
+      "disc_fasteners": 6
+    },
+    {
+      "wheel": "REAR",
+      "spokes": 36,
+      "perforated_flange_holes": 36,
+      "disc_fasteners": 6
+    }
+  ],
+  "quality_status": "High detail pass on external mechanical assemblies. Full vehicle silhouette, authentic UV/graphics, plastic surface refinement remain incomplete."
+}

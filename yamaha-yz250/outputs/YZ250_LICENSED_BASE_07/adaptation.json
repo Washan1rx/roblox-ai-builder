@@ -1,0 +1,17 @@
+{
+  "wheel_centers": {
+    "FRONT": [
+      1.5130000114440918,
+      0.0,
+      0.28999999165534973
+    ],
+    "REAR": [
+      0.04688199982047081,
+      0.0,
+      0.2874630093574524
+    ]
+  },
+  "author_base": "YZ Premixers by yzmxer608 / DJ-Wilson / HAMMERDOWN",
+  "file": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_LICENSED_BASE_07\\YZ250_SUPERMOTO_AUTHOR_BASE.blend",
+  "scope": "Adapted licensed community game model; earlier generation YZ250, not 2026 factory CAD"
+}

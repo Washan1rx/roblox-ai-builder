@@ -1,0 +1,11 @@
+{
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_DETAIL_05\\YZ250_DETAIL_05.blend",
+  "sha256": "08dd0ffbff155514f89f9fb8d71a8a3cc706e399b4397091489c24ee1976d65e",
+  "stage": "05 mechanical detail and molded front plate",
+  "checks": "Both rims/nipples within 4 mm; 36 nipples per wheel; flange/rotor/bolt meshes manifold; finite coordinates; source version and original unchanged",
+  "limitations": "Not a finished factory-accurate or maximally detailed vehicle. Full body surface matching and UV/graphics remain unfinished.",
+  "rim_nipple_max_distance_m": {
+    "front": 0.000356,
+    "rear": 0.000601
+  }
+}

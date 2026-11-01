@@ -1,0 +1,2580 @@
+[
+  {
+    "name": "250_Stock",
+    "bounds": [
+      [
+        0.0783,
+        -0.2204,
+        0.3384
+      ],
+      [
+        1.051,
+        0.1566,
+        0.8804
+      ]
+    ],
+    "materials": [
+      "Dull"
+    ]
+  },
+  {
+    "name": "ForkLower",
+    "bounds": [
+      [
+        1.2876,
+        -0.1261,
+        0.2276
+      ],
+      [
+        1.529,
+        0.126,
+        0.6376
+      ]
+    ],
+    "materials": [
+      "Reflection",
+      "Dull"
+    ]
+  },
+  {
+    "name": "ForkUpper_Fat",
+    "bounds": [
+      [
+        0.9582,
+        -0.3928,
+        0.5414
+      ],
+      [
+        1.6926,
+        0.3934,
+        1.2368
+      ]
+    ],
+    "materials": [
+      "Reflection",
+      "Dull",
+      "USER_GoldAnodizedForks"
+    ]
+  },
+  {
+    "name": "Frame",
+    "bounds": [
+      [
+        -0.2181,
+        -0.1938,
+        0.2862
+      ],
+      [
+        1.218,
+        0.1942,
+        1.1043
+      ]
+    ],
+    "materials": [
+      "Dull",
+      "Reflection"
+    ]
+  },
+  {
+    "name": "Seat_Regular",
+    "bounds": [
+      [
+        0.197,
+        -0.089,
+        0.8324
+      ],
+      [
+        0.8644,
+        0.0886,
+        0.983
+      ]
+    ],
+    "materials": [
+      "Dull"
+    ]
+  },
+  {
+    "name": "Swingarm",
+    "bounds": [
+      [
+        -0.0759,
+        -0.1083,
+        0.1656
+      ],
+      [
+        0.6962,
+        0.1112,
+        0.5213
+      ]
+    ],
+    "materials": [
+      "Dull"
+    ]
+  },
+  {
+    "name": "SM06_REAR_VALVE_NUT",
+    "bounds": [
+      [
+        -0.0107,
+        -0.005,
+        0.4824
+      ],
+      [
+        -0.0011,
+        0.005,
+        0.4864
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_REAR_VALVE_CAP",
+    "bounds": [
+      [
+        -0.0056,
+        -0.0035,
+        0.4632
+      ],
+      [
+        0.0029,
+        0.0035,
+        0.4718
+      ]
+    ],
+    "materials": [
+      "D05_SealRubber"
+    ]
+  },
+  {
+    "name": "SM06_REAR_VALVE",
+    "bounds": [
+      [
+        -0.0099,
+        -0.0028,
+        0.4673
+      ],
+      [
+        0.0012,
+        0.0028,
+        0.49
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_REAR_SPOKE_ELBOWS",
+    "bounds": [
+      [
+        -0.0017,
+        -0.0468,
+        0.2396
+      ],
+      [
+        0.0954,
+        0.0468,
+        0.3353
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_REAR_ROAD_TIRE",
+    "bounds": [
+      [
+        -0.2402,
+        -0.0707,
+        0.0004
+      ],
+      [
+        0.3339,
+        0.0707,
+        0.5745
+      ]
+    ],
+    "materials": [
+      "SM06_RoadRubber"
+    ]
+  },
+  {
+    "name": "SM06_REAR_36_SPOKES",
+    "bounds": [
+      [
+        -0.1537,
+        -0.0484,
+        0.0869
+      ],
+      [
+        0.2474,
+        0.0484,
+        0.488
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_REAR_36_NIPPLES",
+    "bounds": [
+      [
+        -0.1646,
+        -0.0174,
+        0.0759
+      ],
+      [
+        0.2584,
+        0.0175,
+        0.4989
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_REAR_17IN_RIM",
+    "bounds": [
+      [
+        -0.176,
+        -0.0417,
+        0.0646
+      ],
+      [
+        0.2698,
+        0.0417,
+        0.5104
+      ]
+    ],
+    "materials": [
+      "SM06_PolishedRims"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_VALVE_NUT",
+    "bounds": [
+      [
+        1.4554,
+        -0.005,
+        0.485
+      ],
+      [
+        1.465,
+        0.005,
+        0.489
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_VALVE_CAP",
+    "bounds": [
+      [
+        1.4604,
+        -0.0035,
+        0.4658
+      ],
+      [
+        1.469,
+        0.0035,
+        0.4743
+      ]
+    ],
+    "materials": [
+      "D05_SealRubber"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_VALVE",
+    "bounds": [
+      [
+        1.4562,
+        -0.0028,
+        0.4698
+      ],
+      [
+        1.4673,
+        0.0028,
+        0.4925
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_SPOKE_ELBOWS",
+    "bounds": [
+      [
+        1.4734,
+        -0.034,
+        0.251
+      ],
+      [
+        1.5525,
+        0.034,
+        0.329
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_ROAD_TIRE",
+    "bounds": [
+      [
+        1.2234,
+        -0.0556,
+        0.0004
+      ],
+      [
+        1.8025,
+        0.0556,
+        0.5796
+      ]
+    ],
+    "materials": [
+      "SM06_RoadRubber"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_36_SPOKES",
+    "bounds": [
+      [
+        1.3127,
+        -0.0355,
+        0.0896
+      ],
+      [
+        1.7133,
+        0.0355,
+        0.4903
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_36_NIPPLES",
+    "bounds": [
+      [
+        1.3016,
+        -0.0164,
+        0.0786
+      ],
+      [
+        1.7243,
+        0.0164,
+        0.5013
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "SM06_FRONT_17IN_RIM",
+    "bounds": [
+      [
+        1.2901,
+        -0.0318,
+        0.0671
+      ],
+      [
+        1.7359,
+        0.0318,
+        0.5129
+      ]
+    ],
+    "materials": [
+      "SM06_PolishedRims"
+    ]
+  },
+  {
+    "name": "R04_REAR_ROTOR_CARRIER",
+    "bounds": [
+      [
+        -0.0504,
+        -0.064,
+        0.1981
+      ],
+      [
+        0.1441,
+        -0.055,
+        0.3768
+      ]
+    ],
+    "materials": [
+      "S13_BrakeSteel.001"
+    ]
+  },
+  {
+    "name": "R04_REAR_240mm_ROTOR",
+    "bounds": [
+      [
+        -0.0738,
+        -0.0611,
+        0.1668
+      ],
+      [
+        0.1675,
+        -0.0579,
+        0.4081
+      ]
+    ],
+    "materials": [
+      "S13_BrakeSteel.001"
+    ]
+  },
+  {
+    "name": "R04_FRONT_ROTOR_CARRIER",
+    "bounds": [
+      [
+        1.4008,
+        -0.049,
+        0.1871
+      ],
+      [
+        1.6251,
+        -0.04,
+        0.3929
+      ]
+    ],
+    "materials": [
+      "S13_BrakeSteel.001"
+    ]
+  },
+  {
+    "name": "R04_FRONT_270mm_ROTOR",
+    "bounds": [
+      [
+        1.3774,
+        -0.0461,
+        0.1544
+      ],
+      [
+        1.6485,
+        -0.0429,
+        0.4256
+      ]
+    ],
+    "materials": [
+      "S13_BrakeSteel.001"
+    ]
+  },
+  {
+    "name": "D05_REAR_SEAL_1",
+    "bounds": [
+      [
+        0.0279,
+        0.0513,
+        0.2685
+      ],
+      [
+        0.0659,
+        0.0532,
+        0.3065
+      ]
+    ],
+    "materials": [
+      "D05_SealRubber"
+    ]
+  },
+  {
+    "name": "D05_REAR_SEAL_-1",
+    "bounds": [
+      [
+        0.0279,
+        -0.0532,
+        0.2685
+      ],
+      [
+        0.0659,
+        -0.0513,
+        0.3065
+      ]
+    ],
+    "materials": [
+      "D05_SealRubber"
+    ]
+  },
+  {
+    "name": "D05_REAR_HUB_BARREL",
+    "bounds": [
+      [
+        0.0149,
+        -0.0503,
+        0.2555
+      ],
+      [
+        0.0789,
+        0.0503,
+        0.3195
+      ]
+    ],
+    "materials": [
+      "D05_CastAluminium"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_5_WASHER",
+    "bounds": [
+      [
+        0.0568,
+        -0.0645,
+        0.255
+      ],
+      [
+        0.068,
+        -0.0636,
+        0.2662
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_5",
+    "bounds": [
+      [
+        0.0577,
+        -0.0684,
+        0.2559
+      ],
+      [
+        0.0671,
+        -0.0645,
+        0.2653
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_4_WASHER",
+    "bounds": [
+      [
+        0.0258,
+        -0.0645,
+        0.255
+      ],
+      [
+        0.037,
+        -0.0636,
+        0.2662
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_4",
+    "bounds": [
+      [
+        0.0267,
+        -0.0684,
+        0.2559
+      ],
+      [
+        0.0361,
+        -0.0645,
+        0.2653
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_3_WASHER",
+    "bounds": [
+      [
+        0.0103,
+        -0.0645,
+        0.2819
+      ],
+      [
+        0.0215,
+        -0.0636,
+        0.2931
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_3",
+    "bounds": [
+      [
+        0.0112,
+        -0.0684,
+        0.2828
+      ],
+      [
+        0.0206,
+        -0.0645,
+        0.2921
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_2_WASHER",
+    "bounds": [
+      [
+        0.0258,
+        -0.0645,
+        0.3087
+      ],
+      [
+        0.037,
+        -0.0636,
+        0.3199
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_2",
+    "bounds": [
+      [
+        0.0267,
+        -0.0684,
+        0.3096
+      ],
+      [
+        0.0361,
+        -0.0645,
+        0.319
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_1_WASHER",
+    "bounds": [
+      [
+        0.0568,
+        -0.0645,
+        0.3087
+      ],
+      [
+        0.068,
+        -0.0636,
+        0.3199
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_1",
+    "bounds": [
+      [
+        0.0577,
+        -0.0684,
+        0.3096
+      ],
+      [
+        0.0671,
+        -0.0645,
+        0.319
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_0_WASHER",
+    "bounds": [
+      [
+        0.0723,
+        -0.0645,
+        0.2819
+      ],
+      [
+        0.0835,
+        -0.0636,
+        0.2931
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_DISC_BOLT_0",
+    "bounds": [
+      [
+        0.0732,
+        -0.0684,
+        0.2828
+      ],
+      [
+        0.0826,
+        -0.0645,
+        0.2921
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_COLLAR_GROOVE_1",
+    "bounds": [
+      [
+        0.0304,
+        0.0612,
+        0.271
+      ],
+      [
+        0.0634,
+        0.0622,
+        0.304
+      ]
+    ],
+    "materials": [
+      "D05_BlackAnodized"
+    ]
+  },
+  {
+    "name": "D05_REAR_COLLAR_GROOVE_-1",
+    "bounds": [
+      [
+        0.0304,
+        -0.0622,
+        0.271
+      ],
+      [
+        0.0634,
+        -0.0612,
+        0.304
+      ]
+    ],
+    "materials": [
+      "D05_BlackAnodized"
+    ]
+  },
+  {
+    "name": "D05_REAR_AXLE_END_1_WASHER",
+    "bounds": [
+      [
+        0.0338,
+        0.0753,
+        0.2744
+      ],
+      [
+        0.0599,
+        0.0775,
+        0.3005
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_AXLE_END_1",
+    "bounds": [
+      [
+        0.036,
+        0.0775,
+        0.2765
+      ],
+      [
+        0.0578,
+        0.0866,
+        0.2984
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_AXLE_END_-1_WASHER",
+    "bounds": [
+      [
+        0.0338,
+        -0.0775,
+        0.2744
+      ],
+      [
+        0.0599,
+        -0.0753,
+        0.3005
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_AXLE_END_-1",
+    "bounds": [
+      [
+        0.036,
+        -0.0866,
+        0.2765
+      ],
+      [
+        0.0578,
+        -0.0775,
+        0.2984
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_AXLE_COLLAR_1",
+    "bounds": [
+      [
+        0.0299,
+        0.0567,
+        0.2705
+      ],
+      [
+        0.0639,
+        0.0677,
+        0.3045
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_AXLE_COLLAR_-1",
+    "bounds": [
+      [
+        0.0299,
+        -0.0667,
+        0.2705
+      ],
+      [
+        0.0639,
+        -0.0557,
+        0.3045
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_REAR_18_HOLE_FLANGE_1",
+    "bounds": [
+      [
+        -0.0081,
+        0.0383,
+        0.2325
+      ],
+      [
+        0.1019,
+        0.0433,
+        0.3425
+      ]
+    ],
+    "materials": [
+      "D05_CastAluminium"
+    ]
+  },
+  {
+    "name": "D05_REAR_18_HOLE_FLANGE_-1",
+    "bounds": [
+      [
+        -0.0081,
+        -0.0433,
+        0.2325
+      ],
+      [
+        0.1019,
+        -0.0383,
+        0.3425
+      ]
+    ],
+    "materials": [
+      "D05_CastAluminium"
+    ]
+  },
+  {
+    "name": "D05_FRONT_SEAL_1",
+    "bounds": [
+      [
+        1.494,
+        0.0348,
+        0.271
+      ],
+      [
+        1.532,
+        0.0367,
+        0.309
+      ]
+    ],
+    "materials": [
+      "D05_SealRubber"
+    ]
+  },
+  {
+    "name": "D05_FRONT_SEAL_-1",
+    "bounds": [
+      [
+        1.494,
+        -0.0367,
+        0.271
+      ],
+      [
+        1.532,
+        -0.0348,
+        0.309
+      ]
+    ],
+    "materials": [
+      "D05_SealRubber"
+    ]
+  },
+  {
+    "name": "D05_FRONT_HUB_BARREL",
+    "bounds": [
+      [
+        1.487,
+        -0.0344,
+        0.264
+      ],
+      [
+        1.539,
+        0.0344,
+        0.316
+      ]
+    ],
+    "materials": [
+      "D05_CastAluminium"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_5_WASHER",
+    "bounds": [
+      [
+        1.5229,
+        -0.0495,
+        0.2576
+      ],
+      [
+        1.5341,
+        -0.0486,
+        0.2687
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_5",
+    "bounds": [
+      [
+        1.5238,
+        -0.0534,
+        0.2585
+      ],
+      [
+        1.5331,
+        -0.0495,
+        0.2678
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_4_WASHER",
+    "bounds": [
+      [
+        1.4919,
+        -0.0495,
+        0.2576
+      ],
+      [
+        1.5031,
+        -0.0486,
+        0.2687
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_4",
+    "bounds": [
+      [
+        1.4928,
+        -0.0534,
+        0.2585
+      ],
+      [
+        1.5021,
+        -0.0495,
+        0.2678
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_3_WASHER",
+    "bounds": [
+      [
+        1.4764,
+        -0.0495,
+        0.2844
+      ],
+      [
+        1.4876,
+        -0.0486,
+        0.2956
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_3",
+    "bounds": [
+      [
+        1.4773,
+        -0.0534,
+        0.2853
+      ],
+      [
+        1.4866,
+        -0.0495,
+        0.2947
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_2_WASHER",
+    "bounds": [
+      [
+        1.4919,
+        -0.0495,
+        0.3113
+      ],
+      [
+        1.5031,
+        -0.0486,
+        0.3224
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_2",
+    "bounds": [
+      [
+        1.4928,
+        -0.0534,
+        0.3122
+      ],
+      [
+        1.5021,
+        -0.0495,
+        0.3215
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_1_WASHER",
+    "bounds": [
+      [
+        1.5229,
+        -0.0495,
+        0.3113
+      ],
+      [
+        1.5341,
+        -0.0486,
+        0.3224
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_1",
+    "bounds": [
+      [
+        1.5238,
+        -0.0534,
+        0.3122
+      ],
+      [
+        1.5331,
+        -0.0495,
+        0.3215
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_0_WASHER",
+    "bounds": [
+      [
+        1.5384,
+        -0.0495,
+        0.2844
+      ],
+      [
+        1.5496,
+        -0.0486,
+        0.2956
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_DISC_BOLT_0",
+    "bounds": [
+      [
+        1.5393,
+        -0.0534,
+        0.2853
+      ],
+      [
+        1.5486,
+        -0.0495,
+        0.2947
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_COLLAR_GROOVE_1",
+    "bounds": [
+      [
+        1.4965,
+        0.0417,
+        0.2735
+      ],
+      [
+        1.5295,
+        0.0428,
+        0.3065
+      ]
+    ],
+    "materials": [
+      "D05_BlackAnodized"
+    ]
+  },
+  {
+    "name": "D05_FRONT_COLLAR_GROOVE_-1",
+    "bounds": [
+      [
+        1.4965,
+        -0.0428,
+        0.2735
+      ],
+      [
+        1.5295,
+        -0.0417,
+        0.3065
+      ]
+    ],
+    "materials": [
+      "D05_BlackAnodized"
+    ]
+  },
+  {
+    "name": "D05_FRONT_AXLE_END_1_WASHER",
+    "bounds": [
+      [
+        1.4999,
+        0.0603,
+        0.2769
+      ],
+      [
+        1.526,
+        0.0625,
+        0.3031
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_AXLE_END_1",
+    "bounds": [
+      [
+        1.502,
+        0.0625,
+        0.2791
+      ],
+      [
+        1.5239,
+        0.0716,
+        0.3009
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_AXLE_END_-1_WASHER",
+    "bounds": [
+      [
+        1.4999,
+        -0.0625,
+        0.2769
+      ],
+      [
+        1.526,
+        -0.0603,
+        0.3031
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_AXLE_END_-1",
+    "bounds": [
+      [
+        1.502,
+        -0.0716,
+        0.2791
+      ],
+      [
+        1.5239,
+        -0.0625,
+        0.3009
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_AXLE_COLLAR_1",
+    "bounds": [
+      [
+        1.496,
+        0.0373,
+        0.273
+      ],
+      [
+        1.53,
+        0.0483,
+        0.307
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_AXLE_COLLAR_-1",
+    "bounds": [
+      [
+        1.496,
+        -0.0472,
+        0.273
+      ],
+      [
+        1.53,
+        -0.0362,
+        0.307
+      ]
+    ],
+    "materials": [
+      "D05_Stainless"
+    ]
+  },
+  {
+    "name": "D05_FRONT_18_HOLE_FLANGE_1",
+    "bounds": [
+      [
+        1.467,
+        0.0255,
+        0.244
+      ],
+      [
+        1.559,
+        0.0304,
+        0.336
+      ]
+    ],
+    "materials": [
+      "D05_CastAluminium"
+    ]
+  },
+  {
+    "name": "D05_FRONT_18_HOLE_FLANGE_-1",
+    "bounds": [
+      [
+        1.467,
+        -0.0304,
+        0.244
+      ],
+      [
+        1.559,
+        -0.0255,
+        0.336
+      ]
+    ],
+    "materials": [
+      "D05_CastAluminium"
+    ]
+  },
+  {
+    "name": "USER_YZ_-1",
+    "bounds": [
+      [
+        1.0231,
+        -0.1721,
+        0.901
+      ],
+      [
+        1.0625,
+        -0.157,
+        0.9241
+      ]
+    ],
+    "materials": [
+      "UserGraphicWhite"
+    ]
+  },
+  {
+    "name": "USER_WHITE_SHROUD_SWEEP_-1",
+    "bounds": [
+      [
+        0.8,
+        -0.1829,
+        0.899
+      ],
+      [
+        1.16,
+        -0.0684,
+        0.922
+      ]
+    ],
+    "materials": [
+      "UserGraphicWhite"
+    ]
+  },
+  {
+    "name": "USER_YZ_1",
+    "bounds": [
+      [
+        1.0175,
+        0.1553,
+        0.901
+      ],
+      [
+        1.0569,
+        0.1709,
+        0.9241
+      ]
+    ],
+    "materials": [
+      "UserGraphicWhite"
+    ]
+  },
+  {
+    "name": "USER_WHITE_SHROUD_SWEEP_1",
+    "bounds": [
+      [
+        0.8,
+        0.0681,
+        0.899
+      ],
+      [
+        1.16,
+        0.1825,
+        0.922
+      ]
+    ],
+    "materials": [
+      "UserGraphicWhite"
+    ]
+  },
+  {
+    "name": "RENT_HAL_COVER",
+    "bounds": [
+      [
+        1.001,
+        -0.13,
+        1.126
+      ],
+      [
+        1.079,
+        0.13,
+        1.204
+      ]
+    ],
+    "materials": [
+      "PadBlackVinyl"
+    ]
+  },
+  {
+    "name": "B08_Tank_underside",
+    "bounds": [
+      [
+        0.6266,
+        -0.062,
+        0.804
+      ],
+      [
+        1.0023,
+        0.062,
+        0.9253
+      ]
+    ],
+    "materials": [
+      "B08_Black_polyethylene"
+    ]
+  },
+  {
+    "name": "B08_Tank_mould_seam",
+    "bounds": [
+      [
+        0.6395,
+        -0.0654,
+        0.8107
+      ],
+      [
+        0.9731,
+        -0.0608,
+        0.8451
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Head_gasket_reveal",
+    "bounds": [
+      [
+        0.823,
+        -0.058,
+        0.598
+      ],
+      [
+        0.939,
+        0.058,
+        0.601
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Head_cast_cover",
+    "bounds": [
+      [
+        0.824,
+        -0.057,
+        0.601
+      ],
+      [
+        0.938,
+        0.057,
+        0.614
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Cylinder_upper_casting",
+    "bounds": [
+      [
+        0.8285,
+        -0.0525,
+        0.523
+      ],
+      [
+        0.9335,
+        0.0525,
+        0.601
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Plug_boss",
+    "bounds": [
+      [
+        0.88,
+        -0.0145,
+        0.6053
+      ],
+      [
+        0.914,
+        0.0145,
+        0.6357
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_0_washer",
+    "bounds": [
+      [
+        0.9162,
+        0.0129,
+        0.614
+      ],
+      [
+        0.9292,
+        0.0259,
+        0.616
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_0_hex",
+    "bounds": [
+      [
+        0.9177,
+        0.0151,
+        0.616
+      ],
+      [
+        0.9277,
+        0.0238,
+        0.621
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_1_washer",
+    "bounds": [
+      [
+        0.8785,
+        0.0393,
+        0.614
+      ],
+      [
+        0.8915,
+        0.0523,
+        0.616
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_1_hex",
+    "bounds": [
+      [
+        0.88,
+        0.0415,
+        0.616
+      ],
+      [
+        0.89,
+        0.0502,
+        0.621
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_2_washer",
+    "bounds": [
+      [
+        0.8368,
+        0.0199,
+        0.614
+      ],
+      [
+        0.8498,
+        0.0329,
+        0.616
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_2_hex",
+    "bounds": [
+      [
+        0.8383,
+        0.0221,
+        0.616
+      ],
+      [
+        0.8483,
+        0.0307,
+        0.621
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_3_washer",
+    "bounds": [
+      [
+        0.8328,
+        -0.0259,
+        0.614
+      ],
+      [
+        0.8458,
+        -0.0129,
+        0.616
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_3_hex",
+    "bounds": [
+      [
+        0.8343,
+        -0.0238,
+        0.616
+      ],
+      [
+        0.8443,
+        -0.0151,
+        0.621
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_4_washer",
+    "bounds": [
+      [
+        0.8705,
+        -0.0523,
+        0.614
+      ],
+      [
+        0.8835,
+        -0.0393,
+        0.616
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_4_hex",
+    "bounds": [
+      [
+        0.872,
+        -0.0502,
+        0.616
+      ],
+      [
+        0.882,
+        -0.0415,
+        0.621
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_5_washer",
+    "bounds": [
+      [
+        0.9122,
+        -0.0329,
+        0.614
+      ],
+      [
+        0.9252,
+        -0.0199,
+        0.616
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stud_5_hex",
+    "bounds": [
+      [
+        0.9137,
+        -0.0307,
+        0.616
+      ],
+      [
+        0.9237,
+        -0.0221,
+        0.621
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stay_-1",
+    "bounds": [
+      [
+        0.7847,
+        -0.044,
+        0.6169
+      ],
+      [
+        0.8495,
+        -0.038,
+        0.7782
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Stay_frame_-1_washer",
+    "bounds": [
+      [
+        0.7932,
+        -0.042,
+        0.7562
+      ],
+      [
+        0.8088,
+        -0.04,
+        0.7718
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Stay_frame_-1_hex",
+    "bounds": [
+      [
+        0.7958,
+        -0.047,
+        0.758
+      ],
+      [
+        0.8062,
+        -0.042,
+        0.77
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Stay_head_-1_washer",
+    "bounds": [
+      [
+        0.8262,
+        -0.042,
+        0.6262
+      ],
+      [
+        0.8418,
+        -0.04,
+        0.6418
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Stay_head_-1_hex",
+    "bounds": [
+      [
+        0.8288,
+        -0.047,
+        0.628
+      ],
+      [
+        0.8392,
+        -0.042,
+        0.64
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Head_stay_1",
+    "bounds": [
+      [
+        0.7847,
+        0.038,
+        0.6169
+      ],
+      [
+        0.8495,
+        0.044,
+        0.7782
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Stay_frame_1_washer",
+    "bounds": [
+      [
+        0.7932,
+        0.04,
+        0.7562
+      ],
+      [
+        0.8088,
+        0.042,
+        0.7718
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Stay_frame_1_hex",
+    "bounds": [
+      [
+        0.7958,
+        0.042,
+        0.758
+      ],
+      [
+        0.8062,
+        0.047,
+        0.77
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Stay_head_1_washer",
+    "bounds": [
+      [
+        0.8262,
+        0.04,
+        0.6262
+      ],
+      [
+        0.8418,
+        0.042,
+        0.6418
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Stay_head_1_hex",
+    "bounds": [
+      [
+        0.8288,
+        0.042,
+        0.628
+      ],
+      [
+        0.8392,
+        0.047,
+        0.64
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Plug_cap",
+    "bounds": [
+      [
+        0.8892,
+        -0.01,
+        0.6219
+      ],
+      [
+        0.9281,
+        0.01,
+        0.6751
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Ignition_coil",
+    "bounds": [
+      [
+        0.82,
+        -0.0035,
+        0.7905
+      ],
+      [
+        0.868,
+        0.0355,
+        0.8175
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Ignition_lead",
+    "bounds": [
+      [
+        0.8492,
+        -0.0311,
+        0.6619
+      ],
+      [
+        0.9603,
+        0.0037,
+        0.8067
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Coil_mount_washer",
+    "bounds": [
+      [
+        0.8278,
+        -0.015,
+        0.7998
+      ],
+      [
+        0.8382,
+        -0.013,
+        0.8102
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Coil_mount_hex",
+    "bounds": [
+      [
+        0.8295,
+        -0.02,
+        0.801
+      ],
+      [
+        0.8365,
+        -0.015,
+        0.809
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Carb_cap",
+    "bounds": [
+      [
+        0.715,
+        -0.02,
+        0.593
+      ],
+      [
+        0.755,
+        0.02,
+        0.634
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Throttle_adjuster",
+    "bounds": [
+      [
+        0.7305,
+        -0.0045,
+        0.6325
+      ],
+      [
+        0.7415,
+        0.0045,
+        0.6505
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Throttle_dust_boot",
+    "bounds": [
+      [
+        0.7314,
+        -0.0057,
+        0.6459
+      ],
+      [
+        0.7456,
+        0.0057,
+        0.6631
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Throttle_cable",
+    "bounds": [
+      [
+        0.7375,
+        -0.0026,
+        0.658
+      ],
+      [
+        1.1024,
+        0.0331,
+        1.0113
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Intake_boot",
+    "bounds": [
+      [
+        0.5966,
+        -0.025,
+        0.5565
+      ],
+      [
+        0.7169,
+        0.025,
+        0.6432
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Intake_clamp_0",
+    "bounds": [
+      [
+        0.6892,
+        -0.0269,
+        0.558
+      ],
+      [
+        0.7108,
+        0.0269,
+        0.608
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Intake_clamp_0_screw_housing",
+    "bounds": [
+      [
+        0.6955,
+        -0.028,
+        0.5805
+      ],
+      [
+        0.7045,
+        -0.023,
+        0.5855
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Intake_clamp_1",
+    "bounds": [
+      [
+        0.6112,
+        -0.0269,
+        0.589
+      ],
+      [
+        0.6328,
+        0.0269,
+        0.639
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Intake_clamp_1_screw_housing",
+    "bounds": [
+      [
+        0.6175,
+        -0.028,
+        0.6115
+      ],
+      [
+        0.6265,
+        -0.023,
+        0.6165
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Fuel_tap_body",
+    "bounds": [
+      [
+        0.699,
+        -0.058,
+        0.7965
+      ],
+      [
+        0.723,
+        -0.036,
+        0.8215
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Fuel_tap_spigot",
+    "bounds": [
+      [
+        0.7065,
+        -0.0535,
+        0.7846
+      ],
+      [
+        0.7155,
+        -0.0465,
+        0.8014
+      ]
+    ],
+    "materials": [
+      "B08_Fuel_fittings"
+    ]
+  },
+  {
+    "name": "B08_Fuel_tap_lever",
+    "bounds": [
+      [
+        0.6945,
+        -0.064,
+        0.797
+      ],
+      [
+        0.7135,
+        -0.06,
+        0.803
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Carb_fuel_inlet",
+    "bounds": [
+      [
+        0.723,
+        -0.044,
+        0.601
+      ],
+      [
+        0.729,
+        -0.031,
+        0.607
+      ]
+    ],
+    "materials": [
+      "B08_Fuel_fittings"
+    ]
+  },
+  {
+    "name": "B08_Fuel_hose",
+    "bounds": [
+      [
+        0.6759,
+        -0.0561,
+        0.6015
+      ],
+      [
+        0.7291,
+        -0.0401,
+        0.7885
+      ]
+    ],
+    "materials": [
+      "B08_Fuel_vent_tube"
+    ]
+  },
+  {
+    "name": "B08_Fuel_clip_0",
+    "bounds": [
+      [
+        0.7044,
+        -0.0556,
+        0.7836
+      ],
+      [
+        0.7156,
+        -0.0444,
+        0.7864
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Fuel_clip_0_screw_housing",
+    "bounds": [
+      [
+        0.7055,
+        -0.0567,
+        0.7825
+      ],
+      [
+        0.7145,
+        -0.0517,
+        0.7875
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Fuel_clip_1",
+    "bounds": [
+      [
+        0.7204,
+        -0.0496,
+        0.6046
+      ],
+      [
+        0.7316,
+        -0.0384,
+        0.6074
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Fuel_clip_1_screw_housing",
+    "bounds": [
+      [
+        0.7215,
+        -0.0507,
+        0.6035
+      ],
+      [
+        0.7305,
+        -0.0457,
+        0.6085
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Carb_vent_0",
+    "bounds": [
+      [
+        0.603,
+        -0.0574,
+        0.3751
+      ],
+      [
+        0.7298,
+        -0.0246,
+        0.605
+      ]
+    ],
+    "materials": [
+      "B08_Fuel_vent_tube"
+    ]
+  },
+  {
+    "name": "B08_Carb_vent_1",
+    "bounds": [
+      [
+        0.603,
+        0.0246,
+        0.3751
+      ],
+      [
+        0.7298,
+        0.0574,
+        0.605
+      ]
+    ],
+    "materials": [
+      "B08_Fuel_vent_tube"
+    ]
+  },
+  {
+    "name": "B08_Coolant_neck",
+    "bounds": [
+      [
+        0.9043,
+        0.0131,
+        0.5917
+      ],
+      [
+        0.9427,
+        0.0399,
+        0.6293
+      ]
+    ],
+    "materials": [
+      "B08_Cast_alloy"
+    ]
+  },
+  {
+    "name": "B08_Upper_coolant_hose",
+    "bounds": [
+      [
+        0.9212,
+        0.016,
+        0.6081
+      ],
+      [
+        1.0435,
+        0.066,
+        0.7815
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Coolant_head_band",
+    "bounds": [
+      [
+        0.9412,
+        0.0148,
+        0.6436
+      ],
+      [
+        0.9668,
+        0.0432,
+        0.6577
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Coolant_head_band_screw_housing",
+    "bounds": [
+      [
+        0.9495,
+        0.0137,
+        0.6482
+      ],
+      [
+        0.9585,
+        0.0187,
+        0.6532
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Coolant_radiator_band",
+    "bounds": [
+      [
+        1.0215,
+        0.0415,
+        0.7558
+      ],
+      [
+        1.0425,
+        0.0625,
+        0.7842
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Coolant_radiator_band_screw_housing",
+    "bounds": [
+      [
+        1.0275,
+        0.0367,
+        0.7675
+      ],
+      [
+        1.0365,
+        0.0417,
+        0.7725
+      ]
+    ],
+    "materials": [
+      "B08_Zinc_fasteners"
+    ]
+  },
+  {
+    "name": "B08_Frame_wiring_loom",
+    "bounds": [
+      [
+        0.8329,
+        0.0218,
+        0.8023
+      ],
+      [
+        1.0795,
+        0.0473,
+        0.9901
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Loom_clip_0",
+    "bounds": [
+      [
+        0.899,
+        0.0375,
+        0.844
+      ],
+      [
+        0.905,
+        0.0485,
+        0.852
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  },
+  {
+    "name": "B08_Loom_clip_1",
+    "bounds": [
+      [
+        1.002,
+        0.0315,
+        0.893
+      ],
+      [
+        1.008,
+        0.0425,
+        0.901
+      ]
+    ],
+    "materials": [
+      "B08_Moulded_rubber"
+    ]
+  }
+]

@@ -1,0 +1,399 @@
+{
+  "objects": [
+    {
+      "name": "125_Fatty_Chrome",
+      "type": "MESH",
+      "verts": 1583,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        0.21845245361328125,
+        -0.7011770606040955
+      ],
+      "dimensions": [
+        0.9386597275733948,
+        2.9556634426116943,
+        1.7679705619812012
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull",
+        "Pipe Shiney"
+      ]
+    },
+    {
+      "name": "125_Fatty_Factory",
+      "type": "MESH",
+      "verts": 1583,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        0.21845245361328125,
+        -0.7011770606040955
+      ],
+      "dimensions": [
+        0.9386597275733948,
+        2.9556634426116943,
+        1.7679705619812012
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull",
+        "Pipe Factory"
+      ]
+    },
+    {
+      "name": "125_Stock",
+      "type": "MESH",
+      "verts": 1583,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        0.21845245361328125,
+        -0.7011770606040955
+      ],
+      "dimensions": [
+        0.9386597275733948,
+        3.214489698410034,
+        1.7679705619812012
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull"
+      ]
+    },
+    {
+      "name": "250_Fatty_Chrome",
+      "type": "MESH",
+      "verts": 1753,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851438477635384,
+        0.21845245361328125,
+        -0.7011771202087402
+      ],
+      "dimensions": [
+        1.2369199991226196,
+        2.932339668273926,
+        1.7781633138656616
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Pipe Shiney",
+        "Dull"
+      ]
+    },
+    {
+      "name": "250_Fatty_Factory",
+      "type": "MESH",
+      "verts": 1753,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851438477635384,
+        0.21845245361328125,
+        -0.7011771202087402
+      ],
+      "dimensions": [
+        1.2369199991226196,
+        2.932339668273926,
+        1.7781633138656616
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull",
+        "Pipe Factory"
+      ]
+    },
+    {
+      "name": "250_Stock",
+      "type": "MESH",
+      "verts": 1753,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851438477635384,
+        0.21845245361328125,
+        -0.7011771202087402
+      ],
+      "dimensions": [
+        1.2369199991226196,
+        3.1911659240722656,
+        1.7781633138656616
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull"
+      ]
+    },
+    {
+      "name": "ForkLower",
+      "type": "MESH",
+      "verts": 236,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.027812059968709946,
+        2.285612106323242,
+        -0.869831383228302
+      ],
+      "dimensions": [
+        0.8271999955177307,
+        0.7917742729187012,
+        1.3452000617980957
+      ],
+      "hide": false,
+      "render_hide": true,
+      "materials": [
+        "Reflection",
+        "Dull"
+      ]
+    },
+    {
+      "name": "ForkUpper_Crossbar",
+      "type": "MESH",
+      "verts": 3031,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        1.7195054292678833,
+        0.24919402599334717
+      ],
+      "dimensions": [
+        2.5792999267578125,
+        2.409600257873535,
+        2.2814443111419678
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Reflection",
+        "Dull"
+      ]
+    },
+    {
+      "name": "ForkUpper_Fat",
+      "type": "MESH",
+      "verts": 2793,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        1.7195054292678833,
+        0.24919402599334717
+      ],
+      "dimensions": [
+        2.5792999267578125,
+        2.409600257873535,
+        2.2814443111419678
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Reflection",
+        "Dull"
+      ]
+    },
+    {
+      "name": "Frame",
+      "type": "MESH",
+      "verts": 3311,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        0.21845245361328125,
+        -0.7011770606040955
+      ],
+      "dimensions": [
+        1.2726891040802002,
+        4.7114033699035645,
+        2.684089422225952
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull",
+        "Reflection"
+      ]
+    },
+    {
+      "name": "Handguards",
+      "type": "MESH",
+      "verts": 250,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        1.7195054292678833,
+        0.24919402599334717
+      ],
+      "dimensions": [
+        2.907642364501953,
+        0.41971904039382935,
+        0.34704023599624634
+      ],
+      "hide": false,
+      "render_hide": true,
+      "materials": [
+        "Reflection",
+        "Dull"
+      ]
+    },
+    {
+      "name": "Rotor Guard",
+      "type": "MESH",
+      "verts": 150,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.027812059968709946,
+        2.285612106323242,
+        -0.869831383228302
+      ],
+      "dimensions": [
+        0.25676822662353516,
+        0.8419053554534912,
+        0.8877258896827698
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Reflection"
+      ]
+    },
+    {
+      "name": "Seat_Bump",
+      "type": "MESH",
+      "verts": 144,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        0.21845245361328125,
+        -0.7011770606040955
+      ],
+      "dimensions": [
+        0.5828005075454712,
+        2.1893999576568604,
+        0.4939999580383301
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull"
+      ]
+    },
+    {
+      "name": "Seat_Regular",
+      "type": "MESH",
+      "verts": 109,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        0.21845245361328125,
+        -0.7011770606040955
+      ],
+      "dimensions": [
+        0.5828009843826294,
+        2.1893999576568604,
+        0.4940001964569092
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull"
+      ]
+    },
+    {
+      "name": "Swingarm",
+      "type": "MESH",
+      "verts": 454,
+      "uvs": [
+        "UVMap"
+      ],
+      "location": [
+        0.029851436614990234,
+        -1.0357604026794434,
+        -1.2518587112426758
+      ],
+      "dimensions": [
+        0.7200999855995178,
+        2.5328218936920166,
+        1.1670796871185303
+      ],
+      "hide": false,
+      "render_hide": false,
+      "materials": [
+        "Dull"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "forktest.png",
+      "path": "//forktest.png",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "img.jpg",
+      "path": "C:\\Users\\Nate\\Desktop\\img.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "yz125-Hybrid Mod-frametest.png",
+      "path": "//yz125-Hybrid Mod-frametest.png",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "yzback.png",
+      "path": "F:\\My Documents\\MXS Stuff\\Projects\\YZ125 2010 Hybrid MOD\\..\\..\\Dane\\Desktop\\yz250f\\yzback.png",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scenes": [
+    "Scene"
+  ]
+}

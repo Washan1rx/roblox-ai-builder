@@ -1,0 +1,4 @@
+import bpy,json,pathlib
+out=pathlib.Path(r'C:\Users\vladr\Documents\Codex\2026-11-01\referenced-chatgpt-conversation-this-is-an\work\source_asset')
+report={'objects':[{'name':o.name,'type':o.type,'verts':len(o.data.vertices) if o.type=='MESH' else 0,'uvs':[u.name for u in o.data.uv_layers] if o.type=='MESH' else [],'location':list(o.location),'dimensions':list(o.dimensions),'hide':o.hide_get(),'render_hide':o.hide_render,'materials':[m.name if m else '' for m in o.data.materials] if hasattr(o.data,'materials') else []} for o in bpy.data.objects],'images':[{'name':i.name,'path':i.filepath,'packed':bool(i.packed_file),'size':list(i.size)} for i in bpy.data.images],'scenes':[s.name for s in bpy.data.scenes]}
+(out/'inspection.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))

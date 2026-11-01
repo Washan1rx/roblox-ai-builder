@@ -1,0 +1,11 @@
+[
+  {
+    "summary": "Deterministic red cube smoke test",
+    "results": [
+      {
+        "name": "YZ250_TEST_CUBE",
+        "ok": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "payload": {
+    "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_AI_WORK\\run_ub5mgupd\\working_001.blend",
+    "snapshot": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_CHAT_CONTROL\\proposal_wylh2dlk\\input.blend",
+    "source_sha256": "97fd763f27fe0ab91481bfd16b302050b5974580ed27cacee3ab424a8f4e1bb4",
+    "task": "Подготовь ровно одну операцию hide с name TEST_CUBE и value true: скрыть тестовый куб из вида и рендера. Это обратимая уборка тестового объекта. Не менять выхлоп, мотоцикл, фотографии и остальные объекты. В summary по-русски напиши, что это только план, ещё не выполнено. Не добавлять никаких других операций.",
+    "focus": "S12_EXPANSION_CHAMBER_COMPACT",
+    "proposal": {
+      "summary": "Это только план, ещё не выполнено.",
+      "operations": [
+        {
+          "type": "hide",
+          "name": "TEST_CUBE",
+          "value": true
+        }
+      ]
+    }
+  },
+  "approval_id": "0b8f88ecaef6f18ed17f1f8701c270ee1f22721c0998d23f197ed3e8f2c61cf9",
+  "status": "superseded"
+}

@@ -1,0 +1,62 @@
+import pathlib,shutil,hashlib,json,re
+root=pathlib.Path.cwd();repo=root/'work/github-upload';target=repo/'yamaha-yz250';target.mkdir(exist_ok=True)
+records=[];blocked=[]
+patterns=[rb'ghp_[A-Za-z0-9]{30,}',rb'github_pat_[A-Za-z0-9_]{30,}',rb'sk-[A-Za-z0-9]{30,}',rb'-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----']
+for folder in ('outputs','work'):
+ for src in sorted((root/folder).rglob('*')):
+  if not src.is_file():continue
+  rel=src.relative_to(root)
+  if any(p in {'github-upload','__pycache__','.git'} for p in rel.parts) or src.suffix=='.pyc' or any(p.startswith('gate_test_') for p in rel.parts):continue
+  data=src.read_bytes()
+  if src.suffix.lower() in {'.py','.json','.md','.txt','.ps1','.mjs','.js','.html','.log'} and any(re.search(p,data) for p in patterns):blocked.append(str(rel));continue
+  dest=target/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dest)
+  records.append({'path':rel.as_posix(),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
+if blocked:raise RuntimeError('Potential secret patterns in: '+repr(blocked))
+(target/'FILE_MANIFEST.json').write_text(json.dumps({'files':records,'file_count':len(records),'total_bytes':sum(r['bytes'] for r in records),'excluded':'Git clone, Python bytecode caches and temporary gate-test directories'},ensure_ascii=False,indent=2),encoding='utf-8')
+(target/'.gitattributes').write_text('''# Large binary source/design files are stored using Git LFS.
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.blend1 filter=lfs diff=lfs merge=lfs -text
+*.fbx filter=lfs diff=lfs merge=lfs -text
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.7z filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+''',encoding='utf-8')
+shutil.copy2(root/'outputs/YZ250_REALISM_09/CREDITS_AND_SOURCE.txt',target/'CREDITS_AND_SOURCE.txt')
+(target/'README.md').write_text('''# Yamaha YZ250 Supermoto
+
+Файлы проекта Blender: модели, текстуры, ракурсы, исходные материалы и скрипты.
+
+## Текущая версия
+
+- [Модель Blender — версия 09](outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.blend)
+- [Экспорт FBX](outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.fbx)
+- [Снимки со всех сторон](outputs/YZ250_REALISM_09/ALL_SIDES)
+- [Архив снимков](outputs/YZ250_REALISM_09/YZ250_09_ALL_SIDES.zip)
+- [Отчёт проверки](outputs/YZ250_REALISM_09/VERIFIED.json)
+
+![Текущая модель](outputs/YZ250_REALISM_09/PREVIEW.png)
+
+## Состав
+
+`outputs/` — результаты всех этапов, включая предыдущие версии, текстуры, документацию и управление Ollama–Blender. `work/` — скрипты построения, проверки, исследования и исходные материалы. `FILE_MANIFEST.json` содержит размеры и SHA256 файлов до загрузки.
+
+Для скачивания больших файлов используйте Git с установленным Git LFS: после клонирования выполните `git lfs pull`. В веб-интерфейсе GitHub большие файлы также можно скачивать отдельно. ZIP репозитория может не содержать сами объекты LFS.
+
+## Статус модели
+
+Версия 09 проверена повторным открытием Blender и обратным импортом FBX. Это доработка игровой гибридной основы по фотографиям, а не точная заводская CAD-модель. Для Roblox Studio ещё нужна оптимизация: каждая подробная шина содержит около 178 тысяч треугольников. Физика езды, столкновения и управление в Roblox не настроены; импорт в Studio пока не проверен.
+
+Скрипты сохраняют исторические локальные пути Windows; перед запуском на другом компьютере их нужно адаптировать. Файл Blender содержит упакованные основные текстуры. Предыдущие версии оставлены для восстановления и сравнения.
+
+## Исходные материалы
+
+Указание авторства и разрешения исходной модели сохранено в [CREDITS_AND_SOURCE.txt](CREDITS_AND_SOURCE.txt). Ссылки на фотографии и схемы находятся в `REFERENCES.json` соответствующих версий. Права на сторонние фотографии, модели и товарные знаки принадлежат их владельцам; наличие файлов в этом репозитории не создаёт новой общей лицензии на них.
+''',encoding='utf-8')
+print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

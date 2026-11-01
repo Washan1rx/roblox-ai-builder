@@ -1,0 +1,24 @@
+{
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_ENGINE_BAY_08\\YZ250_SUPERMOTO_ENGINE_DETAIL.blend",
+  "sha256": "6815f717eb01f9f0c82d97d151c40e6a273f3655649e9e72b94e81a9097550de",
+  "reopened": true,
+  "detail_objects": 62,
+  "source_07_preserved": true,
+  "original_preserved": true,
+  "core_uv_maps_preserved": true,
+  "packed_atlas_count": 3,
+  "detail_bounds": [
+    [
+      0.5965906381607056,
+      -0.06543764472007751,
+      0.37509894371032715
+    ],
+    [
+      1.1023504734039307,
+      0.06602717190980911,
+      1.0113284587860107
+    ]
+  ],
+  "fbx_mesh_objects": 147,
+  "accuracy": "Artistic photo-based fit to the earlier hybrid game model, not factory CAD."
+}
