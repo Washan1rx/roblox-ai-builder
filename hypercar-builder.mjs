@@ -126,14 +126,20 @@ const client = new Client({name:'hypercar-builder',version:'1.0.0'});
 try {
   await client.connect(new StdioClientTransport({
     command:'cmd.exe',
-    args:['/c','mcp.bat'],
+    args:['/c','cd /d "%LOCALAPPDATA%\\Roblox" && .\\mcp.bat'],
     cwd:join(process.env.LOCALAPPDATA,'Roblox'),
     stderr:'inherit'
   }));
   const result=await client.callTool({name:'list_roblox_studios',arguments:{}});
   const raw=(result.content||[]).filter(x=>x.type==='text').map(x=>x.text).join('\n');
-  const studios=JSON.parse(raw).studios;
-  if(!studios?.length) throw new Error('Open Roblox Studio first');
+  console.log('MCP Studio response:', raw || '(empty)');
+  let parsed;
+  try { parsed=JSON.parse(raw); } catch {
+    throw new Error('MCP returned no valid Studio list. Ensure a place is open in Edit mode; restart Studio and try again. Raw response: '+JSON.stringify(raw));
+  }
+  const studios=parsed?.studios;
+  if(!Array.isArray(studios)||!studios.length) throw new Error('No connected Studio sessions. Check MCP panel and open place in Edit mode.');
+  console.log('Connected to Studio:', studios[0].id);
   const output=await client.callTool({name:'execute_luau',arguments:{
     studio_id:studios[0].id,datamodel_type:'Edit',code:LUAU
   }});
