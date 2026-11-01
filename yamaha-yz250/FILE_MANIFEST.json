@@ -1081,6 +1081,36 @@
       "sha256": "40b7b1cfe1504d8ee018e6c28f23f39bef7b030ff2b48f1328f014b7d27feba6"
     },
     {
+      "path": "outputs/YZ250_DRIVE_14/Config.luau",
+      "bytes": 408,
+      "sha256": "1d45dea5dc3a6b9f9c2537f101e1f1e17b561f631c63c424589d8a14f4c7d6dd"
+    },
+    {
+      "path": "outputs/YZ250_DRIVE_14/Controller.server.luau",
+      "bytes": 5993,
+      "sha256": "8a44946574df80de394fc8a321183860839b90301d903ef3b3792a4efcdb87aa"
+    },
+    {
+      "path": "outputs/YZ250_DRIVE_14/Input.client.luau",
+      "bytes": 1885,
+      "sha256": "c735b9d337a056af842f246fbf787d4ccaec3350fc9fb28927cbc7947b5980f1"
+    },
+    {
+      "path": "outputs/YZ250_DRIVE_14/INSTALL_DRIVE_14.luau",
+      "bytes": 15098,
+      "sha256": "ef4048ac6d221c583719437cdad11344ab8070752731ffdb47337c60226e5108"
+    },
+    {
+      "path": "outputs/YZ250_DRIVE_14/README_RU.md",
+      "bytes": 5703,
+      "sha256": "18d43a97b1f392f62858cc63d35dd7d857d79cbf6c0226df258c60d5c42cec6f"
+    },
+    {
+      "path": "outputs/YZ250_DRIVE_14/VERIFIED.json",
+      "bytes": 940,
+      "sha256": "72ea54963ed0b8ee636bf02c004785b333ce8b0892035e37e6b8a8ac8a49d3f0"
+    },
+    {
       "path": "outputs/YZ250_ENGINE_BAY_08/BUILD.json",
       "bytes": 463,
       "sha256": "378651ba75a5dd7453aab50c8fb6f5487c1df953f5001268078c41b313978668"
@@ -2106,6 +2136,11 @@
       "sha256": "bb7ecd944f9e36b6dc8d974f90c6309c09aa4416ce26779ef58d35ee9613a139"
     },
     {
+      "path": "work/build_drive14_installer.py",
+      "bytes": 7026,
+      "sha256": "d4a24a0c2d46ae00b9e2bd66e4f965c2b094b545180273b860a11635e71de246"
+    },
+    {
       "path": "work/build_fix.py",
       "bytes": 8182,
       "sha256": "ee7c69cd2a7017ed59f93b3c36c4971e73f7dc0606d077a210aae03ceeec0875"
@@ -2427,8 +2462,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 8166,
-      "sha256": "6314622a2f84a7965584dbb5312f01849325185a2bb94291250b5321b0243e57"
+      "bytes": 9251,
+      "sha256": "827ab187ab270ce5463fced85947506c64b603ae3ee659ca82b34554f1ba2703"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2771,7 +2806,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 554,
-  "total_bytes": 898800931,
+  "file_count": 561,
+  "total_bytes": 898839069,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

@@ -1,0 +1,37 @@
+{
+  "seated": true,
+  "final_speed": 0.0006196892936713994,
+  "distance": 131.8058319091797,
+  "front_motor_changed": true,
+  "min_up_y": 0.8898392915725708,
+  "max_speed_studs_s": 70.83502960205078,
+  "max_lean_sine": 0.4561951458454132,
+  "contacts": 2,
+  "max_heading_change_rad": 1.8677884141193093,
+  "version": 14,
+  "place": "Place2",
+  "controller_errors": 0,
+  "keyboard_test": [
+    "W acceleration",
+    "D steering",
+    "Shift braking",
+    "Space dismount",
+    "E remount"
+  ],
+  "e_mount_verified": true,
+  "dismount_verified": true,
+  "final_park_speed_studs_s": 0.001831327797845006,
+  "visual_parts": 263,
+  "front_rotating_parts": 29,
+  "rear_rotating_parts": 55,
+  "assist": "arcade auto-balance",
+  "network_owner": "server",
+  "triangles_spot_check": {
+    "front_tire": 20000,
+    "rear_tire": 20000,
+    "left_grip": 20000,
+    "right_grip": 20000
+  },
+  "geometry_reduced": false,
+  "place_saved_to_disk": false
+}

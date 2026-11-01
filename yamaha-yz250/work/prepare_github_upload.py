@@ -87,4 +87,17 @@ if studio_fix.exists():
 '''
  readme=readme.replace('## Текущая версия',section+'## Текущая версия Blender')
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_DRIVE_14/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Езда в Roblox Studio — версия 14
+
+В Place2 установлено управление: E — сесть, W/S — газ и тормоз/задний ход, A/D — руль, Shift — тормоз, пробел — слезть. Подвеска по двум лучам, помощь равновесия и простые невидимые коллизии. Проверено одним игроком на ровной поверхности. Геометрия пока не сокращалась.
+
+- [Инструкция, настройки и ограничения](outputs/YZ250_DRIVE_14/README_RU.md)
+- [Установщик](outputs/YZ250_DRIVE_14/INSTALL_DRIVE_14.luau)
+- [Проверка заезда](outputs/YZ250_DRIVE_14/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Исправление Roblox Studio',section+'## Исправление Roblox Studio',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
