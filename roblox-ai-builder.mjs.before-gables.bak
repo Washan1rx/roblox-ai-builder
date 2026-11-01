@@ -1,0 +1,375 @@
+﻿
+import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
+import { createInterface } from 'node:readline/promises';
+import { stdin, stdout } from 'node:process';
+import { join } from 'node:path';
+
+const rl = createInterface({ input: stdin, output: stdout });
+const client = new Client({
+  name: 'roblox-cottage-builder',
+  version: '3.0'
+});
+
+async function getPlan(request) {
+  const response = await fetch('http://127.0.0.1:11434/api/generate', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'qwen3.5:9b',
+      stream: false,
+      think: false,
+      format: 'json',
+      options: {
+        temperature: 0.1,
+        num_predict: 300
+      },
+      prompt: `You configure a Roblox cottage builder.
+Return ONLY a JSON object with:
+"houses": integer from 1 to 5,
+"trees": integer from 0 to 12,
+"color": one of "red", "blue", "yellow", "green", "white".
+
+User request: ${request}
+
+Example:
+{"houses":2,"trees":5,"color":"white"}`
+    }),
+    signal: AbortSignal.timeout(180000)
+  });
+
+  if (!response.ok) {
+    throw new Error('Ollama HTTP ' + response.status);
+  }
+
+  const result = await response.json();
+  const data = JSON.parse(result.response);
+
+  const clamp = (value, min, max, fallback) => {
+    const n = Number(value);
+    return Number.isFinite(n)
+      ? Math.max(min, Math.min(max, Math.round(n)))
+      : fallback;
+  };
+
+  return {
+    houses: clamp(data.houses, 1, 5, 2),
+    trees: clamp(data.trees, 0, 12, 5),
+    color: ['red', 'blue', 'yellow', 'green', 'white'].includes(data.color)
+      ? data.color
+      : 'white'
+  };
+}
+
+function makeCode(plan) {
+  const colors = {
+    red: [185, 115, 105],
+    blue: [155, 185, 210],
+    yellow: [225, 205, 165],
+    green: [160, 190, 160],
+    white: [230, 225, 215]
+  };
+
+  const rgb = colors[plan.color] || colors.white;
+
+  return `
+local village = Instance.new("Model")
+village.Name = "Realistic_Cottages"
+village.Parent = workspace
+
+local wallColor = Color3.fromRGB(${rgb.join(',')})
+local trimColor = Color3.fromRGB(240,235,225)
+local roofColor = Color3.fromRGB(85,65,60)
+local glassColor = Color3.fromRGB(90,165,215)
+
+local function block(parent, name, size, position, color, material)
+    local p = Instance.new("Part")
+    p.Name = name
+    p.Size = size
+    p.Position = position
+    p.Color = color
+    p.Material = material
+    p.Anchored = true
+    p.Parent = parent
+    return p
+end
+
+local function cottage(cx, index)
+    local home = Instance.new("Model")
+    home.Name = "Cottage_" .. index
+    home.Parent = village
+
+    local function b(name, sx, sy, sz, x, y, z, color, material)
+        return block(
+            home,
+            name,
+            Vector3.new(sx, sy, sz),
+            Vector3.new(cx+x, y, z),
+            color,
+            material
+        )
+    end
+
+    -- Foundation and floors
+    b("Foundation", 34, 1, 30, 0, 0.5, 0,
+      Color3.fromRGB(125,125,125), Enum.Material.Concrete)
+
+    b("GroundFloor", 32, 0.5, 28, 0, 1.1, 0,
+      Color3.fromRGB(155,115,80), Enum.Material.Wood)
+
+    b("SecondFloor", 32, 0.5, 28, 0, 11, 0,
+      Color3.fromRGB(155,115,80), Enum.Material.Wood)
+
+    -- Exterior walls
+    b("LeftWall", 1, 20, 28, -16.5, 11, 0,
+      wallColor, Enum.Material.Brick)
+
+    b("RightWall", 1, 20, 28, 16.5, 11, 0,
+      wallColor, Enum.Material.Brick)
+
+    b("BackWall", 32, 20, 1, 0, 11, 14,
+      wallColor, Enum.Material.Brick)
+
+    -- Front wall with doorway
+    b("FrontLeft", 13, 20, 1, -9.5, 11, -14,
+      wallColor, Enum.Material.Brick)
+
+    b("FrontRight", 13, 20, 1, 9.5, 11, -14,
+      wallColor, Enum.Material.Brick)
+
+    b("AboveDoor", 6, 11, 1, 0, 15.5, -14,
+      wallColor, Enum.Material.Brick)
+
+    -- Front door
+    b("FrontDoor", 5, 9, 0.4, 0, 5.5, -14,
+      Color3.fromRGB(100,65,40), Enum.Material.Wood)
+
+    local handle = b("DoorHandle", 0.4, 0.4, 0.4,
+      1.7, 5, -14.5,
+      Color3.fromRGB(200,170,85), Enum.Material.Metal)
+
+    handle.Shape = Enum.PartType.Ball
+
+    -- Front windows
+    for _, x in ipairs({-10, 10}) do
+        for _, y in ipairs({6, 16}) do
+            b("WindowFrame", 7, 6, 0.4,
+              x, y, -14.7, trimColor, Enum.Material.Wood)
+
+            local glass = b("WindowGlass", 6, 5, 0.5,
+              x, y, -15, glassColor, Enum.Material.Glass)
+
+            glass.Transparency = 0.35
+
+            b("WindowVertical", 0.3, 5, 0.6,
+              x, y, -15.4, trimColor, Enum.Material.Wood)
+
+            b("WindowHorizontal", 6, 0.3, 0.6,
+              x, y, -15.4, trimColor, Enum.Material.Wood)
+
+            b("WindowSill", 7.5, 0.5, 1.2,
+              x, y-3.2, -15, trimColor, Enum.Material.Concrete)
+        end
+    end
+
+    -- Gable roof: ridge higher than outer edges
+    local leftRoof = b("LeftRoofSlope", 19, 1, 33,
+      -8.5, 25, 0, roofColor, Enum.Material.Slate)
+
+    leftRoof.CFrame =
+      CFrame.new(cx-8.5, 25, 0)
+      * CFrame.Angles(0, 0, math.rad(25))
+
+    local rightRoof = b("RightRoofSlope", 19, 1, 33,
+      8.5, 25, 0, roofColor, Enum.Material.Slate)
+
+    rightRoof.CFrame =
+      CFrame.new(cx+8.5, 25, 0)
+      * CFrame.Angles(0, 0, math.rad(-25))
+
+    b("RoofRidge", 2, 1.3, 33,
+      0, 29, 0, roofColor, Enum.Material.Slate)
+
+    -- Chimney
+    b("BrickChimney", 3.5, 10, 3.5,
+      10, 29, 5,
+      Color3.fromRGB(145,85,70), Enum.Material.Brick)
+
+    b("ChimneyCap", 4.5, 0.7, 4.5,
+      10, 34.2, 5,
+      Color3.fromRGB(75,75,75), Enum.Material.Concrete)
+
+    -- Porch
+    b("PorchFloor", 12, 0.6, 8,
+      0, 0.7, -19,
+      Color3.fromRGB(165,160,150), Enum.Material.Concrete)
+
+    for _, x in ipairs({-5, 5}) do
+        b("PorchColumn", 0.8, 9, 0.8,
+          x, 5.5, -22,
+          trimColor, Enum.Material.Wood)
+    end
+
+    b("PorchRoof", 13, 0.7, 9,
+      0, 10.3, -19,
+      roofColor, Enum.Material.Slate)
+
+    -- Driveway
+    b("Driveway", 9, 0.2, 16,
+      11, 0.12, -27,
+      Color3.fromRGB(110,110,110), Enum.Material.Concrete)
+end
+
+local count = ${plan.houses}
+local trees = ${plan.trees}
+local spacing = 52
+local start = -(count-1)*spacing/2
+
+-- Road and sidewalk
+block(
+    village,
+    "Road",
+    Vector3.new(count*spacing+40, 0.3, 17),
+    Vector3.new(0, 0.15, -45),
+    Color3.fromRGB(55,55,60),
+    Enum.Material.Asphalt
+)
+
+block(
+    village,
+    "Sidewalk",
+    Vector3.new(count*spacing+40, 0.3, 5),
+    Vector3.new(0, 0.2, -34),
+    Color3.fromRGB(175,175,175),
+    Enum.Material.Concrete
+)
+
+for i = 1, count do
+    cottage(start+(i-1)*spacing, i)
+end
+
+-- Trees
+for i = 1, trees do
+    local x = start-15+(i-1)*(count*spacing+25)/math.max(trees,1)
+    local z = (i%2==0) and 28 or 36
+
+    block(
+        village,
+        "TreeTrunk",
+        Vector3.new(2,12,2),
+        Vector3.new(x,6,z),
+        Color3.fromRGB(110,75,45),
+        Enum.Material.Wood
+    )
+
+    local crown = block(
+        village,
+        "TreeCrown",
+        Vector3.new(12,13,12),
+        Vector3.new(x,17,z),
+        Color3.fromRGB(55,125,65),
+        Enum.Material.Grass
+    )
+
+    crown.Shape = Enum.PartType.Ball
+end
+
+return "Built " .. count .. " cottages and " .. trees .. " trees"
+`;
+}
+
+try {
+  console.log('Connecting to Roblox Studio...');
+
+  const transport = new StdioClientTransport({
+    command: 'cmd.exe',
+    args: ['/c', 'mcp.bat'],
+    cwd: join(process.env.LOCALAPPDATA, 'Roblox'),
+    stderr: 'inherit'
+  });
+
+  await client.connect(transport);
+
+  const result = await client.callTool({
+    name: 'list_roblox_studios',
+    arguments: {}
+  });
+
+  if (result.isError) {
+    throw new Error(JSON.stringify(result.content));
+  }
+
+  const raw = result.content
+    .filter(item => item.type === 'text')
+    .map(item => item.text)
+    .join('\n');
+
+  const studios = JSON.parse(raw).studios;
+
+  if (!studios?.length) {
+    throw new Error('Open Roblox Studio first');
+  }
+
+  const studio = studios[0];
+
+  console.log('Connected:', studio.name);
+  console.log('Realistic Cottage Builder v3 ready!');
+
+  while (true) {
+    const request = (await rl.question(
+      '\nWhat to build? (exit to quit): '
+    )).trim();
+
+    if (request.toLowerCase() === 'exit') break;
+    if (!request) continue;
+
+    console.log('Qwen is planning...');
+
+    let plan;
+
+    try {
+      plan = await getPlan(request);
+    } catch (error) {
+      console.log('Planning error:', error.message);
+      continue;
+    }
+
+    console.log('Building plan:', JSON.stringify(plan));
+
+    const answer = await rl.question(
+      'Build cottages? Type YES: '
+    );
+
+    if (answer.trim() !== 'YES') {
+      console.log('Cancelled.');
+      continue;
+    }
+
+    console.log('Sending construction to Roblox Studio...');
+
+    const execution = await client.callTool({
+      name: 'execute_luau',
+      arguments: {
+        studio_id: studio.id,
+        datamodel_type: 'Edit',
+        code: makeCode(plan)
+      }
+    });
+
+    console.log(JSON.stringify(execution.content, null, 2));
+
+    console.log(
+      execution.isError
+        ? 'Roblox reported an error.'
+        : 'Done! Check Roblox Studio.'
+    );
+  }
+} catch (error) {
+  console.error('ERROR:', error.message);
+} finally {
+  await client.close().catch(() => {});
+  rl.close();
+}
+
+
+
