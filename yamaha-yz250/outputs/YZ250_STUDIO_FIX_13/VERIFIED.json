@@ -1,0 +1,16 @@
+{
+  "static_display": true,
+  "anchored": 1,
+  "max_position_drift_studs": 0,
+  "welds": 262,
+  "vehicle_controls_installed": false,
+  "parts_in_same_assembly": 263,
+  "frame_texture": "rbxassetid://114294246783105",
+  "play_test": true,
+  "parts": 263,
+  "visual_colors_checked": true,
+  "six_images_uploaded": true,
+  "studio_place_saved_to_disk": false,
+  "recovery_script_executed": true,
+  "missing_material_specs": []
+}

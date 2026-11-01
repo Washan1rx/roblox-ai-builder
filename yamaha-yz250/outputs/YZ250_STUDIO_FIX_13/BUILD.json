@@ -1,0 +1,13 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_CONTROLS_REPAIR_12\\YZ250_SUPERMOTO_CONTROLS_REPAIR_12.blend",
+  "source_sha256": "0204f6e243c0e9fbd0677c7858c14122cad2b0d3551b6e5a1a021befef4d9b58",
+  "baked_assemblies": [
+    "250_Stock",
+    "ForkLower",
+    "ForkUpper_Fat",
+    "Frame",
+    "Seat_Regular",
+    "Swingarm"
+  ],
+  "source_preserved": true
+}

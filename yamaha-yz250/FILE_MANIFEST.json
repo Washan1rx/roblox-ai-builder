@@ -997,8 +997,28 @@
     },
     {
       "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.blend",
+      "bytes": 30773814,
+      "sha256": "0204f6e243c0e9fbd0677c7858c14122cad2b0d3551b6e5a1a021befef4d9b58"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.blend1",
       "bytes": 30749389,
       "sha256": "0e8ea6c5a6eefcb06e38714a6cc7d8147e89fd7fe352715fb32b71ecc2734e74"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.fbm/RENTHAL_P275_OFFICIAL_REFERENCE.jpg",
+      "bytes": 146141,
+      "sha256": "9d1dfa498cb6453f2b7d0ed55de79fe54b2424f9192033364a7dbc799e73557b"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.fbm/YZ's Hybrid Mod Diffuse.png",
+      "bytes": 3769008,
+      "sha256": "bb191d7ff3a810a508e2202cd2dd52c0ab06cbc3668ac916304931194e90c1f0"
+    },
+    {
+      "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.fbm/YZ's Hybrid Mod Norm.png",
+      "bytes": 1524627,
+      "sha256": "72c3d28326d780328348a88f493dfe47a0453683711f02c975d20833c806946a"
     },
     {
       "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.fbx",
@@ -1876,6 +1896,76 @@
       "sha256": "330bf63ee2ab5903d8a65c72b81608f04766c9db44a7632db232686984599f20"
     },
     {
+      "path": "outputs/YZ250_STUDIO_FIX_13/APPLY_COLORS.luau",
+      "bytes": 73,
+      "sha256": "456e4adf7d021a86330801f4fdda32d0ee0a392b193473c0cf396baa2671010f"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/APPLY_STUDIO_FIX.luau",
+      "bytes": 36248,
+      "sha256": "07d1ec340cdeff6757c2fc0a040c75356d3b60f5c15e9a7a5d302c001c0d8a02"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/BUILD.json",
+      "bytes": 444,
+      "sha256": "7b0174d8c6b19d60e0db8b67974c1f52fee2626ca4281be6df747c9191d6e1e4"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/MATERIAL_MANIFEST.json",
+      "bytes": 52877,
+      "sha256": "78e0b76478091ab3162e2a5f04e6f697068d1da4356143c073eee0b988671341"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/PREVIEW.png",
+      "bytes": 273183,
+      "sha256": "d5474da4cac9d410d7edae45f75cd9f52c5ffa6b9ca3234fc4d8bd550f69a172"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/README_RU.md",
+      "bytes": 3120,
+      "sha256": "3121d7efa9fa35f6e2916a0cf1373b3cd45dad4a206e9e52ab35b9ea5695c2c8"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/ROBLOX_TEXTURE_IDS.json",
+      "bytes": 397,
+      "sha256": "a1a353c3f0f5a0b16ea793492cf1bb000b0399336708055245094f2f97f5cd71"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/textures/250_Stock_Color.png",
+      "bytes": 750267,
+      "sha256": "cf974a51c12dbbce6ec3f5993db6479fe999d997d933c6a086d75ad83f466070"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/textures/ForkLower_Color.png",
+      "bytes": 160338,
+      "sha256": "03091c464fe7229da054abcaa377844bf32dd5b28cb11800cf0bf937a90748e3"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/textures/ForkUpper_Fat_Color.png",
+      "bytes": 546822,
+      "sha256": "6d61fb35526cbb29085f381509f0a5e389b8ea78296200a1855c5e840ee926f9"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/textures/Frame_Color.png",
+      "bytes": 909056,
+      "sha256": "4733968a6c7d8ecb3d01bfdb2a30defd81067022d9b69c19d0b8e8feb629626e"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/textures/Seat_Regular_Color.png",
+      "bytes": 179038,
+      "sha256": "95b73a2e345d335b9442781e5308133c49e1fb384965c850bdbdd16ecd51ae65"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/textures/Swingarm_Color.png",
+      "bytes": 356609,
+      "sha256": "761b3b67c28faec04db2ace27c9d7e99e805c97f2ab746d23b28c0385dced1fd"
+    },
+    {
+      "path": "outputs/YZ250_STUDIO_FIX_13/VERIFIED.json",
+      "bytes": 426,
+      "sha256": "0d3957dbc5498ff5d633f6985672c2be78d414a6e339a67669bf157b959f66b8"
+    },
+    {
       "path": "outputs/YZ250_SUPERMOTO_06/COCKPIT.png",
       "bytes": 1825792,
       "sha256": "839e68ef3ae9318ee0e4a92414bb4268799efd48d19d20a8d87b3f6814bb53a8"
@@ -2141,6 +2231,11 @@
       "sha256": "cbcf549efeec2a1f78d54e920561256fed38411a3ba5deb6e4bc56a869fa3e3e"
     },
     {
+      "path": "work/finalize_studio13.py",
+      "bytes": 6538,
+      "sha256": "10e90a9d2b4e3486de1f8ad0369cd8dd80d2a75a855e2c753d65b00a23fbc6f9"
+    },
+    {
       "path": "work/find_catalog.py",
       "bytes": 438,
       "sha256": "e9d6a1e16e573097714fbb0dd1a2c988cf4d8e6b547a0822e8c541763229215a"
@@ -2281,6 +2376,11 @@
       "sha256": "2f16a1481840a415a99c72736b1c42f6a31ed9dca47a20c31e06db688d198571"
     },
     {
+      "path": "work/inspect_uv13.py",
+      "bytes": 333,
+      "sha256": "8e600369b6d6ba18a8206d9045f7adf5ec3ee0d0ce328f05d672190f5a952b32"
+    },
+    {
       "path": "work/locate_defects11.py",
       "bytes": 765,
       "sha256": "f837c70250dd2b014a077da18574adf0fd8ce38cb5f577dc0ae1b21a26a9d81e"
@@ -2327,8 +2427,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 6559,
-      "sha256": "86410b3e0f11e1d7afa683dde16c4fe426c19fe83871913cb9f7ca278daf68f7"
+      "bytes": 8166,
+      "sha256": "6314622a2f84a7965584dbb5312f01849325185a2bb94291250b5321b0243e57"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2349,6 +2449,11 @@
       "path": "work/prepare_reference.py",
       "bytes": 5102,
       "sha256": "b96653cc36269f494dd8892d154fe51013f420ea02d23faaa8903cfc8c0478d0"
+    },
+    {
+      "path": "work/prepare_studio13.py",
+      "bytes": 3011,
+      "sha256": "8f215964f71ce4d5b0bd5f2075a699cb0efe4e2247aa835d06fe2079c04cc798"
     },
     {
       "path": "work/prepare_supermoto.py",
@@ -2666,7 +2771,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 533,
-  "total_bytes": 859306954,
+  "file_count": 554,
+  "total_bytes": 898800931,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

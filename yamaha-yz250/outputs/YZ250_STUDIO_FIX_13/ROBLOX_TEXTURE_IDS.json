@@ -1,0 +1,13 @@
+{
+  "owner": "mkloher249",
+  "owner_user_id": 871117494,
+  "user_authorized": true,
+  "textures": {
+    "Frame": "rbxassetid://114294246783105",
+    "ForkUpper_Fat": "rbxassetid://85206552428537",
+    "ForkLower": "rbxassetid://83859098714740",
+    "Seat_Regular": "rbxassetid://85358603017202",
+    "Swingarm": "rbxassetid://119742230832265",
+    "250_Stock": "rbxassetid://91370154493830"
+  }
+}

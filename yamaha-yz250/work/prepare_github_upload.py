@@ -29,7 +29,8 @@ if (root/'AGENTS.md').exists():shutil.copy2(root/'AGENTS.md',target/'AGENTS.md')
 *.json text eol=lf
 *.txt text eol=lf
 ''',encoding='utf-8')
-shutil.copy2(root/'outputs/YZ250_REALISM_09/CREDITS_AND_SOURCE.txt',target/'CREDITS_AND_SOURCE.txt')
+if not (target/'CREDITS_AND_SOURCE.txt').exists():
+ shutil.copy2(root/'outputs/YZ250_REALISM_09/CREDITS_AND_SOURCE.txt',target/'CREDITS_AND_SOURCE.txt')
 (target/'README.md').write_text('''# Yamaha YZ250 Supermoto
 
 Файлы проекта Blender: модели, текстуры, ракурсы, исходные материалы и скрипты.
@@ -67,5 +68,23 @@ if latest_file.exists():
  latest=json.loads(latest_file.read_text(encoding='utf-8'));current=pathlib.Path(latest['blend']);relative=current.relative_to(root).as_posix();version=latest.get('version',9)
  readme=(target/'README.md').read_text(encoding='utf-8')
  readme=readme.replace('outputs/YZ250_REALISM_09',current.parent.relative_to(root).as_posix()).replace('YZ250_SUPERMOTO_REALISM_09',current.stem).replace('YZ250_09_ALL_SIDES',f'YZ250_{version}_ALL_SIDES').replace('версия 09',f'версия {version}').replace('Версия 09',f'Версия {version}')
+ (target/'README.md').write_text(readme,encoding='utf-8')
+studio_fix=root/'outputs/YZ250_STUDIO_FIX_13/VERIFIED.json'
+if studio_fix.exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ readme=readme.replace('импорт в Studio пока не проверен.', 'Импорт проверен в Place2; исправление 13 восстановило материалы и статичную сборку. Управление ездой не установлено.')
+ section='''## Исправление Roblox Studio — версия 13
+
+Шесть текстур загружены в аккаунт mkloher249 и применены в Place2. В Play проверены 263 детали одной сборки, 262 сварные связи и отсутствие смещения. Это статичная модель без управления ездой. Основной Blender/FBX остаётся версией 12; сложность геометрии не уменьшалась.
+
+- [Инструкция и ограничения](outputs/YZ250_STUDIO_FIX_13/README_RU.md)
+- [Скрипт восстановления](outputs/YZ250_STUDIO_FIX_13/APPLY_STUDIO_FIX.luau)
+- [Проверка](outputs/YZ250_STUDIO_FIX_13/VERIFIED.json)
+- [Текстуры и их Roblox ID](outputs/YZ250_STUDIO_FIX_13/ROBLOX_TEXTURE_IDS.json)
+
+![Результат в Studio](outputs/YZ250_STUDIO_FIX_13/PREVIEW.png)
+
+'''
+ readme=readme.replace('## Текущая версия',section+'## Текущая версия Blender')
  (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
