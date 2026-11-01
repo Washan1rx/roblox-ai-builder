@@ -4,13 +4,13 @@
 
 ## Текущая версия
 
-- [Модель Blender — версия 10](outputs/YZ250_CLEAN_DRIVE_10/YZ250_SUPERMOTO_CLEAN_DRIVE_10.blend)
-- [Экспорт FBX](outputs/YZ250_CLEAN_DRIVE_10/YZ250_SUPERMOTO_CLEAN_DRIVE_10.fbx)
-- [Снимки со всех сторон](outputs/YZ250_CLEAN_DRIVE_10/ALL_SIDES)
-- [Архив снимков](outputs/YZ250_CLEAN_DRIVE_10/YZ250_10_ALL_SIDES.zip)
-- [Отчёт проверки](outputs/YZ250_CLEAN_DRIVE_10/VERIFIED.json)
+- [Модель Blender — версия 11](outputs/YZ250_JOINT_REPAIR_11/YZ250_SUPERMOTO_JOINT_REPAIR_11.blend)
+- [Экспорт FBX](outputs/YZ250_JOINT_REPAIR_11/YZ250_SUPERMOTO_JOINT_REPAIR_11.fbx)
+- [Снимки со всех сторон](outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES)
+- [Архив снимков](outputs/YZ250_JOINT_REPAIR_11/YZ250_11_ALL_SIDES.zip)
+- [Отчёт проверки](outputs/YZ250_JOINT_REPAIR_11/VERIFIED.json)
 
-![Текущая модель](outputs/YZ250_CLEAN_DRIVE_10/PREVIEW.png)
+![Текущая модель](outputs/YZ250_JOINT_REPAIR_11/PREVIEW.png)
 
 ## Состав
 
@@ -22,7 +22,7 @@
 
 ## Статус модели
 
-Версия 10 проверена повторным открытием Blender и обратным импортом FBX. Это доработка игровой гибридной основы по фотографиям, а не точная заводская CAD-модель. Для Roblox Studio ещё нужна оптимизация: каждая подробная шина содержит около 178 тысяч треугольников. Физика езды, столкновения и управление в Roblox не настроены; импорт в Studio пока не проверен.
+Версия 11 проверена повторным открытием Blender и обратным импортом FBX. Это доработка игровой гибридной основы по фотографиям, а не точная заводская CAD-модель. Для Roblox Studio ещё нужна оптимизация: каждая подробная шина содержит около 178 тысяч треугольников. Физика езды, столкновения и управление в Roblox не настроены; импорт в Studio пока не проверен.
 
 Скрипты сохраняют исторические локальные пути Windows; перед запуском на другом компьютере их нужно адаптировать. Файл Blender содержит упакованные основные текстуры. Предыдущие версии оставлены для восстановления и сравнения.
 

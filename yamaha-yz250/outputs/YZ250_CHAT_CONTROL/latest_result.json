@@ -1,27 +1,19 @@
 {
-  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_CLEAN_DRIVE_10\\YZ250_SUPERMOTO_CLEAN_DRIVE_10.blend",
-  "sha256": "b863388cbf2383eb175cc8554833ba5dcee1773f553b92c40a9d05049ac1f9c6",
-  "version": 10,
-  "source_09_preserved": true,
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_JOINT_REPAIR_11\\YZ250_SUPERMOTO_JOINT_REPAIR_11.blend",
+  "sha256": "e45364991b1d42eb29446cb8bce1b9628f137ecb78a1d6f5d65bb38b519be507",
+  "version": 11,
+  "source_10_preserved": true,
   "original_preserved": true,
-  "core_uvs_custom_normals": true,
-  "renthal_official_artwork_packed": true,
-  "sprocket_teeth": 44,
-  "sprocket_bolts": 6,
-  "chain_plane_y_m": 0.07877587303519248,
-  "sprocket_plane_y_m": 0.07900000363588333,
-  "chain_rear_arc_radius_m": 0.11735535607023125,
-  "sprocket_pitch_radius_m": 0.11126423998761754,
-  "removed_detached_components": [
-    16,
-    16,
-    24
-  ],
+  "tank_seat_intersecting_triangle_pairs": 0,
+  "bore_radius_variation_m": 9.021149222250557e-08,
+  "bore_front_radius_m": 0.01200000145100343,
+  "head_stays_and_lug_present": true,
+  "core_uvs_and_exhaust_custom_normals": true,
   "span_m": [
     2.0428809821605682,
     0.7919999957084656,
     1.236405372619629
   ],
-  "fbx_mesh_objects": 245,
+  "fbx_mesh_objects": 252,
   "roblox_import_tested": false
 }

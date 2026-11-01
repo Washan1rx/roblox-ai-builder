@@ -592,8 +592,8 @@
     },
     {
       "path": "outputs/YZ250_CHAT_CONTROL/latest_result.json",
-      "bytes": 884,
-      "sha256": "cfeaaaa033b5f97f597220c0440f223ddf21e78c07923cd3669f78a0dd7866df"
+      "bytes": 732,
+      "sha256": "10da04513cf96fb2a197207916656d826995de05f05b67f8ccb2c2764fc27730"
     },
     {
       "path": "outputs/YZ250_CHAT_CONTROL/proposal_ubm2a1bc/_blender_worker.py",
@@ -1006,6 +1006,126 @@
       "sha256": "91e705c4c80b52889c716fe16df69ac019f4ef47160f98ac1ae96be55f15370d"
     },
     {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/01_RIGHT.png",
+      "bytes": 789743,
+      "sha256": "8ef6b017ac383b99cc648aefcf81afc5ebfaafc9c06cb3e23dfcbf44f8561b49"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/02_FRONT_RIGHT.png",
+      "bytes": 874111,
+      "sha256": "09cc1b21aefb2687e315449d118e489226a09ceb99b1b8c2f975f9cb085441d0"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/03_FRONT.png",
+      "bytes": 447719,
+      "sha256": "733337001c6c162484921370b6825161750988f8513eb33eaa3d380acd39b10d"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/04_FRONT_LEFT.png",
+      "bytes": 866334,
+      "sha256": "36a20ae52f5576436eddef51aab44e9333f083cca3fbc1502ce490690247c8cc"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/05_LEFT.png",
+      "bytes": 786293,
+      "sha256": "93fa77cf0e56549272d50d33836ba7983eaf6dcaa316cab808b90332d712eeb6"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/06_REAR_LEFT.png",
+      "bytes": 870891,
+      "sha256": "f2428b00d67f14c5324d6cee9dadeae21fec960811aa06fd04d88b052b35f01d"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/07_REAR.png",
+      "bytes": 515828,
+      "sha256": "aade3aaa2c18c753b0173501e495c253de4afbd1c6e7a7785c82220269949285"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/08_REAR_RIGHT.png",
+      "bytes": 893027,
+      "sha256": "fc9a08c9dcee832de8b4f7d0b21922c4ee6a958ed9d9db6a6e57305b6f66114f"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/09_TOP.png",
+      "bytes": 733154,
+      "sha256": "088223dd8a5778bf1444f8675c1d81dcc40e99b2ae16adc51aef94e344662e66"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/BUILD.json",
+      "bytes": 1212,
+      "sha256": "a55235037ccf21d7019629f4b01320c120ad31b3df95ca78dd40c1eb22d019c7"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/CREDITS_AND_SOURCE.txt",
+      "bytes": 776,
+      "sha256": "a6b3a8fe2bbecc5b2c20513b9eaefe6655328f47f883e25bd756d828d22b45d8"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/FBX_ROUNDTRIP.json",
+      "bytes": 245,
+      "sha256": "b606e45e4278d096a1d1d9c1e87d6513397537672a21798214748e0c97dba084"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/HEAD_STAYS.png",
+      "bytes": 1492042,
+      "sha256": "d3beb3e6df37a4f0f6ec81b0c202e2056e2f10cfe60d20871bce91da7c0e85bc"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/PREVIEW.png",
+      "bytes": 745767,
+      "sha256": "85ce22cdfb22dc13040c492a7b6562f80d3eb7b3f02c1d8f771ea15ec5a5ecd9"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/REFERENCES.json",
+      "bytes": 925,
+      "sha256": "81d9a9c2cd1d1dfcc45ab33ca42d9f3cf1aa1a840af21734b278c9e7277178d9"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/SEAT_LEFT.png",
+      "bytes": 915219,
+      "sha256": "f5447000fd433bcd1b5cf5b7ba80b63fb942d81ac7bbb69c3bd118e64b6dec84"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/SEAT_RIGHT.png",
+      "bytes": 925707,
+      "sha256": "9fe39228e8e198d35e13bb74267eb196b19797049500a2ad7d94766cd95344ec"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/SILENCER.png",
+      "bytes": 1681393,
+      "sha256": "419d8e3ae7fdc380296dbc74803831b8abfed118e429b432d1daa6df3b9fe75d"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/VERIFIED.json",
+      "bytes": 732,
+      "sha256": "10da04513cf96fb2a197207916656d826995de05f05b67f8ccb2c2764fc27730"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/YZ250_11_ALL_SIDES.zip",
+      "bytes": 6760476,
+      "sha256": "9ca51b11bc492355ab229883cd49f54674aa3c6dc5daa4d6723d319d95da65a0"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/YZ250_SUPERMOTO_JOINT_REPAIR_11.blend",
+      "bytes": 28097099,
+      "sha256": "e45364991b1d42eb29446cb8bce1b9628f137ecb78a1d6f5d65bb38b519be507"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/YZ250_SUPERMOTO_JOINT_REPAIR_11.blend1",
+      "bytes": 28095312,
+      "sha256": "abe34bb065b37b22667e313ba679975d1bf08c5bb3bef20e93fd0285f0bed4aa"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/YZ250_SUPERMOTO_JOINT_REPAIR_11.fbx",
+      "bytes": 14157564,
+      "sha256": "f22d372bd78c9b049f1ae72a7d62d02939e46aef22b8b7533c8dec632993d4c9"
+    },
+    {
+      "path": "outputs/YZ250_JOINT_REPAIR_11/ПРОЧТИ.md",
+      "bytes": 1827,
+      "sha256": "f47f6c9d4084892c72cc7672de79ba7961ea4d460f037a2c85bb753f4800d170"
+    },
+    {
       "path": "outputs/YZ250_LICENSED_BASE_07/adaptation.json",
       "bytes": 555,
       "sha256": "f03e864396ad128d594747c2fcbf45c4390027414406ba5498613f088ec01166"
@@ -1272,13 +1392,13 @@
     },
     {
       "path": "outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.blend",
-      "bytes": 30267183,
-      "sha256": "402227d462383dfa7dfbf21bf6911afa2656e72fce14b0ab65131efe3156de6a"
+      "bytes": 30310037,
+      "sha256": "7a625089d480b1b688e46b0aba1a19860b93d39646a6de62ff145076c042d012"
     },
     {
       "path": "outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.blend1",
       "bytes": 30267183,
-      "sha256": "1da720b940492519546a7fe331debd79a64e2235cbbae9f6d9aa1a3e54d870ee"
+      "sha256": "402227d462383dfa7dfbf21bf6911afa2656e72fce14b0ab65131efe3156de6a"
     },
     {
       "path": "outputs/YZ250_REALISM_09/YZ250_SUPERMOTO_REALISM_09.fbx",
@@ -1966,6 +2086,16 @@
       "sha256": "17ebeb105d5518fd14c104a43ec98820fd11312f20fe6c5dd023b23798aa17ab"
     },
     {
+      "path": "work/inspect11.json",
+      "bytes": 14918,
+      "sha256": "89026efcb8a9878686d3be37a6a6489403cec69b843a49e3385c787c2e5ec1a9"
+    },
+    {
+      "path": "work/inspect11.py",
+      "bytes": 1294,
+      "sha256": "642b24fb259f3773fa139ea547ff5492a2d64be89c56337cadac58c420df04ab"
+    },
+    {
       "path": "work/inspect_asset_anchors.py",
       "bytes": 361,
       "sha256": "d266bfb6188bfc6bd76e77a0498ef639eb70d8ea9de47e05f2a368b613f3d77b"
@@ -2021,6 +2151,11 @@
       "sha256": "2f16a1481840a415a99c72736b1c42f6a31ed9dca47a20c31e06db688d198571"
     },
     {
+      "path": "work/locate_defects11.py",
+      "bytes": 765,
+      "sha256": "f837c70250dd2b014a077da18574adf0fd8ce38cb5f577dc0ae1b21a26a9d81e"
+    },
+    {
       "path": "work/parts09.py",
       "bytes": 772,
       "sha256": "f4b85f05a6f8e4f6f0a33836502020025916cb3c37d8c43b67240f56ade4a47b"
@@ -2044,6 +2179,11 @@
       "path": "work/patch_wheels.py",
       "bytes": 400,
       "sha256": "7bd64ceddab68184f483f72aa31e174d184f694b325b7d018d8b26dd2dc08065"
+    },
+    {
+      "path": "work/pick_seat11.py",
+      "bytes": 862,
+      "sha256": "7bce78399d7406020a2076a9b8b22dba86cd82dbdd4bb74e0e231079b6443351"
     },
     {
       "path": "work/prepare_front.py",
@@ -2161,6 +2301,11 @@
       "sha256": "3db776c10cdf50e507d370a2c7759d15e6405cfc2bf6650669cab9a6ce76d315"
     },
     {
+      "path": "work/repair_joints11.py",
+      "bytes": 8163,
+      "sha256": "1f46a34d8bacc3f930a3cb6453185909a41e8aa154d7cca54cc13e706e9c6343"
+    },
+    {
       "path": "work/repair_perforated_parts.py",
       "bytes": 1655,
       "sha256": "92ad5eee5fe874fbe6ae2cf19833021d78cd2914871d30b994abf25a0fcb69eb"
@@ -2171,9 +2316,19 @@
       "sha256": "5d5db243f7325a356bea7495d9d7a74a21f97bc6a79881bdbca1edfe8a56939f"
     },
     {
+      "path": "work/roundtrip_joints11.py",
+      "bytes": 1087,
+      "sha256": "c0318ad21f8772dc88f3bddf9a32bb3c59a045b34e3f0196f57dcc72067eac9e"
+    },
+    {
       "path": "work/roundtrip_realism09.py",
       "bytes": 1136,
       "sha256": "e990eda030b0829684f5aff30844b29799d0df3727a6fd7521d1695b9c3ae069"
+    },
+    {
+      "path": "work/SEAT_BEFORE11.png",
+      "bytes": 923185,
+      "sha256": "7e20712e18969341ecfb914ed16114de886cee15d96909236dc38c94bf6fbeb2"
     },
     {
       "path": "work/source_asset/DJ's Yamahas Ilabb Appetite Template.png",
@@ -2256,9 +2411,24 @@
       "sha256": "f537c3a10422ae943f38762aeb555f9f56976febb511c7b4437cfe93b6dc5f98"
     },
     {
+      "path": "work/STAYS_BEFORE11.png",
+      "bytes": 1484273,
+      "sha256": "c49c4eac88921ec285f5f1259c3a4f7ef2ccc1bf617cd45a18b6cf7d8ffc4972"
+    },
+    {
       "path": "work/structured.py",
       "bytes": 1805,
       "sha256": "cfb4e15df88ed22046e073e5caef66c2158f70e34d1788782806469b12dc4555"
+    },
+    {
+      "path": "work/TAIL_BEFORE11.png",
+      "bytes": 1671758,
+      "sha256": "e996dcfaa5d17caaf4b7401bf4bdd8e1f85989c6e4f9059adc9df71316591bba"
+    },
+    {
+      "path": "work/tail_geometry11.py",
+      "bytes": 389,
+      "sha256": "5836ea4e2323090e5ba56676435851185207a10a3e530ae176ebc5b0c2a33a8d"
     },
     {
       "path": "work/test_chat_control.py",
@@ -2316,6 +2486,11 @@
       "sha256": "05ef34f221c34fa7874cc804de2aa8fe079d4721608f124ad1f654cf38cfb593"
     },
     {
+      "path": "work/verify_joints11.py",
+      "bytes": 3575,
+      "sha256": "2512d0f195cf28456b98a4586409de76c1d1efe43664cfd07a4fb71d3c086951"
+    },
+    {
       "path": "work/verify_motorcycle.py",
       "bytes": 2019,
       "sha256": "362840e525e3f31fa577e6e0eaeac72fbeaafe97c1d9195b4625982d3fe38452"
@@ -2341,7 +2516,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 468,
-  "total_bytes": 698505039,
+  "file_count": 503,
+  "total_bytes": 792311406,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

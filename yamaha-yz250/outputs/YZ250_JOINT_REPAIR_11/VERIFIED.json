@@ -1,0 +1,19 @@
+{
+  "blend": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_JOINT_REPAIR_11\\YZ250_SUPERMOTO_JOINT_REPAIR_11.blend",
+  "sha256": "e45364991b1d42eb29446cb8bce1b9628f137ecb78a1d6f5d65bb38b519be507",
+  "version": 11,
+  "source_10_preserved": true,
+  "original_preserved": true,
+  "tank_seat_intersecting_triangle_pairs": 0,
+  "bore_radius_variation_m": 9.021149222250557e-08,
+  "bore_front_radius_m": 0.01200000145100343,
+  "head_stays_and_lug_present": true,
+  "core_uvs_and_exhaust_custom_normals": true,
+  "span_m": [
+    2.0428809821605682,
+    0.7919999957084656,
+    1.236405372619629
+  ],
+  "fbx_mesh_objects": 252,
+  "roblox_import_tested": false
+}

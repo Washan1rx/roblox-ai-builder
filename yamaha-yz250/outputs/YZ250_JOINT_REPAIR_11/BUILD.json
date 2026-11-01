@@ -1,0 +1,46 @@
+{
+  "source": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-01\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_CLEAN_DRIVE_10\\YZ250_SUPERMOTO_CLEAN_DRIVE_10.blend",
+  "source_sha256": "b863388cbf2383eb175cc8554833ba5dcee1773f553b92c40a9d05049ac1f9c6",
+  "tank_vertices_recessed": 8,
+  "removed_objects": [
+    "B08_Head_stay_-1",
+    "B08_Head_stay_1",
+    "B08_Stay_frame_-1_hex",
+    "B08_Stay_frame_-1_washer",
+    "B08_Stay_frame_1_hex",
+    "B08_Stay_frame_1_washer",
+    "B08_Stay_head_-1_hex",
+    "B08_Stay_head_-1_washer",
+    "B08_Stay_head_1_hex",
+    "B08_Stay_head_1_washer",
+    "R09_SILENCER_OUTLET_LIP",
+    "R09_Silencer_recess"
+  ],
+  "head_stay_top": [
+    0.8040000200271606,
+    0.0,
+    0.7559999823570251
+  ],
+  "head_stay_bottom": [
+    0.847000002861023,
+    0.0,
+    0.6259999871253967
+  ],
+  "stay_planes_y": [
+    -0.06,
+    0.06
+  ],
+  "outlet_center": [
+    0.08078014105558395,
+    -0.10002437233924866,
+    0.8438896536827087
+  ],
+  "outlet_axis": [
+    -0.991184651851654,
+    -0.13036663830280304,
+    0.023611009120941162
+  ],
+  "original_exhaust_faces_replaced": 32,
+  "bore_radius_m": 0.0108,
+  "bore_depth_m": 0.041
+}
