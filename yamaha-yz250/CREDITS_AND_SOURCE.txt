@@ -1,5 +1,4 @@
 Base model: YZ Hybrid Mod / YZ Premixers
-Other original credits: DJ, p2sta, JvDL; see release post for full acknowledgements.
 Author permission excerpt: Feel free to use whatever you want however you want, just give proper credit.
 Adaptation in this project: restored materials, meter-scale orientation, road wheels, axle alignment, gold fork material, blue/white shroud marks and replacement bar pad.
 The model is based on an older-generation community game asset, not a newly built or factory-accurate 2026 YZ250.
