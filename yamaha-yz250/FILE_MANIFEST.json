@@ -1926,6 +1926,36 @@
       "sha256": "330bf63ee2ab5903d8a65c72b81608f04766c9db44a7632db232686984599f20"
     },
     {
+      "path": "outputs/YZ250_RIDER_POSE_15/INSTALL_POSE_15.luau",
+      "bytes": 6209,
+      "sha256": "ee18e8d4537b52ba1ece16cd8de61f734a5d0c71463f6fde1ef30c41310b4614"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_POSE_15/PREVIEW.png",
+      "bytes": 222109,
+      "sha256": "2cb6d08aa7f6a5c7c0661061a52771d3c1318b2d9565db55d646e4806b9802ee"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_POSE_15/README_RU.md",
+      "bytes": 4555,
+      "sha256": "5d17dc357fd140e8fdee43c68a453c230cd514025864977eefcdd7deb1947290"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_POSE_15/RiderPose.client.luau",
+      "bytes": 2014,
+      "sha256": "0d888adfd14093f2cce56604f1c1390c3189d05b9c42558ac4b5917dc57f96b9"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_POSE_15/RiderPose.server.luau",
+      "bytes": 3131,
+      "sha256": "27f7da31ef30018303ff1473b556973e345c36feb8b20b731714e5fb8eca8734"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_POSE_15/VERIFIED.json",
+      "bytes": 749,
+      "sha256": "91ec00c5383a955d773d45bcd1a27a347b9b28ec29878c6e40410469d8ce9b09"
+    },
+    {
       "path": "outputs/YZ250_STUDIO_FIX_13/APPLY_COLORS.luau",
       "bytes": 73,
       "sha256": "456e4adf7d021a86330801f4fdda32d0ee0a392b193473c0cf396baa2671010f"
@@ -2154,6 +2184,11 @@
       "path": "work/build_multiview_workspace.py",
       "bytes": 5388,
       "sha256": "48ce534c82463487b93df8ca0e7ac827b5d52989f9237f5ea9779477152472a5"
+    },
+    {
+      "path": "work/build_pose15_installer.py",
+      "bytes": 1322,
+      "sha256": "a52248a4baa5310156f8963ca6c618014b42f8b63c51f23f1b85319701de14b9"
     },
     {
       "path": "work/build_reference_stage.py",
@@ -2462,8 +2497,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 9251,
-      "sha256": "827ab187ab270ce5463fced85947506c64b603ae3ee659ca82b34554f1ba2703"
+      "bytes": 10355,
+      "sha256": "a564d2ad3baf173fb98f42c405bb459a4666f6930c32bd1fb5604a0f8d1941d3"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2806,7 +2841,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 561,
-  "total_bytes": 898839069,
+  "file_count": 568,
+  "total_bytes": 899080262,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

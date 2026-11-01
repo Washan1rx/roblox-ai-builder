@@ -1,0 +1,23 @@
+{
+  "contact_errors_studs": {
+    "YZ250_LeftLeg": 2.384185791015625e-7,
+    "YZ250_RightArm": 0.000002384185791015625,
+    "YZ250_LeftArm": 0.000010884010407608002,
+    "YZ250_RightLeg": 4.76837158203125e-7
+  },
+  "joint_type": "AnimationConstraint",
+  "torso_lean_degrees": 40.22942676266616,
+  "rig": "R15",
+  "version": 15,
+  "drive_retained": 14,
+  "tested_in": "Place2",
+  "dismount_restores_auto_rotate": true,
+  "dismount_remaining_ik_controls": 0,
+  "remount_checked": true,
+  "drive_pose_checked": true,
+  "max_contact_error_after_drive_studs": 0.000031456798751605675,
+  "console_errors": 0,
+  "place_saved_to_disk": false,
+  "r6_supported": "standard seat fallback; no elbow or knee joints",
+  "other_avatar_proportions_tested": false
+}

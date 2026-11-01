@@ -100,4 +100,19 @@ if (root/'outputs/YZ250_DRIVE_14/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Исправление Roblox Studio',section+'## Исправление Roblox Studio',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_RIDER_POSE_15/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Посадка водителя — версия 15
+
+К езде 14 добавлены наклон корпуса вперёд и IK-цели для кистей на грипсах и ступней на подножках. Проверены заезд, выход и повторная посадка текущего R15-персонажа. R6 использует стандартную посадку. Размеры тела и одежда аватара сохранены.
+
+- [Описание и установка](outputs/YZ250_RIDER_POSE_15/README_RU.md)
+- [Установщик позы](outputs/YZ250_RIDER_POSE_15/INSTALL_POSE_15.luau)
+- [Результаты проверки](outputs/YZ250_RIDER_POSE_15/VERIFIED.json)
+
+![Посадка в Studio](outputs/YZ250_RIDER_POSE_15/PREVIEW.png)
+
+'''
+ readme=readme.replace('## Езда в Roblox Studio',section+'## Езда в Roblox Studio',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
