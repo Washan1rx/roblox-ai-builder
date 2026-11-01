@@ -1,6 +1,11 @@
 {
   "files": [
     {
+      "path": "outputs/GITHUB_SYNC.json",
+      "bytes": 397,
+      "sha256": "cfe0b7b4e7ca9f6819c56197167ecc9f123a19b12cca6ad1370b1b8086b66d60"
+    },
+    {
       "path": "outputs/ROBLOX_QUALITY_REFERENCE/BIKE.png",
       "bytes": 607246,
       "sha256": "f8b64cf405910f18e9d095845d98dd711056e4896c832e51d55f9a85aab251ad"
@@ -1902,8 +1907,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 5347,
-      "sha256": "a7bff3988b6249f98ff4144712e6480da677a4dd2793f1c9e2a655964e019140"
+      "bytes": 5867,
+      "sha256": "9f8bbb6adbaa8541102bcb972d18111b1b219a22352db143d3934bac8bed7feb"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2176,7 +2181,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 435,
-  "total_bytes": 606482494,
+  "file_count": 436,
+  "total_bytes": 606483411,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

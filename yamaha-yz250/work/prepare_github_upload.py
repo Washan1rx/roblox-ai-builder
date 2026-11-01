@@ -6,12 +6,13 @@ for folder in ('outputs','work'):
  for src in sorted((root/folder).rglob('*')):
   if not src.is_file():continue
   rel=src.relative_to(root)
-  if any(p in {'github-upload','__pycache__','.git'} for p in rel.parts) or src.suffix=='.pyc' or any(p.startswith('gate_test_') for p in rel.parts):continue
+  if any(p in {'github-upload','__pycache__','.git','node_modules'} for p in rel.parts) or src.suffix in {'.pyc','.key','.pem'} or src.name.startswith('.env') or any(p.startswith('gate_test_') for p in rel.parts):continue
   data=src.read_bytes()
   if src.suffix.lower() in {'.py','.json','.md','.txt','.ps1','.mjs','.js','.html','.log'} and any(re.search(p,data) for p in patterns):blocked.append(str(rel));continue
   dest=target/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dest)
   records.append({'path':rel.as_posix(),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
 if blocked:raise RuntimeError('Potential secret patterns in: '+repr(blocked))
+if (root/'AGENTS.md').exists():shutil.copy2(root/'AGENTS.md',target/'AGENTS.md')
 (target/'FILE_MANIFEST.json').write_text(json.dumps({'files':records,'file_count':len(records),'total_bytes':sum(r['bytes'] for r in records),'excluded':'Git clone, Python bytecode caches and temporary gate-test directories'},ensure_ascii=False,indent=2),encoding='utf-8')
 (target/'.gitattributes').write_text('''# Large binary source/design files are stored using Git LFS.
 *.blend filter=lfs diff=lfs merge=lfs -text
@@ -46,6 +47,8 @@ shutil.copy2(root/'outputs/YZ250_REALISM_09/CREDITS_AND_SOURCE.txt',target/'CRED
 ## Состав
 
 `outputs/` — результаты всех этапов, включая предыдущие версии, текстуры, документацию и управление Ollama–Blender. `work/` — скрипты построения, проверки, исследования и исходные материалы. `FILE_MANIFEST.json` содержит размеры и SHA256 файлов до загрузки.
+
+По просьбе пользователя новые завершённые этапы работы над этим проектом также сохраняются в эту папку GitHub. Правило записано в `AGENTS.md`. Фоновая синхронизация изменений вне работы ассистента не настроена.
 
 Для скачивания больших файлов используйте Git с установленным Git LFS: после клонирования выполните `git lfs pull`. В веб-интерфейсе GitHub большие файлы также можно скачивать отдельно. ZIP репозитория может не содержать сами объекты LFS.
 

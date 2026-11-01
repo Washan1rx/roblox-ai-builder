@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/Washan1rx/roblox-ai-builder",
+  "branch": "main",
+  "project_path": "yamaha-yz250",
+  "user_authorized_future_project_sync": true,
+  "trigger": "After each completed meaningful project stage performed by the assistant",
+  "scope": "Project models, textures, renders, scripts, documentation and verification reports",
+  "background_watcher_installed": false
+}
