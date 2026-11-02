@@ -1616,6 +1616,31 @@
       "sha256": "197f7ffc51dd5b9c740c17fa638bc90e5d3e9153b11e53578765acf3cad7e8e0"
     },
     {
+      "path": "outputs/YZ250_REAR_RESPONSE_24/INSTALL_REAR_RESPONSE_24.luau",
+      "bytes": 1982,
+      "sha256": "5e51bc058ec483e0fe764f155297757e4da7a13b898341a1132858a001be4716"
+    },
+    {
+      "path": "outputs/YZ250_REAR_RESPONSE_24/PLAY_TRACE.json",
+      "bytes": 31877,
+      "sha256": "ee1e6c2bfba012fc698af9e39aaa50cf8d3363e023068651c7120526f80b1b6e"
+    },
+    {
+      "path": "outputs/YZ250_REAR_RESPONSE_24/README_RU.md",
+      "bytes": 2034,
+      "sha256": "081cc9aa925fc509dbf8834f71897c7a091e0b484b096c82c542a1527f1a65cf"
+    },
+    {
+      "path": "outputs/YZ250_REAR_RESPONSE_24/SuspensionConfig.luau",
+      "bytes": 1566,
+      "sha256": "35177999659634f0ce78e64f934a1158e7d6e50ae0e1245b1ca9b856a1b5ecd2"
+    },
+    {
+      "path": "outputs/YZ250_REAR_RESPONSE_24/VERIFIED.json",
+      "bytes": 760,
+      "sha256": "a0b257243f6ccd0ecf2a9d7649690d2ad51e1e89c8c6e948b877f1413d8cb9ef"
+    },
+    {
       "path": "outputs/YZ250_REBUILD_04/changes.json",
       "bytes": 530,
       "sha256": "a90e9b7bca5dd52ad8add9bfdd048cd4f3b13c08aea8970ab0e3735a43a2d353"
@@ -2596,6 +2621,11 @@
       "sha256": "a52248a4baa5310156f8963ca6c618014b42f8b63c51f23f1b85319701de14b9"
     },
     {
+      "path": "work/build_rear_response24.py",
+      "bytes": 891,
+      "sha256": "84e57f4263a6e4b34cdf374b7b1f86c2380f3c6292abb2cd23356bceb86c1735"
+    },
+    {
       "path": "work/build_reference_stage.py",
       "bytes": 9185,
       "sha256": "b61277f7d1285de693211c2e31d1d8f88d114cb0a9dd7bba00a15ae4d26f34fd"
@@ -2972,8 +3002,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 21965,
-      "sha256": "74239047f0bfc43f5938043dbe298cf8defce9812809c1e930586e7c69f5dbc7"
+      "bytes": 22955,
+      "sha256": "976c423c5e0ac21e93847b2fec193bc7c2a53ed1d22a88b7464ea420174fbb78"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3321,7 +3351,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 664,
-  "total_bytes": 919991246,
+  "file_count": 670,
+  "total_bytes": 920031346,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

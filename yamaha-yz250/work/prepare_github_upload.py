@@ -233,4 +233,16 @@ if (root/'outputs/YZ250_WHEEL_DYNAMICS_23/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая доработка Roblox',section+'## Предыдущая доработка Roblox',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_REAR_RESPONSE_24/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая настройка Roblox — версия 24
+
+Усилена реакция задней подвески на газ при вилли: в контрольном заезде дополнительный ход от импульса вырос примерно с 0,02 до 0,085 stud. Максимум сжатия около 0,73 при пределе 0,80. Применено и проверено в yamaha1, остальные изменения версии 23 сохранены.
+
+- [Описание и установка](outputs/YZ250_REAR_RESPONSE_24/README_RU.md)
+- [Проверка](outputs/YZ250_REAR_RESPONSE_24/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая механика Roblox',section+'## Предыдущая механика Roblox',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
