@@ -115,4 +115,19 @@ if (root/'outputs/YZ250_RIDER_POSE_15/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Езда в Roblox Studio',section+'## Езда в Roblox Studio',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_STEERING_16/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Руль, вилка и колесо — версия 16
+
+Весь передний узел поворачивается вокруг общей рулевой оси с наклоном 27,7°. Руль, траверсы, вилка, крыло, щиток и колесо соединены; руки следуют за грипсами. Проверены оба направления, возврат в нейтраль и заезд. Сохранена игровая помощь равновесия; полный симулятор контрруления не добавлялся.
+
+- [Описание и установка](outputs/YZ250_STEERING_16/README_RU.md)
+- [Установщик](outputs/YZ250_STEERING_16/INSTALL_STEERING_16.luau)
+- [Проверка](outputs/YZ250_STEERING_16/VERIFIED.json)
+
+![Поворот переднего узла](outputs/YZ250_STEERING_16/RIGHT.png)
+
+'''
+ readme=readme.replace('## Посадка водителя',section+'## Посадка водителя',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

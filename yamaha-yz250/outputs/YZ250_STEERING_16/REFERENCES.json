@@ -1,0 +1,7 @@
+{
+  "yamaha_yz250_rake_degrees": 27.7,
+  "geometry_source": "https://yamahamotorsports.com/models.php?action=specs&product=285",
+  "official_yz250_factsheet": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/YZ250LC/Factsheets/2025-YZ250LC_en.pdf",
+  "countersteering_research": "https://global.yamaha-motor.com/showroom/urbanlegend/",
+  "implementation_note": "Mechanical common-axis steering is modeled. A/D still requests an assisted turn; full steering-torque and countersteering dynamics remain outside this revision. Geometry is a modified supermoto model, not a factory CAD replica."
+}

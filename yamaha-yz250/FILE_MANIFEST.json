@@ -1956,6 +1956,46 @@
       "sha256": "91ec00c5383a955d773d45bcd1a27a347b9b28ec29878c6e40410469d8ce9b09"
     },
     {
+      "path": "outputs/YZ250_STEERING_16/Controller.server.luau",
+      "bytes": 7097,
+      "sha256": "7a95c0fcdf5c8e00a0398dcb02d0768e57603a1701ac1dc0df4cafc6a3ef7464"
+    },
+    {
+      "path": "outputs/YZ250_STEERING_16/INSTALL_STEERING_16.luau",
+      "bytes": 13553,
+      "sha256": "09836a5e22d3ee0d4ddd691307b214a8eb6ac5dbffc2836b2c65dc637f43bcc3"
+    },
+    {
+      "path": "outputs/YZ250_STEERING_16/LEFT.png",
+      "bytes": 256010,
+      "sha256": "61aa7b5a2b460c4f5a98bf430eb2a14817ceea1dc7e937023d124ea37c0e6a10"
+    },
+    {
+      "path": "outputs/YZ250_STEERING_16/README_RU.md",
+      "bytes": 5101,
+      "sha256": "c7e1ad25b03fa5cf401ec42b6f03d8f7307322d85a534698a8aed6511bc57887"
+    },
+    {
+      "path": "outputs/YZ250_STEERING_16/REFERENCES.json",
+      "bytes": 599,
+      "sha256": "5fa55607c0fe2f591c6b53f82d067e57ab04d9cb9b5e86ff9497410962dd532b"
+    },
+    {
+      "path": "outputs/YZ250_STEERING_16/RiderPose.server.luau",
+      "bytes": 3222,
+      "sha256": "45b19f425997d75e37071c122bc39427734d0d638f6327b5bc5b4bc88a5df3fe"
+    },
+    {
+      "path": "outputs/YZ250_STEERING_16/RIGHT.png",
+      "bytes": 255103,
+      "sha256": "772b9d4ea8df89f640917a602ee94560e1543095aaab727ea1f0b1fb0dbc4e60"
+    },
+    {
+      "path": "outputs/YZ250_STEERING_16/VERIFIED.json",
+      "bytes": 1068,
+      "sha256": "b536e5eeb76e32dff7b7e7e0a7ab98e6ca853b77f11fb4aa49aad477600999a5"
+    },
+    {
       "path": "outputs/YZ250_STUDIO_FIX_13/APPLY_COLORS.luau",
       "bytes": 73,
       "sha256": "456e4adf7d021a86330801f4fdda32d0ee0a392b193473c0cf396baa2671010f"
@@ -2196,6 +2236,11 @@
       "sha256": "b61277f7d1285de693211c2e31d1d8f88d114cb0a9dd7bba00a15ae4d26f34fd"
     },
     {
+      "path": "work/build_steering16.py",
+      "bytes": 5378,
+      "sha256": "fa1bfbccf24db06a3769578f8a3de2d37f88a5692fa266af3a62e1dee8e3fcd6"
+    },
+    {
       "path": "work/build_supermoto.py",
       "bytes": 15809,
       "sha256": "6388328d0dc990a466f96c28cd91b683c2c539920f57b7e11d9e1cebfc7a86eb"
@@ -2431,6 +2476,11 @@
       "sha256": "f642d0f049a6a0e8afcc63823efa89305ecfe2b7ffaca69909bcb5b84f3196c6"
     },
     {
+      "path": "work/inspect_front16.py",
+      "bytes": 714,
+      "sha256": "3e2c97e569ed43ce7cb8c1507fe3ae770f34b564eb6ba54e0607c6732610532d"
+    },
+    {
       "path": "work/inspect_pad_component.py",
       "bytes": 875,
       "sha256": "9f630fb851e8b0b2a138124145f6be4eb2e4b9c65e8c60b466a5d10dede57dfd"
@@ -2497,8 +2547,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 10355,
-      "sha256": "a564d2ad3baf173fb98f42c405bb459a4666f6930c32bd1fb5604a0f8d1941d3"
+      "bytes": 11562,
+      "sha256": "3981bb8164b9fbb4540426815a094f80fa08ce3a5fb2649616cd23097765b8f1"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2841,7 +2891,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 568,
-  "total_bytes": 899080262,
+  "file_count": 578,
+  "total_bytes": 899629314,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
