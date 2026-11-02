@@ -283,4 +283,18 @@ if (root/'outputs/YZ250_STABLE_RIDE_28/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая версия Roblox — 27',section+'## Предыдущая версия Roblox — 27',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_WHEELIE_SMOOTH_29/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 29: плавное вилли
+
+Сглажена передача нагрузки на заднюю пружину, усилено демпфирование при опоре на одно колесо и согласован переход поддержки при подъёме. В повторяемом тесте пиковые вертикальные толчки корпуса уменьшились примерно на 83%. Управление подъёмом через газ/тормоз и Shift сохранено. Записан обычный клавиатурный заезд в yamaha1.
+
+- [Описание и ограничения](outputs/YZ250_WHEELIE_SMOOTH_29/README_RU.md)
+- [Установщик](outputs/YZ250_WHEELIE_SMOOTH_29/INSTALL_WHEELIE_SMOOTH_29.luau)
+- [Проверка](outputs/YZ250_WHEELIE_SMOOTH_29/VERIFIED.json)
+- [Видео проверки](outputs/YZ250_WHEELIE_SMOOTH_29/DEMO_WHEELIE_29.mp4)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 28',section+'## Предыдущая версия Roblox — 28',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

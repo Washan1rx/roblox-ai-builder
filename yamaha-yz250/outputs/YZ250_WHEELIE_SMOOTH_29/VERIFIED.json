@@ -1,0 +1,51 @@
+{
+  "version": 29,
+  "savedToRoblox": true,
+  "saveConfirmation": "Saved new changes in yamaha1 to Roblox, 2026-11-02 22:22:27.776",
+  "placeId": 118597069817844,
+  "referenceVideoAnalyzed": true,
+  "referenceDurationSeconds": 16.92411088597592,
+  "baselineVersion": 28,
+  "test": "Repeatable throttle pulses, window 3.5–7 seconds, single-client Studio Play",
+  "before": {
+    "n": 180,
+    "maxVy": 2.6862874031066895,
+    "rmsVy": 0.7363590209638396,
+    "maxAccel": 70.57595961564313,
+    "rmsAccel": 14.110189244641123,
+    "rearY": [
+      1.474388837814331,
+      1.7307202816009521
+    ],
+    "angle": [
+      65.29955923353674,
+      73.10268842631731
+    ],
+    "lost": 0
+  },
+  "after": {
+    "n": 184,
+    "maxVy": 0.7329297065734863,
+    "rmsVy": 0.25982728223426393,
+    "maxAccel": 11.67718850887861,
+    "rmsAccel": 3.1793959550633915,
+    "rearY": [
+      1.554182529449463,
+      1.6673085689544678
+    ],
+    "angle": [
+      65.32661607536684,
+      71.76775781783581
+    ],
+    "lost": 0
+  },
+  "accelerationPeakReduction": 0.8345443891592461,
+  "controls": "WheelieDynamics and throttle/brake input unchanged; Shift hold preserved",
+  "cameraRestoredOnDismount": true,
+  "productionScriptErrors": [],
+  "limitations": [
+    "Studio single-client test only; real server latency and mobile not tested.",
+    "Existing EditableMesh restriction still affects rear coil mesh only.",
+    "Separate high-rate keyboard trace exceeded the diagnostic StringValue size limit; pulse test trace and real-time video retained."
+  ]
+}

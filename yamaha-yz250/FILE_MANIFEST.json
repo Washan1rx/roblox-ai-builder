@@ -2581,6 +2581,51 @@
       "sha256": "7c0b62f054ee67dd1334ef386d7b34ab54b58c4fa55031be3b311b624fb8b271"
     },
     {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/AFTER_PULSES.json",
+      "bytes": 209873,
+      "sha256": "4578b371eda0e1c682ff882707840e9902d097165a7531656dbd794dfd85ff1e"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/BASELINE_PULSES.json",
+      "bytes": 208438,
+      "sha256": "79e9a4fe4fb72301818fd4af8b7d6a5f597567ee1f7674c802df9feab15e44aa"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/Controller.server.luau",
+      "bytes": 15411,
+      "sha256": "80e797520c274f4b16142e01825bce393e13773737259df384af5aa0a3eab7a3"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/DEMO_WHEELIE_29.mp4",
+      "bytes": 5267347,
+      "sha256": "a1e86c90ed466a3c1c4a88ba7fc7d0d50b176e6f57beae17a9e488c241f05bea"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/INSTALL_WHEELIE_SMOOTH_29.luau",
+      "bytes": 19210,
+      "sha256": "d46a892c7ba7229b3cbd8c03b234d660e32b8e76086ba09fd7e0c87a25fe3022"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/README_RU.md",
+      "bytes": 4863,
+      "sha256": "f709588d8e9d0dd6c0599e618787ff26d5d82fd41430dbf001ccf5fbdc28f83e"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/StableCamera.client.luau",
+      "bytes": 3200,
+      "sha256": "80186357ca2f08250b0c7033fcefc1100c7a32d063afd236384be766871312a6"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/VERIFIED.json",
+      "bytes": 1543,
+      "sha256": "9e07a06fa8b2fc0ffd6b2ee5d994b7a54e57c0f57ec2e07c1e608d5290b8e451"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SMOOTH_29/VIDEO_VERIFIED.json",
+      "bytes": 447,
+      "sha256": "c648a3d4c0f86cc38834ffe058ec42cc94b66e0768922eb4d1515d422452c409"
+    },
+    {
       "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/Controller.server.luau",
       "bytes": 9353,
       "sha256": "31a14236fe6982547e1aa476e1faefbe751cd2ddf33e1db5658addcdbcb49b30"
@@ -2836,6 +2881,11 @@
       "sha256": "ee883e4b6a40dff90713ec7e1647e657574950cb279aacaa5c0202f6cd5e1a06"
     },
     {
+      "path": "work/build_wheelie_smooth29.py",
+      "bytes": 3324,
+      "sha256": "d35fd8abd61908cd7f4c699fc964c574bde1119b1e251f1707d6728a1b4121a1"
+    },
+    {
       "path": "work/build_wheels.py",
       "bytes": 8862,
       "sha256": "ee6d51177b50f4ee72c1efb368cf14886b89c16e3a2e3ac2b24f280b857f036a"
@@ -2849,6 +2899,11 @@
       "path": "work/check_wheel_gaps.py",
       "bytes": 473,
       "sha256": "267355545e19382a79f468ae7a717867f3a7f72f488bc2068ada4c563560805e"
+    },
+    {
+      "path": "work/check_wheelie29_pulses.client.luau",
+      "bytes": 1391,
+      "sha256": "bac08daed1f6e256c4074fbc0e0330b7561e57eed7552a3cf39b98457580a0aa"
     },
     {
       "path": "work/cleanup_and_drive10.py",
@@ -2914,6 +2969,11 @@
       "path": "work/encode_low_demo21.py",
       "bytes": 308,
       "sha256": "b3c1e7a37b13c7ffe44a9cb3ba5f3b984af1a25836bac989dce713b0843fc428"
+    },
+    {
+      "path": "work/encode_wheelie29.py",
+      "bytes": 1378,
+      "sha256": "5690feccc10e198e1d9481506a5de15af50cae1f84434cf117ed22ac9bda3dcb"
     },
     {
       "path": "work/eu_product.json",
@@ -3136,6 +3196,11 @@
       "sha256": "07930f01ad77a31547ca2a0ee2b3917063e85c69302ee1a77d4eebf85d9785c6"
     },
     {
+      "path": "work/inspect_wheelie29.py",
+      "bytes": 693,
+      "sha256": "0542d9a076330978f9e2a9f078f3d594e50a8640c31cab682f46f02ce5672434"
+    },
+    {
       "path": "work/locate_defects11.py",
       "bytes": 765,
       "sha256": "f837c70250dd2b014a077da18574adf0fd8ce38cb5f577dc0ae1b21a26a9d81e"
@@ -3182,8 +3247,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 26722,
-      "sha256": "84b6da8446a6a073c93b35d11cfd50f7e6e940a7857928b96a1750c958595089"
+      "bytes": 28049,
+      "sha256": "6851eb7abbb54417ffbeceef8baf1f60c00009d99ba6175fb325d2b93d11a15f"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3536,7 +3601,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 707,
-  "total_bytes": 922317941,
+  "file_count": 720,
+  "total_bytes": 928056386,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

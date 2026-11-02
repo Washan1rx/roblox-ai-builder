@@ -1,0 +1,17 @@
+{
+  "kind": "Actual Studio Play capture, ordinary keyboard input",
+  "version": 29,
+  "fps": 30,
+  "duration_seconds": 10.366666666666667,
+  "speed_multiplier": 1,
+  "frame_interpolation": false,
+  "contents": [
+    "W acceleration",
+    "Hold Shift+W lift",
+    "W pulses and longer releases",
+    "Release Shift",
+    "Brake"
+  ],
+  "runtime_only_setup": "Side view; removed when Play stops",
+  "raw_user_video_uploaded": false
+}
