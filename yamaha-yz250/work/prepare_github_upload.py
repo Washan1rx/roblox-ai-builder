@@ -324,4 +324,18 @@ if (root/'outputs/YZ250_SOFT_LANDING_31/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая версия Roblox — 30',section+'## Предыдущая версия Roblox — 30',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_ENTRY_SPEED_32/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 32: начало вилли и скорость опускания
+
+Устранён лишний отрыв задней оси при подъёме: согласованы физическая опора и отображение маятника. Опускание переда замедляется с ростом скорости, но коэффициент ограничен снизу 0.72. В клавиатурной проверке возврат до 5° занял 1.60 с при 49 stud/с и 1.87 с при 82 stud/с. Сохранены сильная задняя подвеска и мягкое приземление.
+
+- [Описание и ограничения](outputs/YZ250_ENTRY_SPEED_32/README_RU.md)
+- [Установщик](outputs/YZ250_ENTRY_SPEED_32/INSTALL_ENTRY_SPEED_32.luau)
+- [Проверка](outputs/YZ250_ENTRY_SPEED_32/VERIFIED.json)
+- [Видео проверки](outputs/YZ250_ENTRY_SPEED_32/DEMO_ENTRY_32.mp4)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 31',section+'## Предыдущая версия Roblox — 31',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

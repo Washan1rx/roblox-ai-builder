@@ -1,0 +1,16 @@
+{
+  "kind": "Actual Studio Play with ordinary keys",
+  "version": 32,
+  "fps": 30,
+  "duration_seconds": 10.966666666666667,
+  "speed_multiplier": 1,
+  "frame_interpolation": false,
+  "contents": [
+    "W acceleration",
+    "Shift+W lift at high speed",
+    "Release W and Shift",
+    "Bounded speed-dependent descent and landing"
+  ],
+  "runtime_only_setup": "Side camera; removed on Play stop",
+  "user_reference_video_uploaded": false
+}

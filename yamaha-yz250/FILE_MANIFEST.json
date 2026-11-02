@@ -1261,6 +1261,76 @@
       "sha256": "91e705c4c80b52889c716fe16df69ac019f4ef47160f98ac1ae96be55f15370d"
     },
     {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/Controller.server.luau",
+      "bytes": 19574,
+      "sha256": "cd12a1df62c7104579383416d386827aab3348643afff2df2b46cd8487f3704a"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/DEMO_ENTRY_32.mp4",
+      "bytes": 1611276,
+      "sha256": "e652df61acff12bd88c34eda59e57843e5913d9c2ccedf181c5503f2e11ede03"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/ENTRY_AFTER.json",
+      "bytes": 107701,
+      "sha256": "385892559c169e26f058be1931160de09ae0d17ab4fce4d29a367419d0f0eb21"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/ENTRY_BEFORE.json",
+      "bytes": 105789,
+      "sha256": "c0a23a397ea043e0b5ce69f0eb905022eb13933d1d54cb4fb77b61e625467847"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/HIGH_SPEED.json",
+      "bytes": 81391,
+      "sha256": "69a6dca7e16704e62f1a0edbb8c77dc41a667572c24de4410acb7785e03fc2cf"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/INSTALL_ENTRY_SPEED_32.luau",
+      "bytes": 30168,
+      "sha256": "61df8e8d37c8854161fb0b9169af2a467c1c819e40357146e4699312e2085c2e"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/LOW_SPEED.json",
+      "bytes": 81566,
+      "sha256": "bb5ce3d982694499d0d6f53924cda5b331a37f808897f4e93296d57eb873f487"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/OriginalChain.client.luau",
+      "bytes": 1817,
+      "sha256": "373f71da466a2f30b7ec670b6114f98af2d53314a6d483a9a691b7b8f9a39a2f"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/README_RU.md",
+      "bytes": 5674,
+      "sha256": "3b9610ea0bc5719676a267501046dc8e153468252ad87fef7ec822011077d90a"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/RearContact.client.luau",
+      "bytes": 2448,
+      "sha256": "7ec42c3c1f3e888a3780d0325dd7c48d1fadf457728fa357bef98d3d090320ff"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/SuspensionConfig.luau",
+      "bytes": 2053,
+      "sha256": "6f2eccc9498851b79fc1c9f3d8c5705d504fbf9eeda65bec5c1f9d1b8fb28f79"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/VERIFIED.json",
+      "bytes": 2804,
+      "sha256": "3f4664be837309911f9b7d217ed3bb2d4ec00c9b632ebebd9e8b2b7f39b6b0e8"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/VIDEO_VERIFIED.json",
+      "bytes": 454,
+      "sha256": "53842fff6ab7a307d5e20fb963865778ee1c61493f3cdb712d6fdd6beb415b6a"
+    },
+    {
+      "path": "outputs/YZ250_ENTRY_SPEED_32/WheelieDynamics.luau",
+      "bytes": 3231,
+      "sha256": "e823f3158a8fb6bfd2c22d71087d1152c8634c390e8137ac2c11710fb416917d"
+    },
+    {
       "path": "outputs/YZ250_JOINT_REPAIR_11/ALL_SIDES/01_RIGHT.png",
       "bytes": 789743,
       "sha256": "8ef6b017ac383b99cc648aefcf81afc5ebfaafc9c06cb3e23dfcbf44f8561b49"
@@ -2901,6 +2971,11 @@
       "sha256": "d4a24a0c2d46ae00b9e2bd66e4f965c2b094b545180273b860a11635e71de246"
     },
     {
+      "path": "work/build_entry_speed32.py",
+      "bytes": 6925,
+      "sha256": "3aba41efc9346b00b5ca771594d5ff0c60e74ef9ce80b42290ce38bc28b6fa2e"
+    },
+    {
       "path": "work/build_fix.py",
       "bytes": 8182,
       "sha256": "ee7c69cd2a7017ed59f93b3c36c4971e73f7dc0606d077a210aae03ceeec0875"
@@ -3001,9 +3076,19 @@
       "sha256": "e948d658147e136e4ac1cda336e60d4f0e356246e48715849575834ca892e69b"
     },
     {
+      "path": "work/check_entry32.client.luau",
+      "bytes": 750,
+      "sha256": "1042d0a01e8121b69c43ccfb22cfba9986c01a5c6efd5dd7efeecef4713e413c"
+    },
+    {
       "path": "work/check_landing31.client.luau",
       "bytes": 874,
       "sha256": "cb6ea123f85bad05264eb78b14e63a4c8a8ff9b410a99323b4ec67db01b6fa0f"
+    },
+    {
+      "path": "work/check_speed32.client.luau",
+      "bytes": 720,
+      "sha256": "26e5b2ded94c81ed51e6920aa21a71bef21d54c16a8ade4bc55ca1aba43e3647"
     },
     {
       "path": "work/check_wheel_gaps.py",
@@ -3069,6 +3154,11 @@
       "path": "work/encode_drop_demo21.py",
       "bytes": 437,
       "sha256": "b1b869391a3fed670b313c9ecc477510615a0f24cfe6ef4a13b2e468e5190344"
+    },
+    {
+      "path": "work/encode_entry32.py",
+      "bytes": 1377,
+      "sha256": "7e5b83c8ba8dcd0ebf7b78da3564c49e812801e6d13daad2a16497a37e5880d9"
     },
     {
       "path": "work/encode_gas_demo21.py",
@@ -3261,6 +3351,11 @@
       "sha256": "218d11757978cbde020621c38a9cdb7e9b1fcbde6bfb4d73f08ec66407965337"
     },
     {
+      "path": "work/inspect_entry32.py",
+      "bytes": 703,
+      "sha256": "092c7536b771d421c2f0197653437fe4e5789a5a3cb030a371088b004f995eb8"
+    },
+    {
       "path": "work/inspect_eu.py",
       "bytes": 349,
       "sha256": "538f222edaa2c4440e5e633a23d5edd2cd5ed5007925b9359bfdd0fdf6b39beb"
@@ -3367,8 +3462,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 30518,
-      "sha256": "be92c253dd68219b8d24eb5d5149bc390c556491af88c5192caab15b75e55711"
+      "bytes": 31854,
+      "sha256": "5e77edb3f6093184d2eafed1c13db7b0fc350bd160340c652d99552f8465e508"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3721,7 +3816,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 744,
-  "total_bytes": 932191048,
+  "file_count": 763,
+  "total_bytes": 934258805,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

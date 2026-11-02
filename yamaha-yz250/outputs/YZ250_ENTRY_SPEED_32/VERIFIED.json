@@ -1,0 +1,88 @@
+{
+  "version": 32,
+  "savedToRoblox": true,
+  "saveConfirmation": "Saved new changes in yamaha1 to Roblox, 2026-11-02 23:21:40.159",
+  "placeId": 118597069817844,
+  "referenceDurationSeconds": 24.174700082755734,
+  "referenceMoment": "Repeated takeoff near the end of the reference, approximately 16–18 seconds; no frame-exact jump timestamp claimed.",
+  "baselineVersion": 31,
+  "entryBefore": {
+    "peakRearY": 1.4879685640335083,
+    "minRearY": 1.3493969440460205,
+    "maxRearGap": 0.05240356403350832,
+    "maxAbsGap": 0.08616805595397947,
+    "peakVy": 2.9053800106048584,
+    "lostRear": 0,
+    "maxCompression": 0.6904579012739458
+  },
+  "entryAfter": {
+    "peakRearY": 1.4451488256454468,
+    "minRearY": 1.4266347885131836,
+    "maxRearGap": 0.009583825645446797,
+    "maxAbsGap": 0.009583825645446797,
+    "peakVy": 3.3982338905334473,
+    "lostRear": 0,
+    "maxCompression": 0.6597994522450701
+  },
+  "lowSpeedPlay": {
+    "releaseSpeed": 49.24462127685547,
+    "startAngle": 72.92180099027355,
+    "factor": 0.8504995641882686,
+    "targetDescentSeconds": 1.598920000004,
+    "maxAxleError": 0,
+    "maxFrontCompression": 0.2991538006907299
+  },
+  "highSpeedPlay": {
+    "releaseSpeed": 82.3797378540039,
+    "startAngle": 73.79877484518758,
+    "factor": 0.7210636196192273,
+    "targetDescentSeconds": 1.8652815999957966,
+    "maxAxleError": 0,
+    "maxFrontCompression": 0.2942650564729336
+  },
+  "isolatedDynamics": {
+    "1": {
+      "offGasSeconds": 2.749999999999993,
+      "factor": 1,
+      "speed": 10,
+      "releaseSeconds": 1.249999999999998
+    },
+    "2": {
+      "offGasSeconds": 2.866666666666659,
+      "factor": 0.9508859259259259,
+      "speed": 30,
+      "releaseSeconds": 1.2916666666666645
+    },
+    "3": {
+      "offGasSeconds": 3.324999999999991,
+      "factor": 0.7925925925925925,
+      "speed": 60,
+      "releaseSeconds": 1.466666666666664
+    },
+    "4": {
+      "offGasSeconds": 3.59999999999999,
+      "factor": 0.72,
+      "speed": 85,
+      "releaseSeconds": 1.5749999999999968
+    },
+    "5": {
+      "offGasSeconds": 3.59999999999999,
+      "factor": 0.72,
+      "speed": 95,
+      "releaseSeconds": 1.5749999999999968
+    },
+    "6": {
+      "offGasSeconds": 3.59999999999999,
+      "factor": 0.72,
+      "speed": 200,
+      "releaseSeconds": 1.5749999999999968
+    }
+  },
+  "newConsoleErrorsAfterFinalRestart": [],
+  "limitations": [
+    "Single-client Studio only; real network latency and mobile untested.",
+    "Body center rises naturally when pivoting about the rear wheel; measured correction targets unintended axle lift, not all vertical body velocity.",
+    "Rear support and drive squat are arcade-assisted, with a bounded local swingarm pose correction.",
+    "Existing EditableMesh restriction keeps the rear coil mesh static."
+  ]
+}
