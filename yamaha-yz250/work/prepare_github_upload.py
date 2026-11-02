@@ -297,4 +297,17 @@ if (root/'outputs/YZ250_WHEELIE_SMOOTH_29/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая версия Roblox — 28',section+'## Предыдущая версия Roblox — 28',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_STRONG_SUSPENSION_30/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 30: усиленная задняя подвеска
+
+По просьбе пользователя задняя подвеска сильнее реагирует на газ: в одинаковом импульсном тесте ход вырос в 1.87 раза. Увеличен доступный ход, сохранены плавное сжатие и возврат версии 29. Проверены полный газ, торможение и приземление в yamaha1; пик сжатия 0.707 при пределе 0.78 stud.
+
+- [Описание и ограничения](outputs/YZ250_STRONG_SUSPENSION_30/README_RU.md)
+- [Установщик](outputs/YZ250_STRONG_SUSPENSION_30/INSTALL_STRONG_SUSPENSION_30.luau)
+- [Проверка](outputs/YZ250_STRONG_SUSPENSION_30/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 29',section+'## Предыдущая версия Roblox — 29',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

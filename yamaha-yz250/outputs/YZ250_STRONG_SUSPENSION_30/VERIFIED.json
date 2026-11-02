@@ -1,0 +1,42 @@
+{
+  "version": 30,
+  "savedToRoblox": true,
+  "saveConfirmation": "Saved new changes in yamaha1 to Roblox, 2026-11-02 22:30:39.918",
+  "placeId": 118597069817844,
+  "baselineVersion": 29,
+  "test": "Same throttle pulse schedule, 3.5–7 seconds",
+  "before": {
+    "minCompression": 0.27249883662171537,
+    "maxCompression": 0.3882576750326144,
+    "compressionRange": 0.11575883841089901,
+    "maxVerticalSpeed": 0.7329297065734863,
+    "maxVerticalAccel": 11.67718850887861,
+    "lostRearContact": 0,
+    "minPitch": 65.32661607536684,
+    "maxPitch": 71.76775781783581
+  },
+  "after": {
+    "minCompression": 0.3925840524462155,
+    "maxCompression": 0.6093348783745421,
+    "compressionRange": 0.21675082592832662,
+    "maxVerticalSpeed": 1.7262024879455566,
+    "maxVerticalAccel": 29.547456353154942,
+    "lostRearContact": 0,
+    "minPitch": 65.28863480505949,
+    "maxPitch": 72.95176159605886
+  },
+  "responseMultiplier": 1.8724343549383693,
+  "stress": {
+    "peakCompression": 0.7073138504244297,
+    "travelLimit": 0.78,
+    "maxPitch": 79.89063952446838,
+    "maxFrontAxleError": 0,
+    "peakSwing": 13.924165393506085
+  },
+  "unchanged": "Critically damped load filter, camera stabilization, Shift/W/S wheelie dynamics, original chain and sprocket",
+  "limitations": [
+    "Single-client Studio only.",
+    "EditableMesh remains unavailable; rear coil mesh is static while physical suspension and swingarm move.",
+    "More suspension travel deliberately allows more body motion than version 29."
+  ]
+}

@@ -2411,6 +2411,41 @@
       "sha256": "b536e5eeb76e32dff7b7e7e0a7ab98e6ca853b77f11fb4aa49aad477600999a5"
     },
     {
+      "path": "outputs/YZ250_STRONG_SUSPENSION_30/Controller.server.luau",
+      "bytes": 15411,
+      "sha256": "80e797520c274f4b16142e01825bce393e13773737259df384af5aa0a3eab7a3"
+    },
+    {
+      "path": "outputs/YZ250_STRONG_SUSPENSION_30/INSTALL_STRONG_SUSPENSION_30.luau",
+      "bytes": 17554,
+      "sha256": "d4756ca7bebf0ebc88820807ba02862cf0a361421ad870c7bbb16693e398dc8f"
+    },
+    {
+      "path": "outputs/YZ250_STRONG_SUSPENSION_30/PULSE_TRACE.json",
+      "bytes": 208973,
+      "sha256": "350fc570c026244951ea8c3c04667cd4e559d34ee9137e250ca3dd935af96cd4"
+    },
+    {
+      "path": "outputs/YZ250_STRONG_SUSPENSION_30/README_RU.md",
+      "bytes": 3521,
+      "sha256": "f0e7f0a20b6faf45bdb7930ee7cc6953c558bd050aeb81320ca572d242e2d9ea"
+    },
+    {
+      "path": "outputs/YZ250_STRONG_SUSPENSION_30/STRESS_TRACE.json",
+      "bytes": 34109,
+      "sha256": "1cff586364bef10dc51b70b81ddec8bd7832f4d45b497c5aba8cf18f9f797204"
+    },
+    {
+      "path": "outputs/YZ250_STRONG_SUSPENSION_30/SuspensionConfig.luau",
+      "bytes": 1646,
+      "sha256": "6a2ac2081325efa55376affb008235508a849b55b71492b9877c76ddd10cc21b"
+    },
+    {
+      "path": "outputs/YZ250_STRONG_SUSPENSION_30/VERIFIED.json",
+      "bytes": 1518,
+      "sha256": "70bec7c1f38e0f9128c6147f4f526a993bd9c31f443460d57de4af73bf75d245"
+    },
+    {
       "path": "outputs/YZ250_STUDIO_FIX_13/APPLY_COLORS.luau",
       "bytes": 73,
       "sha256": "456e4adf7d021a86330801f4fdda32d0ee0a392b193473c0cf396baa2671010f"
@@ -2866,6 +2901,11 @@
       "sha256": "fa1bfbccf24db06a3769578f8a3de2d37f88a5692fa266af3a62e1dee8e3fcd6"
     },
     {
+      "path": "work/build_strong_suspension30.py",
+      "bytes": 1352,
+      "sha256": "16e257c419ad4af3759ab07ee288e982493aceede62bcda8f4c57162646ce3f8"
+    },
+    {
       "path": "work/build_supermoto.py",
       "bytes": 15809,
       "sha256": "6388328d0dc990a466f96c28cd91b683c2c539920f57b7e11d9e1cebfc7a86eb"
@@ -3247,8 +3287,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 28049,
-      "sha256": "6851eb7abbb54417ffbeceef8baf1f60c00009d99ba6175fb325d2b93d11a15f"
+      "bytes": 29243,
+      "sha256": "72d6a483e6b9851faacd26d1a5e54a78d4a8c03a09201e6538a48ed4359e3cb2"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3601,7 +3641,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 720,
-  "total_bytes": 928056386,
+  "file_count": 728,
+  "total_bytes": 928341664,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
