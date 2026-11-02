@@ -245,4 +245,17 @@ if (root/'outputs/YZ250_REAR_RESPONSE_24/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая механика Roblox',section+'## Предыдущая механика Roblox',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_ORIGINAL_CHAIN_26/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 26: исходная цепь и исправленная ось
+
+Анимируется рисунок звеньев исходной цепи на прежней геометрии Swingarm; дополнительная цепь и ведущая звезда промежуточного этапа 25 убраны. По указанию пользователя задняя звезда неподвижна относительно маятника. Исправлены перенос нагрузки и чрезмерное сжатие задней оси на вилли. Проверено в Play в yamaha1. Этап 25 сохранён как промежуточный; конечный клиентский вариант — 26.
+
+- [Описание и ограничения](outputs/YZ250_ORIGINAL_CHAIN_26/README_RU.md)
+- [Установщик](outputs/YZ250_ORIGINAL_CHAIN_26/INSTALL_ORIGINAL_CHAIN_26.luau)
+- [Проверка](outputs/YZ250_ORIGINAL_CHAIN_26/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая настройка Roblox',section+'## Предыдущая настройка Roblox',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

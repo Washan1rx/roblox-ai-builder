@@ -1,0 +1,31 @@
++{
+  "version": 26,
+  "place": "yamaha1",
+  "phases": [
+    4,
+    2,
+    3,
+    1
+  ],
+  "appearances": [
+    "Phase4",
+    "Phase2",
+    "Phase3",
+    "Phase1"
+  ],
+  "max_sprocket_rotation_error_radians": 0.0006905339541845024,
+  "max_rear_axle_compression_studs": 0.32630353156667996,
+  "extra_chain_geometry_present": false,
+  "original_mesh_ids": [
+    "rbxassetid://135587114885881"
+  ],
+  "previous_max_rear_compression": 0.73,
+  "original_chain_animation": "UV texture frame animation on the original Swingarm mesh",
+  "runtime_errors_after_fix": 0,
+  "known_warning": "Existing EditableMesh rear coil visual unavailable",
+  "published_to_live_game": false,
+  "asset_note": "Initial derived PBR representations reported generating; subsequent Play console has no asset-generation warning.",
+  "original_pixels_phase0_match": true,
+  "physical_axle_revision": 25,
+  "sprocket_rotates_with_wheel": false
+}

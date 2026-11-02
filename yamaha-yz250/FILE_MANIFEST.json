@@ -631,6 +631,31 @@
       "sha256": "6f11b71b66833a013439b927d5cadb54b3ac7850b46af84105c3f9b2e85f7841"
     },
     {
+      "path": "outputs/YZ250_CHAIN_AXLE_25/Chain.client.luau",
+      "bytes": 3916,
+      "sha256": "9b76b1846ce2d27f6c9bc23a983487ceb315f78cc7eb58b07020871a1ae56c33"
+    },
+    {
+      "path": "outputs/YZ250_CHAIN_AXLE_25/Controller.server.luau",
+      "bytes": 14711,
+      "sha256": "833fb69607189fdad37748212a6d8fb9e71bf1c34992ac62c8d6b1497de93296"
+    },
+    {
+      "path": "outputs/YZ250_CHAIN_AXLE_25/INSTALL_CHAIN_AXLE_25.luau",
+      "bytes": 21013,
+      "sha256": "d3bbcdcea5c219c28bfde224d93aa0a1a71bf4d5cb1ceb18c15d4c5dd5c93f81"
+    },
+    {
+      "path": "outputs/YZ250_CHAIN_AXLE_25/README_RU.md",
+      "bytes": 1583,
+      "sha256": "3a2117e17a1a46b18234822c5c5e67e6e2c7e66078776521888e14e328879de8"
+    },
+    {
+      "path": "outputs/YZ250_CHAIN_AXLE_25/SuspensionConfig.luau",
+      "bytes": 1644,
+      "sha256": "21f1cd1c23b8e4387b3e3974cf63e8ddd4e3483c263d837d9251dda4cf5888ac"
+    },
+    {
       "path": "outputs/YZ250_CHAT_CONTROL/latest_result.json",
       "bytes": 1092,
       "sha256": "30e1d232514a0dff28f111b7df8f3416c1fcf5569a8c246844d67b63704a2ef3"
@@ -1484,6 +1509,66 @@
       "path": "outputs/YZ250_MOTORCYCLE_STAGE01/YZ250_STAGE02_ROLLING_CHASSIS.blend1",
       "bytes": 1118648,
       "sha256": "73161f509b00998f37e8516955f399d092061df0961a86beb7cd6e43a5ace7cc"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/CHAIN_PHASE_0.png",
+      "bytes": 416775,
+      "sha256": "b149bcb2dd9690fc8f2cf693018b56199542bb4d4a3c8e337b2fe6bf7a225b5b"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/CHAIN_PHASE_1.png",
+      "bytes": 417732,
+      "sha256": "83579a8a5435514732e74682d64881d74cb0e8d694f3e42da8c9958feb03a18f"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/CHAIN_PHASE_2.png",
+      "bytes": 416999,
+      "sha256": "7905edf417311aab3e866e23b36b9a4a1482020833b987c002f14c5e0b091b05"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/CHAIN_PHASE_3.png",
+      "bytes": 417206,
+      "sha256": "a5a5dc7cd864a3e58322f67c555aa23aa8d756cbcc7f39cd96a340e9fc29dbf4"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/INSTALL_ORIGINAL_CHAIN_26.luau",
+      "bytes": 3390,
+      "sha256": "e9dfda8c126aa53e641e75d952def71da17c260ca8918053d2d874aee25741da"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/OriginalChain.client.luau",
+      "bytes": 1656,
+      "sha256": "3cb884e586168e083732f9466f5e924921e713fda519b8037ace3e5b330ac5d2"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/PLAY_TRACE.json",
+      "bytes": 35629,
+      "sha256": "afa6f2e0b133527bfbc1a5f568d9a2838a3dc387456468b3fa9bd8b160c4785a"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/PREVIEW.png",
+      "bytes": 288297,
+      "sha256": "f0f935e9483984382fb247469db3634cd3b34bf5414539654a44c5ef33870b12"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/README_RU.md",
+      "bytes": 5737,
+      "sha256": "7d53aafcf9ff0ddc04ead8d267e609bd6fadfb06a7ab22cd4ff999a3be7d39c6"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/TEXTURE_IDS.json",
+      "bytes": 157,
+      "sha256": "f1d801e47b64eb2a254d99fd888765b0ca2005f41aa0775f5cb7739339d599fd"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/UV_ANIMATION.json",
+      "bytes": 223,
+      "sha256": "7941919531e8b41de5582776925ac7c05cc4db74580c1a7ef077ff27feae4690"
+    },
+    {
+      "path": "outputs/YZ250_ORIGINAL_CHAIN_26/VERIFIED.json",
+      "bytes": 913,
+      "sha256": "7f0756c71555d2c0a9f69735cdd9bda20d62502a8d9003cd39205d93f07c876a"
     },
     {
       "path": "outputs/YZ250_REALISM_09/ALL_SIDES/01_RIGHT.png",
@@ -2591,6 +2676,11 @@
       "sha256": "b4bb1fa315333d7f1328df05338a4423c23c9d03c2a1bfd1dd6acf238b7648c2"
     },
     {
+      "path": "work/build_chain_axle25.py",
+      "bytes": 3492,
+      "sha256": "2cb48f2afa5ddf5a12085d4fb46167fe3eb52739fcb3e9c89f6897fb961ce87b"
+    },
+    {
       "path": "work/build_control18.py",
       "bytes": 6698,
       "sha256": "d7d7083a292cf12e98ed50ebf2a9d43cabb69f5d418ff6afe889b5d607053262"
@@ -2614,6 +2704,11 @@
       "path": "work/build_multiview_workspace.py",
       "bytes": 5388,
       "sha256": "48ce534c82463487b93df8ca0e7ac827b5d52989f9237f5ea9779477152472a5"
+    },
+    {
+      "path": "work/build_original_chain26.py",
+      "bytes": 1918,
+      "sha256": "42d7f56604f8f2668a6733bdeb9dcd4758310ea1b01261edcc655a558dc01216"
     },
     {
       "path": "work/build_pose15_installer.py",
@@ -2896,6 +2991,11 @@
       "sha256": "6f179962e5b798b77580b80feb4026b4e4e800b98f2012c7670b1874ef268c6e"
     },
     {
+      "path": "work/inspect_chain_uv25.py",
+      "bytes": 732,
+      "sha256": "8497f53bfe5647b2b6817b5a2dd0f50685922da895a87b4a458fab0abc91fde3"
+    },
+    {
       "path": "work/inspect_controls12.py",
       "bytes": 1228,
       "sha256": "165b9205e5558832847dcc0d0e3ec5424f358df28dade5d1cfc7df633ab1d053"
@@ -2939,6 +3039,11 @@
       "path": "work/inspect_renthal_uv.py",
       "bytes": 489,
       "sha256": "81b06bfb081b494cb9432efe0a1dd93315628163286577289ccb5619c98df085"
+    },
+    {
+      "path": "work/inspect_swing25.py",
+      "bytes": 1244,
+      "sha256": "7f6d56cf1a165c7568ebeefa792fb6aff2038f45a36656d8ee40e6d5df9bc1bd"
     },
     {
       "path": "work/inspect_swing_components.py",
@@ -3002,13 +3107,18 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 22955,
-      "sha256": "976c423c5e0ac21e93847b2fec193bc7c2a53ed1d22a88b7464ea420174fbb78"
+      "bytes": 24328,
+      "sha256": "68e7f3bc6b96c309c5c96b93c8a77a2347192ab70498376cd141a6b385baa66d"
     },
     {
       "path": "work/prepare_highdetail.py",
       "bytes": 908,
       "sha256": "e465481435c43ea11b894f8d1a8d19c616e985ccfb0cc69a158669f6f5bc32b2"
+    },
+    {
+      "path": "work/prepare_original_chain26.py",
+      "bytes": 1238,
+      "sha256": "7ce774528b72cc8438b06653c462f7b03058e6e2a923e2f30a4197fa1e75e35a"
     },
     {
       "path": "work/prepare_plastic_detail.py",
@@ -3351,7 +3461,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 670,
-  "total_bytes": 920031346,
+  "file_count": 692,
+  "total_bytes": 922088924,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

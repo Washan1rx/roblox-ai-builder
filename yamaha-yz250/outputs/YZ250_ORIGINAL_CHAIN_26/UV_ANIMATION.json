@@ -1,0 +1,12 @@
+{
+  "source": "outputs\\YZ250_STUDIO_FIX_13\\textures\\Swingarm_Color.png",
+  "rectangle_pixels": [
+    199,
+    948,
+    481,
+    999
+  ],
+  "phases": 4,
+  "mesh_replaced": false,
+  "new_chain_geometry": false
+}
