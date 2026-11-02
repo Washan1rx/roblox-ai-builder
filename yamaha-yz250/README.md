@@ -10,6 +10,7 @@
 - [Покадровый разбор скоростей](outputs/YZ250_SHIFT_REFERENCE_21/REFERENCE_ANALYSIS.md)
 - [Установщик с резервной копией](outputs/YZ250_SHIFT_REFERENCE_21/INSTALL_SHIFT_REFERENCE_21.luau)
 - [Результаты Play](outputs/YZ250_SHIFT_REFERENCE_21/VERIFIED.json)
+- [Видео заезда — MP4](outputs/YZ250_SHIFT_REFERENCE_21/DEMO_SHIFT_21.mp4)
 
 ![Вилли по удержанию Shift](outputs/YZ250_SHIFT_REFERENCE_21/PREVIEW.png)
 

@@ -1,0 +1,37 @@
+{
+  "kind": "Actual Roblox Studio Play recording",
+  "capture": "Studio F12 native video recording",
+  "physics_version": 21,
+  "fps": 30,
+  "width": 1644,
+  "height": 648,
+  "duration_seconds": 8.433333333333334,
+  "trim_start_seconds": 23.4,
+  "speed_multiplier": 1,
+  "motion_interpolation": false,
+  "audio": false,
+  "contents": [
+    "Throttle acceleration",
+    "Hold Shift wheelie",
+    "A/D side balance",
+    "Rear brake correction",
+    "Release Shift while W stays pressed",
+    "Coast and braking"
+  ],
+  "game_sources_modified_for_capture": false,
+  "runtime_only_setup": "Follow camera and actual-key indicator; removed when Play stopped",
+  "source_video_uploaded": false,
+  "bytes": 3626181,
+  "sha256": "cdd6320123563aaf2ed0dfa34037b12ddd7998438e68b3321d6ada8e1eb97715",
+  "checked_decoded_frames_seconds": [
+    0,
+    2.11,
+    3.8,
+    5.06,
+    6.33,
+    8.18
+  ],
+  "video_reopened_and_decoded": true,
+  "native_capture_only_game_view": true,
+  "container": "MP4 / H.264"
+}

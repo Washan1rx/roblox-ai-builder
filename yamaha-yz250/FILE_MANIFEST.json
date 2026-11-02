@@ -2046,6 +2046,11 @@
       "sha256": "2f5eb94874629ed89ae4cf3e17e6b5176a95f66ee78614efa4a0571760cdb12c"
     },
     {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/DEMO_SHIFT_21.mp4",
+      "bytes": 3626181,
+      "sha256": "cdd6320123563aaf2ed0dfa34037b12ddd7998438e68b3321d6ada8e1eb97715"
+    },
+    {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/Input.client.luau",
       "bytes": 4741,
       "sha256": "3435cd2e4f30d8706f0a9d3a3e3b1c2b9f27b50a31c3fff3527ed2f21fb31fc6"
@@ -2067,8 +2072,8 @@
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/README_RU.md",
-      "bytes": 8295,
-      "sha256": "f38e380b822252aade2a962478eae90223a6975ed9e2f113c83feb2840e4caac"
+      "bytes": 9360,
+      "sha256": "ad8210fc164f83d6cb82681485ab2a50fde630fd3dd8fa291c2aece2fc85457f"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/REFERENCE_ANALYSIS.md",
@@ -2089,6 +2094,16 @@
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/VERIFIED.json",
       "bytes": 2902,
       "sha256": "dae1ed9d71be483551c88ceadf4340751fffe84e16093aeef29d652c9c4f5e3b"
+    },
+    {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_POSTER.png",
+      "bytes": 757453,
+      "sha256": "c4e3390d694682fde45f1743932fd5c840b6813efa5431777416a68f536d8844"
+    },
+    {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_VERIFIED.json",
+      "bytes": 1032,
+      "sha256": "091750bc065fbbcdb1a6a23fe1acd000b727ae1e4bc24059a8ae09cd6fcdb4f3"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/WheelieDynamics.luau",
@@ -2551,6 +2566,11 @@
       "sha256": "3f621155769ee5b929911d81d8f467e8dcd3fbb8e59c341ec1c756bcdaa751ca"
     },
     {
+      "path": "work/encode_demo21.py",
+      "bytes": 1906,
+      "sha256": "25a271b554184606f8b01b69b7fdcef907df1f2c2d701481cb5dd5b778e230b4"
+    },
+    {
       "path": "work/eu_product.json",
       "bytes": 45869,
       "sha256": "a60d061bacc6e7b68c957ffcfe6e346c496515a7f197b2045eb341962c2845d5"
@@ -2706,6 +2726,11 @@
       "sha256": "165b9205e5558832847dcc0d0e3ec5424f358df28dade5d1cfc7df633ab1d053"
     },
     {
+      "path": "work/inspect_demo21.py",
+      "bytes": 1408,
+      "sha256": "97a9ccad1b3ab0d73183e67d10d483908ef3b203d20636245cd7070c1991e501"
+    },
+    {
       "path": "work/inspect_engine_bay.py",
       "bytes": 767,
       "sha256": "218d11757978cbde020621c38a9cdb7e9b1fcbde6bfb4d73f08ec66407965337"
@@ -2802,8 +2827,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 19524,
-      "sha256": "472950b0dcc6dbe5b466105ba5ed9ee960dd49ada77402970c4b9f2fbd19f40e"
+      "bytes": 19612,
+      "sha256": "d005a1571b9bb76024d808d035c32e48126281a23cbd7537490e526d852bbd36"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3151,7 +3176,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 630,
-  "total_bytes": 901015809,
+  "file_count": 635,
+  "total_bytes": 905404942,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
