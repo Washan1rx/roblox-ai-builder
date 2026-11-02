@@ -1,0 +1,57 @@
+{
+  "version": 18,
+  "toggle": {
+    "mode_after_F_release": true,
+    "occupied_prompt": false
+  },
+  "gas": {
+    "front": false,
+    "rear": true,
+    "speed": 67,
+    "pitch_rate": 33.87580494381432,
+    "command_angle": 80.88899491159289,
+    "pos": [
+      -282.0658874511719,
+      5.210328102111816,
+      87.55848693847656
+    ]
+  },
+  "brake": {
+    "angle_degrees": 60.78069598018258,
+    "pitch_rate_degrees_s": -4.625441852746767,
+    "mode_remained_enabled": true
+  },
+  "maximum": {
+    "max_requested": 180,
+    "beyond_balance": true,
+    "physical_pitch": 179.94401801978515,
+    "angle": 180,
+    "mode": true,
+    "pos": [
+      -414.939697265625,
+      4.448833465576172,
+      87.55864715576172
+    ]
+  },
+  "prompt": {
+    "inner_tubes": true,
+    "mode": false,
+    "prompt_after_dismount": true,
+    "unoccupied": true
+  },
+  "steering": {
+    "final_speed": 0.000007410586476908065,
+    "final_angle": 0,
+    "max_lean_sine": 0.14402735233306885,
+    "max_pitch": 35.52348155924736,
+    "final_contacts": 2,
+    "heading_change_degrees": 36.98177350759566
+  },
+  "reset_verified": true,
+  "remount_hides_prompt": true,
+  "console_errors": 0,
+  "fork_extended_visual_checked": true,
+  "place_saved_to_disk": false,
+  "original_blend_modified": false,
+  "model": "Reduced pitch torque and assisted body-lean steering; not a full motorcycle dynamics solver"
+}

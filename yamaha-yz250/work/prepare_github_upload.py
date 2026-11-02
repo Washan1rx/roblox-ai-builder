@@ -145,4 +145,19 @@ F + W поднимают переднее колесо примерно до 32�
 '''
  readme=readme.replace('## Руль, вилка и колесо',section+'## Руль, вилка и колесо',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_WHEELIE_CONTROL_18/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Управление вилли и исправление вилки — версия 18
+
+F переключает режим. Газ поднимает нос, тормоз опускает; фиксированное удержание 32° убрано. Проверен предел 180° и восстановление через R. На заднем колесе направление зависит от бокового наклона и опоры шины. Исправлен разрыв вилки при разжатии, подсказка посадки скрывается на занятом мотоцикле. Сохранена игровая помощь равновесия.
+
+- [Описание и управление](outputs/YZ250_WHEELIE_CONTROL_18/README_RU.md)
+- [Установщик](outputs/YZ250_WHEELIE_CONTROL_18/INSTALL_CONTROL_18.luau)
+- [Проверка](outputs/YZ250_WHEELIE_CONTROL_18/VERIFIED.json)
+
+![Управляемый угол вилли](outputs/YZ250_WHEELIE_CONTROL_18/PREVIEW.png)
+
+'''
+ readme=readme.replace('## Вилли и подвеска',section+'## Вилли и подвеска',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

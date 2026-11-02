@@ -2091,6 +2091,46 @@
       "sha256": "e25fe1aeeef140f235aaf93d990b714ba21814528ed567f2ceb5b565c2acc61d"
     },
     {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/Controller.server.luau",
+      "bytes": 10468,
+      "sha256": "dcb7659c58faaf16a75b9b872888a0451168e2c8c5879cdcc1d800ceb01ae6d5"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/Input.client.luau",
+      "bytes": 2610,
+      "sha256": "e3dbc262d05d70258b37c7e8deeca029768e5a09f1c158e26da733750f799990"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/INSTALL_CONTROL_18.luau",
+      "bytes": 16231,
+      "sha256": "5e4b816ad5f46d2aa47470f9262771c72f611a711416fd8b4e7d6d7b623efe5e"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/PREVIEW.png",
+      "bytes": 246377,
+      "sha256": "40b9af3b20c6e7bbb7ac5758f5fe5ab35f6b7e84995013df544228a3527736d9"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/README_RU.md",
+      "bytes": 6935,
+      "sha256": "482c5dba198082eaef0f53617dbfbbabf38d960532967cd409b361c38b9001db"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/SuspensionConfig.luau",
+      "bytes": 474,
+      "sha256": "2da83af37d833f62616553325096538d4f3876aaf8de806c71e71884edd16c8a"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/VERIFIED.json",
+      "bytes": 1383,
+      "sha256": "be5ecd2952d4866ca42a76492d916d48a6f12a19355ba024b5cd6b7f3aab1525"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_CONTROL_18/WheelieDynamics.luau",
+      "bytes": 812,
+      "sha256": "7c0b62f054ee67dd1334ef386d7b34ab54b58c4fa55031be3b311b624fb8b271"
+    },
+    {
       "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/Controller.server.luau",
       "bytes": 9353,
       "sha256": "31a14236fe6982547e1aa476e1faefbe751cd2ddf33e1db5658addcdbcb49b30"
@@ -2244,6 +2284,11 @@
       "path": "work/bay_refs/11-2026-YZ250TL-DPBSE-US-10-YY-00527.JPG.webp",
       "bytes": 272620,
       "sha256": "bb7ecd944f9e36b6dc8d974f90c6309c09aa4416ce26779ef58d35ee9613a139"
+    },
+    {
+      "path": "work/build_control18.py",
+      "bytes": 6698,
+      "sha256": "d7d7083a292cf12e98ed50ebf2a9d43cabb69f5d418ff6afe889b5d607053262"
     },
     {
       "path": "work/build_drive14_installer.py",
@@ -2597,8 +2642,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 13059,
-      "sha256": "65257966ad33754a28cb3f0089f8b992b30ed164e595d1c1c6280565d6db2bdf"
+      "bytes": 14408,
+      "sha256": "65c83a3231be623610f79d82d3037c6351cc2cab728ae0285479cfc5a2bbd85f"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2941,7 +2986,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 588,
-  "total_bytes": 899947491,
+  "file_count": 597,
+  "total_bytes": 900240828,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
