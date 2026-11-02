@@ -1,0 +1,78 @@
+{
+  "version": 21,
+  "place": "yamaha1",
+  "place_id": 118597069817844,
+  "user_confirmed_target": true,
+  "reference": "Desktop 2026.11.02 - 11.37.38.02.mp4",
+  "reference_duration_seconds": 64.91130163242835,
+  "controls": {
+    "wheelie": "Hold LeftShift or RightShift; release to land",
+    "throttle": "W / Up",
+    "brake": "S / Down",
+    "steering": "A / D",
+    "reset": "R",
+    "dismount": "Space",
+    "old_F_toggle": false
+  },
+  "play_test": {
+    "peak_target_angle": 87.79772834752004,
+    "peak_actual_pitch": 86.7095476770039,
+    "shift_to_actual65_s": 1.17487009999968,
+    "release_to_mode_off_s": 0,
+    "release_to_actual5_s": 0.8380817999995998,
+    "release_angle_actual": 84.2453747733206,
+    "accel_30_to_44_mph_s": 1.518544709527364,
+    "coast": {
+      "seconds": 0.9668486000000485,
+      "mph_from": 49.16271777407959,
+      "mph_to": 46.546934537911376
+    },
+    "brake": {
+      "seconds": 0.4992351000000781,
+      "mph_from": 45.91770609659546,
+      "mph_to": 34.896581860800474
+    },
+    "rear_grounded_throughout": false,
+    "target_off_with_W_held": true,
+    "right_shift_activates": true,
+    "no_latched_mode_after_right_release": true,
+    "simultaneous_gas_brake": true,
+    "lean_min": -18.722262499792826,
+    "lean_max": 15.264154628498293,
+    "shaft_min": -3.695190947597797,
+    "shaft_max": 3.9866977586486896,
+    "wheelie_rear_grounded": true,
+    "numeric_angle_limit": 180,
+    "dismount": {
+      "seat_empty": true,
+      "mount_prompt_visible": true,
+      "ik_controls_removed": true,
+      "wheelie_mode": false
+    },
+    "sample_interval_seconds": 0.04,
+    "server_authoritative": true,
+    "rear_grounded_false_samples_note": "Three airborne samples after pressing reset R; rear grounded during all wheelie samples."
+  },
+  "syntax": {
+    "luau": "All six installed scripts compiled/executed in Play, module loaded and numerical cap checked",
+    "python": "py_compile passed for builder and video analysis scripts"
+  },
+  "controller_runtime_errors": 0,
+  "known_warning": "EditableMesh disabled in this experience: original rear coil deformation unavailable; spring forces, sag, fork and swingarm remain active",
+  "security_settings_changed": false,
+  "place_saved_to_disk": false,
+  "published_to_live_game": false,
+  "original_blend_modified": false,
+  "raw_recording_uploaded": false,
+  "scope_limits": "One desktop player on level ground. Exact reference inputs, source game's maximum speed, collisions and rough terrain not recoverable from the recording.",
+  "installed_sources_match_deliverables": true,
+  "backup_model_exists": true,
+  "backup_client_scripts_exist": true,
+  "text_entry_test": {
+    "text_focused": true,
+    "gas_zero": true,
+    "wheelie_off": true
+  },
+  "saved_to_roblox": true,
+  "save_confirmation": "2026-11-02 12:22:11: Saved new changes in \"yamaha1\" to Roblox. Verified in Studio UI output"
+}

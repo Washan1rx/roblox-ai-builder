@@ -189,4 +189,21 @@ if (root/'outputs/YZ250_BIKELIFE_20/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Реакция газа и тормоза',section+'## Реакция газа и тормоза',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_SHIFT_REFERENCE_21/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая физика Roblox — версия 21, Shift удерживается
+
+Применена и проверена в yamaha1 по записи пользователя. Удерживайте Shift + газ для вилли; отпустите Shift для быстрого опускания. W — газ, S — тормоз, A/D — направление; F больше не переключает режим. В Play: 30→44 MPH за 1,52 с; опускание с примерно 84° до 5° за 0,84 с; торможение примерно 46→35 MPH за 0,50 с. Это самостоятельная настройка по наблюдаемому поведению видео. Точная копия всей физики другой игры не заявляется. Blender/FBX остаётся версией 12; предыдущие этапы ниже сохранены как история.
+
+- [Управление и ограничения](outputs/YZ250_SHIFT_REFERENCE_21/README_RU.md)
+- [Покадровый разбор скоростей](outputs/YZ250_SHIFT_REFERENCE_21/REFERENCE_ANALYSIS.md)
+- [Установщик с резервной копией](outputs/YZ250_SHIFT_REFERENCE_21/INSTALL_SHIFT_REFERENCE_21.luau)
+- [Результаты Play](outputs/YZ250_SHIFT_REFERENCE_21/VERIFIED.json)
+
+![Вилли по удержанию Shift](outputs/YZ250_SHIFT_REFERENCE_21/PREVIEW.png)
+
+'''
+ readme=readme.replace('## Настройка по видео Project Bikelife',section+'## Настройка по видео Project Bikelife',1)
+ readme=readme.replace('Физика езды, столкновения и управление в Roblox не настроены; Импорт проверен в Place2; исправление 13 восстановило материалы и статичную сборку. Управление ездой не установлено.', 'Импорт и материалы восстановлены в Place2 (13); езда, поворот переднего узла, подвеска и вилли проверены в Studio до версии 21 в yamaha1. Текущая игровая физика использует упрощённые невидимые коллизии и помощь равновесия. Геометрия подробной модели ещё требует оптимизации.')
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
