@@ -310,4 +310,18 @@ if (root/'outputs/YZ250_STRONG_SUSPENSION_30/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая версия Roblox — 29',section+'## Предыдущая версия Roblox — 29',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_SOFT_LANDING_31/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 31: приземление после вилли
+
+Смягчено опускание переднего колеса при торможении и отпускании Shift. Вилка быстро поглощает удар и медленнее возвращается; добавлены ограниченный клевок корпуса и реакция водителя. Усиленная задняя подвеска версии 30 сохранена. Проверены оба способа приземления в yamaha1, записано видео.
+
+- [Описание и ограничения](outputs/YZ250_SOFT_LANDING_31/README_RU.md)
+- [Установщик](outputs/YZ250_SOFT_LANDING_31/INSTALL_SOFT_LANDING_31.luau)
+- [Проверка](outputs/YZ250_SOFT_LANDING_31/VERIFIED.json)
+- [Видео проверки](outputs/YZ250_SOFT_LANDING_31/DEMO_LANDING_31.mp4)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 30',section+'## Предыдущая версия Roblox — 30',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

@@ -2331,6 +2331,66 @@
       "sha256": "7a4c49496508501399a3b8f6347aa8452bcc9d4ec49961fb90ae4cd54d8bf58a"
     },
     {
+      "path": "outputs/YZ250_SOFT_LANDING_31/BASELINE_LANDING.json",
+      "bytes": 93705,
+      "sha256": "0b3bad3c7f51a15b97438b3cdca8149f964060bc9d3cffad017d7ef360671b96"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/BRAKE_LANDING.json",
+      "bytes": 101400,
+      "sha256": "2923d8c92f6a5f4b85f5f53a4024389e8815f14b37cb2adf419446a0521ed707"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/Controller.server.luau",
+      "bytes": 17200,
+      "sha256": "1e03f13f812759b42087309f923beca92519b7328dfa0f2d0d174ea48d1df20e"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/DEMO_LANDING_31.mp4",
+      "bytes": 3477920,
+      "sha256": "b06476ed66aa21606b1e963aa09c4400d096afcadfe90310ab83f6ebc51322d5"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/INSTALL_SOFT_LANDING_31.luau",
+      "bytes": 25382,
+      "sha256": "e790e7959a1924c67eb4b361285a17a1a143b485ec3f939904a1c5075c8c8b6b"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/README_RU.md",
+      "bytes": 4382,
+      "sha256": "cf1ea7a672ed4e8add4b345123b0310b7ec52c5128a9f0eb86ded0204dcab44e"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/RiderPose.client.luau",
+      "bytes": 2719,
+      "sha256": "592c99ca1cff88eed8230a6b6ce2a35abffedb5035129d0d79c5752c0693e536"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/SHIFT_RELEASE.json",
+      "bytes": 109906,
+      "sha256": "9c099a8c04b182bf2f84cf8c3107bb708f318df3822df076a0e4f4182ab096ab"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/SuspensionConfig.luau",
+      "bytes": 1921,
+      "sha256": "d5fd6a05d1e5b7d1560a5d28f1e74b1eb8eca38a0fff48c98a476ca426c0fe90"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/VERIFIED.json",
+      "bytes": 1606,
+      "sha256": "c46202832ea91f85a264dbd40b73b02cdf77fa6d06c33eea949f0945da880399"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/VIDEO_VERIFIED.json",
+      "bytes": 457,
+      "sha256": "d6ec46c2f79c084ebfa40b9bf31424d739ae82b136e57e248f68798bf30cf453"
+    },
+    {
+      "path": "outputs/YZ250_SOFT_LANDING_31/WheelieDynamics.luau",
+      "bytes": 2712,
+      "sha256": "623e0122ec4e5712cd1ee7fab3886c105c12d7299fc1670efc4b37d1c3c27c78"
+    },
+    {
       "path": "outputs/YZ250_STABLE_RIDE_28/BASELINE_TRACE.json",
       "bytes": 55437,
       "sha256": "bd1342e0d9275603ea7a17b0a00cbcd872eac8950f9000432a4861ca48267aa9"
@@ -2891,6 +2951,11 @@
       "sha256": "473d98b92859e81cfe60592bbe1e26cade48ebb3cd09491df1b417c114009825"
     },
     {
+      "path": "work/build_soft_landing31.py",
+      "bytes": 5856,
+      "sha256": "e0110862de34506a7e72c48ef9b823e3555153451bb4103dbebc6e64b854fc93"
+    },
+    {
       "path": "work/build_stable_ride28.py",
       "bytes": 1802,
       "sha256": "28b5ce389f1b7c3ec8b2c0ced039ac680624e8a8e5d1accd151202b4a773435b"
@@ -2934,6 +2999,11 @@
       "path": "work/check_detail_mesh.py",
       "bytes": 254,
       "sha256": "e948d658147e136e4ac1cda336e60d4f0e356246e48715849575834ca892e69b"
+    },
+    {
+      "path": "work/check_landing31.client.luau",
+      "bytes": 874,
+      "sha256": "cb6ea123f85bad05264eb78b14e63a4c8a8ff9b410a99323b4ec67db01b6fa0f"
     },
     {
       "path": "work/check_wheel_gaps.py",
@@ -3004,6 +3074,11 @@
       "path": "work/encode_gas_demo21.py",
       "bytes": 575,
       "sha256": "5b49c1ebc607a65eff11d0a263a6c7bdbfdf5486caa043efad3c258c11f181bc"
+    },
+    {
+      "path": "work/encode_landing31.py",
+      "bytes": 1379,
+      "sha256": "146a248c5e25a3dd3cc337c4902b25c8a30918f57db5f4a1ec5ebda886440db1"
     },
     {
       "path": "work/encode_low_demo21.py",
@@ -3201,6 +3276,11 @@
       "sha256": "3e2c97e569ed43ce7cb8c1507fe3ae770f34b564eb6ba54e0607c6732610532d"
     },
     {
+      "path": "work/inspect_landing31.py",
+      "bytes": 690,
+      "sha256": "26269459b67fd9093cc52e292877b02361e69477e892e65935669517bcdd78d3"
+    },
+    {
       "path": "work/inspect_pad_component.py",
       "bytes": 875,
       "sha256": "9f630fb851e8b0b2a138124145f6be4eb2e4b9c65e8c60b466a5d10dede57dfd"
@@ -3287,8 +3367,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 29243,
-      "sha256": "72d6a483e6b9851faacd26d1a5e54a78d4a8c03a09201e6538a48ed4359e3cb2"
+      "bytes": 30518,
+      "sha256": "be92c253dd68219b8d24eb5d5149bc390c556491af88c5192caab15b75e55711"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3641,7 +3721,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 728,
-  "total_bytes": 928341664,
+  "file_count": 744,
+  "total_bytes": 932191048,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

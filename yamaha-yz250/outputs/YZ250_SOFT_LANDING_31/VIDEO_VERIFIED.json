@@ -1,0 +1,17 @@
+{
+  "kind": "Actual Studio Play with ordinary keys",
+  "version": 31,
+  "fps": 30,
+  "duration_seconds": 7.266666666666667,
+  "speed_multiplier": 1,
+  "frame_interpolation": false,
+  "contents": [
+    "W acceleration",
+    "Shift+W lift",
+    "S rear brake while Shift held",
+    "Release Shift",
+    "Fork compression and settling"
+  ],
+  "runtime_only_setup": "Side camera; removed on Play stop",
+  "user_reference_video_uploaded": false
+}

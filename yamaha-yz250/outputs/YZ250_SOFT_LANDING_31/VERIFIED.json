@@ -1,0 +1,50 @@
+{
+  "version": 31,
+  "savedToRoblox": true,
+  "saveConfirmation": "Saved new changes in yamaha1 to Roblox, 2026-11-02 22:46:40.196",
+  "placeId": 118597069817844,
+  "referenceVideoAnalyzed": true,
+  "referenceDurationSeconds": 13.787167096056223,
+  "baselineVersion": 30,
+  "before": {
+    "maxTrackingError": 15.605217176421618,
+    "maxDropRate": -186.6883451420219,
+    "peakFork": 0.19910592058483143,
+    "peakTime": 5.99912680000125,
+    "finalFork": 0.20188330933776136,
+    "maxAxleError": 0,
+    "minFrontY": 1.336102843284607,
+    "landingCount": 0,
+    "impactSpeed": 0
+  },
+  "after": {
+    "maxTrackingError": 11.448103595436464,
+    "maxDropRate": -127.63995135448684,
+    "peakFork": 0.3165579358361627,
+    "peakTime": 4.8955787000013515,
+    "finalFork": 0.20483303978345735,
+    "maxAxleError": 0,
+    "minFrontY": 1.433873176574707,
+    "landingCount": 1,
+    "impactSpeed": 3.040680408477783,
+    "minActualPitch": -0.8116416621853668
+  },
+  "shiftReleaseWithoutBrake": {
+    "peakFork": 0.32258954427826536,
+    "finalFork": 0.20672294749439088,
+    "landingEvents": 1,
+    "maxAxleError": 0
+  },
+  "productionScriptErrors": [],
+  "preserved": [
+    "Strong rear suspension v30",
+    "Shift hold + throttle/brake wheelie",
+    "Free-running front wheel, original chain and existing sprocket",
+    "Stable camera"
+  ],
+  "limitations": [
+    "Arcade-assisted transient spring load and pitch nod, not a full multibody motorcycle simulator.",
+    "Single-client Studio; network latency and mobile untested.",
+    "Existing EditableMesh limitation leaves the rear coil mesh static."
+  ]
+}
