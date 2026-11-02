@@ -2046,6 +2046,11 @@
       "sha256": "2f5eb94874629ed89ae4cf3e17e6b5176a95f66ee78614efa4a0571760cdb12c"
     },
     {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/DEMO_GAS_CONTROL_21.mp4",
+      "bytes": 5332244,
+      "sha256": "84b72439dc33ce76a839f7e605ef5d55f4840e073630c7b93744d533168dcb1e"
+    },
+    {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/DEMO_SHIFT_21.mp4",
       "bytes": 3626181,
       "sha256": "cdd6320123563aaf2ed0dfa34037b12ddd7998438e68b3321d6ada8e1eb97715"
@@ -2072,8 +2077,8 @@
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/README_RU.md",
-      "bytes": 9360,
-      "sha256": "ad8210fc164f83d6cb82681485ab2a50fde630fd3dd8fa291c2aece2fc85457f"
+      "bytes": 9908,
+      "sha256": "f0ad24cb47053429f6900fa07cbff7733c922a5acfb098a891ef5b26d12732dd"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/REFERENCE_ANALYSIS.md",
@@ -2094,6 +2099,11 @@
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/VERIFIED.json",
       "bytes": 2902,
       "sha256": "dae1ed9d71be483551c88ceadf4340751fffe84e16093aeef29d652c9c4f5e3b"
+    },
+    {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_GAS_VERIFIED.json",
+      "bytes": 672,
+      "sha256": "ccee9bc223a9143773daa2b7a6983e9314ce7f6ee84a788b91398c6093abfe1c"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_POSTER.png",
@@ -2569,6 +2579,11 @@
       "path": "work/encode_demo21.py",
       "bytes": 1906,
       "sha256": "25a271b554184606f8b01b69b7fdcef907df1f2c2d701481cb5dd5b778e230b4"
+    },
+    {
+      "path": "work/encode_gas_demo21.py",
+      "bytes": 575,
+      "sha256": "5b49c1ebc607a65eff11d0a263a6c7bdbfdf5486caa043efad3c258c11f181bc"
     },
     {
       "path": "work/eu_product.json",
@@ -3176,7 +3191,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 635,
-  "total_bytes": 905404942,
+  "file_count": 638,
+  "total_bytes": 910738981,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
