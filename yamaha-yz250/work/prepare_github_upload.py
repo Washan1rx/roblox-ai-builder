@@ -207,4 +207,17 @@ if (root/'outputs/YZ250_SHIFT_REFERENCE_21/VERIFIED.json').exists():
  readme=readme.replace('## Настройка по видео Project Bikelife',section+'## Настройка по видео Project Bikelife',1)
  readme=readme.replace('Физика езды, столкновения и управление в Roblox не настроены; Импорт проверен в Place2; исправление 13 восстановило материалы и статичную сборку. Управление ездой не установлено.', 'Импорт и материалы восстановлены в Place2 (13); езда, поворот переднего узла, подвеска и вилли проверены в Studio до версии 21 в yamaha1. Текущая игровая физика использует упрощённые невидимые коллизии и помощь равновесия. Геометрия подробной модели ещё требует оптимизации.')
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_REFINEMENT_22/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая доработка Roblox — версия 22
+
+В yamaha1 смягчено опускание после Shift (в проверке около 1,68 с с 76° до 5°), уменьшено избыточное разжатие вилки, добавлен поворот правой кисти на газе и скорректирована посадка с поднятыми локтями. Проверено в Play текущим R15-аватаром. Предыдущие версии ниже оставлены как история.
+
+- [Описание, установка и ограничения](outputs/YZ250_REFINEMENT_22/README_RU.md)
+- [Установщик](outputs/YZ250_REFINEMENT_22/INSTALL_REFINEMENT_22.luau)
+- [Проверка](outputs/YZ250_REFINEMENT_22/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая физика Roblox',section+'## Предыдущая физика Roblox',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

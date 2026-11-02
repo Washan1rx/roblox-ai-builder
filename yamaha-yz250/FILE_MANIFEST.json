@@ -1966,6 +1966,61 @@
       "sha256": "330bf63ee2ab5903d8a65c72b81608f04766c9db44a7632db232686984599f20"
     },
     {
+      "path": "outputs/YZ250_REFINEMENT_22/Controller.server.luau",
+      "bytes": 12271,
+      "sha256": "a8063ccb890b6bf8154125ad65e4b0965866eab632adb4e27221fdb09a6a8bb7"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/INSTALL_REFINEMENT_22.luau",
+      "bytes": 22584,
+      "sha256": "e11a8098965d430032aef65d52d78ea0c30041a2933d5165c9c2b8135f781e4a"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/PLAY_TRACE.json",
+      "bytes": 41541,
+      "sha256": "5dcd23be043336f76c930eb0c3872b0e50756620b19930aa5b10033bf4c189e7"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/PREVIEW.png",
+      "bytes": 309052,
+      "sha256": "7ae01d3104f1514c40afbac6dbe28a9416a4b8670cb16de8701c49af8cdec4b2"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/README_RU.md",
+      "bytes": 3169,
+      "sha256": "2c907cb4b5562bfa750d3bcfa44eff2240842ba311ded0b066cb9c207392b458"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/RiderPose.client.luau",
+      "bytes": 2621,
+      "sha256": "915353c5e8e1101181babed02ffeb02c3db053a08e1e4eb55d4705f79029fb0c"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/RiderPose.server.luau",
+      "bytes": 3225,
+      "sha256": "faa69688bb8ab071d27e48b6710df5e9a85970d8f183e486ec12534d8d5f822c"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/RiderPose.server.original.luau",
+      "bytes": 3151,
+      "sha256": "dabac3d8027402c32aac9590369044a5f6a46ba9d7683d428a6cf2963fb99a9d"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/SuspensionConfig.luau",
+      "bytes": 1315,
+      "sha256": "3f1296833d1f826477fb776f2c971294163f1b9de266ab62d2ece850f753fdd6"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/VERIFIED.json",
+      "bytes": 670,
+      "sha256": "31d0648e980aa93b39f7ea414a3a38cabc853bb744dba96791b7e149529497f3"
+    },
+    {
+      "path": "outputs/YZ250_REFINEMENT_22/WheelieDynamics.luau",
+      "bytes": 2456,
+      "sha256": "72232a4a1ce7eea56f73c77e9423e2bab7e38b21f1244f1ab3524e17c6d1b17e"
+    },
+    {
       "path": "outputs/YZ250_RESPONSE_19/Controller.server.luau",
       "bytes": 10912,
       "sha256": "8d6354ccb567095aa0595b1ab81473fe79d906474062eb77a51eb668e7f27f90"
@@ -2511,6 +2566,11 @@
       "sha256": "b61277f7d1285de693211c2e31d1d8f88d114cb0a9dd7bba00a15ae4d26f34fd"
     },
     {
+      "path": "work/build_refinement22.py",
+      "bytes": 4423,
+      "sha256": "9b9c263b9211829ee23685b516d30f34f23d6e1fa7d6430dba7d672c9cd29b66"
+    },
+    {
       "path": "work/build_response19.py",
       "bytes": 5258,
       "sha256": "07a01717b62ab108c873c344ed43310c2f4cf0cc1c79662dfd779f026fd5d1e6"
@@ -2872,8 +2932,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 19612,
-      "sha256": "d005a1571b9bb76024d808d035c32e48126281a23cbd7537490e526d852bbd36"
+      "bytes": 20746,
+      "sha256": "a336229144296a10713b81f210e5531502357353b0637f7c1aa841da6da6cb9e"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3221,7 +3281,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 644,
-  "total_bytes": 919445041,
+  "file_count": 656,
+  "total_bytes": 919852653,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

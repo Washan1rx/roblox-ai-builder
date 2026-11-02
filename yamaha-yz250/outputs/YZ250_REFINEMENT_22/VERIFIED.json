@@ -1,0 +1,16 @@
+{
+  "version": 22,
+  "place": "yamaha1",
+  "release_actual_angle": 75.90078094761165,
+  "release_to_actual_below5_s": 1.6769117000003462,
+  "max_axle_error_studs": 0.00043415205436758697,
+  "min_visual_fork_compression": -0.09999999999999995,
+  "wrist_degrees_at_full_gas": -21.99999999999999,
+  "dismount_ik_removed": true,
+  "runtime_errors": 0,
+  "known_warning": "Existing EditableMesh shock visual unavailable; spring force simulation active",
+  "original_blend_modified": false,
+  "backups": "ServerStorage/YZ250_Backups: YZ250_BEFORE_REFINEMENT_22 and YZ250_POSE_BEFORE_REFINEMENT_22",
+  "saved_to_roblox": true,
+  "published_to_live_game": false
+}
