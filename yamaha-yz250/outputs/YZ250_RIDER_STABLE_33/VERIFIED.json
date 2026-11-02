@@ -1,0 +1,44 @@
+{
+  "version": 33,
+  "savedToRoblox": true,
+  "saveConfirmation": "Saved new changes in yamaha1 to Roblox, 2026-11-03 00:04:28.976",
+  "placeId": 118597069817844,
+  "baselineVersion": 32,
+  "referenceVideoAnalyzed": true,
+  "referenceDurationSeconds": 6.1703223602675985,
+  "test": "Identical keyboard wheelie and descent, torso measured relative to chassis, interval 3–6 seconds",
+  "before": {
+    "peakTorsoRate": 245.23929570852712,
+    "peakTargetError": 0.15313616394996643,
+    "meanTargetError": 0.01571938777325063,
+    "peakOffset": 0.16114541888237,
+    "rootYRange": 0.000021696090698242188,
+    "torsoRange": [
+      -33.53649861723482,
+      -17.229418558734796
+    ]
+  },
+  "after": {
+    "peakTorsoRate": 31.476584797069396,
+    "peakTargetError": 0.16498978435993195,
+    "meanTargetError": 0.08861589674596433,
+    "peakOffset": 0.1280725598335266,
+    "rootYRange": 0.000023603439331054688
+  },
+  "peakTorsoRateReduction": 0.8716495058178602,
+  "dismount": {
+    "camera": "Humanoid",
+    "autoRotate": true,
+    "neckRestoreError": 0,
+    "waistRestoreError": 0,
+    "ikCount": 0
+  },
+  "consoleErrors": [],
+  "videoDeliverable": false,
+  "limitations": [
+    "Single R15 avatar in single-client Studio; other body proportions and real network latency untested.",
+    "IK target tracking is approximate. Mean measured limb-center error increased from 0.016 to 0.089 stud in this test; peak remained about 0.165 stud.",
+    "R6 retains its standard seat animation.",
+    "Existing EditableMesh warning concerns the rear coil mesh and is unchanged."
+  ]
+}

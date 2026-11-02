@@ -338,4 +338,17 @@ if (root/'outputs/YZ250_ENTRY_SPEED_32/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая версия Roblox — 31',section+'## Предыдущая версия Roblox — 31',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_RIDER_STABLE_33/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 33: плавная посадка при опускании
+
+Убрано резкое переключение позы R15-персонажа и накопление поправок рук/ног. В сопоставимом тесте пиковая резкость наклона корпуса уменьшилась примерно на 87%. Проверены возврат обычной позы и камеры после выхода. Физика версии 32 сохранена. Видео результата не включено по указанию пользователя.
+
+- [Описание и ограничения](outputs/YZ250_RIDER_STABLE_33/README_RU.md)
+- [Установщик](outputs/YZ250_RIDER_STABLE_33/INSTALL_RIDER_STABLE_33.luau)
+- [Проверка](outputs/YZ250_RIDER_STABLE_33/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 32',section+'## Предыдущая версия Roblox — 32',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

@@ -2291,6 +2291,41 @@
       "sha256": "91ec00c5383a955d773d45bcd1a27a347b9b28ec29878c6e40410469d8ce9b09"
     },
     {
+      "path": "outputs/YZ250_RIDER_STABLE_33/AFTER_TRACE.json",
+      "bytes": 113326,
+      "sha256": "c04bc09ea917e81e25adf38d464e28e64775ec8de50508363432f36f0616c081"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_STABLE_33/BEFORE_TRACE.json",
+      "bytes": 102638,
+      "sha256": "f818b0e05f65ea26830d24d7a0e2474a0cd51d1ba1dba0b394f922ec695d7030"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_STABLE_33/INSTALL_RIDER_STABLE_33.luau",
+      "bytes": 8817,
+      "sha256": "9bfd341c7e9d28e69adf05294b05f5b22d7a2d330df957326e18f9f5d29ac6fa"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_STABLE_33/README_RU.md",
+      "bytes": 4463,
+      "sha256": "6717cfafeb8cac4bf086423eadc4c67ffc0218c9d7ff7a7400e5db35e317f2b8"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_STABLE_33/RiderPose.client.luau",
+      "bytes": 4876,
+      "sha256": "ff61e2b32642d95e181cbbe4eb2cf195ede1573f20d5233d0523202aed373df3"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_STABLE_33/RiderPose.server.luau",
+      "bytes": 3222,
+      "sha256": "382d8b69a72300d0e9099bc958d40e9b09450fcf8d678ab94207486cba178a14"
+    },
+    {
+      "path": "outputs/YZ250_RIDER_STABLE_33/VERIFIED.json",
+      "bytes": 1576,
+      "sha256": "b92c1c28de3f0cff92861bf76e85837d57001abb6c79b95fc55849f8529ea8a0"
+    },
+    {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/ADDITIONAL_PLAY_TRACE.json",
       "bytes": 48867,
       "sha256": "4d750f831e2cdd83d6b2d0d7ebd88f8349ca927c02d128606ae9d55c77d3f9dd"
@@ -3021,6 +3056,11 @@
       "sha256": "07a01717b62ab108c873c344ed43310c2f4cf0cc1c79662dfd779f026fd5d1e6"
     },
     {
+      "path": "work/build_rider_stable33.py",
+      "bytes": 1199,
+      "sha256": "3e21261150a5558ff699ac004e3940163433cbe3a67ae5d71ab994b297aea84c"
+    },
+    {
       "path": "work/build_shift_reference21.py",
       "bytes": 3763,
       "sha256": "473d98b92859e81cfe60592bbe1e26cade48ebb3cd09491df1b417c114009825"
@@ -3084,6 +3124,11 @@
       "path": "work/check_landing31.client.luau",
       "bytes": 874,
       "sha256": "cb6ea123f85bad05264eb78b14e63a4c8a8ff9b410a99323b4ec67db01b6fa0f"
+    },
+    {
+      "path": "work/check_rider33.client.luau",
+      "bytes": 1328,
+      "sha256": "052e49d55e4fb0ef53800243a6978a1f3c4c826d633271b9fca62d31825058db"
     },
     {
       "path": "work/check_speed32.client.luau",
@@ -3391,6 +3436,11 @@
       "sha256": "81b06bfb081b494cb9432efe0a1dd93315628163286577289ccb5619c98df085"
     },
     {
+      "path": "work/inspect_rider33.py",
+      "bytes": 697,
+      "sha256": "41cd5580cdef94ecd0ecd5604308bd400997f6802e3b928eb5c5f2ee0ab2c2e1"
+    },
+    {
       "path": "work/inspect_swing25.py",
       "bytes": 1244,
       "sha256": "7f6d56cf1a165c7568ebeefa792fb6aff2038f45a36656d8ee40e6d5df9bc1bd"
@@ -3462,8 +3512,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 31854,
-      "sha256": "5e77edb3f6093184d2eafed1c13db7b0fc350bd160340c652d99552f8465e508"
+      "bytes": 33072,
+      "sha256": "02ea010095479a49885809313e2959a385232c735a6378a73b87304e02e12c95"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3816,7 +3866,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 763,
-  "total_bytes": 934258805,
+  "file_count": 773,
+  "total_bytes": 934502165,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
