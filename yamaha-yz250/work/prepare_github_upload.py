@@ -258,4 +258,16 @@ if (root/'outputs/YZ250_ORIGINAL_CHAIN_26/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая настройка Roblox',section+'## Предыдущая настройка Roblox',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_CHAIN_DIRECTION_27/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 27: направление цепи и вращение звезды
+
+Развёрнуто движение рисунка исходной цепи. Существующая задняя звезда вращается вместе с колесом и остаётся на оси; новая звезда не создавалась. Проверены движение вперёд, вилли и задний ход в yamaha1. Это заменяет неподвижную звезду версии 26 по уточнению пользователя.
+
+- [Описание и установка](outputs/YZ250_CHAIN_DIRECTION_27/README_RU.md)
+- [Проверка](outputs/YZ250_CHAIN_DIRECTION_27/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 26',section+'## Предыдущая версия Roblox — 26',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
