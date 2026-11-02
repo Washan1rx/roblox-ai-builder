@@ -2061,6 +2061,11 @@
       "sha256": "cdd6320123563aaf2ed0dfa34037b12ddd7998438e68b3321d6ada8e1eb97715"
     },
     {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/DEMO_THROTTLE_CATCH_21.mp4",
+      "bytes": 4705361,
+      "sha256": "807707a6acf303bc6a0c25ddaf7c44224ba8ba09bb7ac78d354c43b779cda045"
+    },
+    {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/Input.client.luau",
       "bytes": 4741,
       "sha256": "3435cd2e4f30d8706f0a9d3a3e3b1c2b9f27b50a31c3fff3527ed2f21fb31fc6"
@@ -2082,8 +2087,8 @@
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/README_RU.md",
-      "bytes": 10259,
-      "sha256": "542d6e91da0668a3c623dde1fe9a43dc894e170870d1e938c0d233cdae4c8072"
+      "bytes": 10679,
+      "sha256": "1ef76c384760e0a5052d45a1487821984cf17a5c525bee2cbe66f3c365ef0f85"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/REFERENCE_ANALYSIS.md",
@@ -2104,6 +2109,11 @@
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/VERIFIED.json",
       "bytes": 2902,
       "sha256": "dae1ed9d71be483551c88ceadf4340751fffe84e16093aeef29d652c9c4f5e3b"
+    },
+    {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_CATCH_VERIFIED.json",
+      "bytes": 672,
+      "sha256": "0f6e1339f0b0912c934e890b7e8e1c30bbde4e9c63cdf0a51db9c69bfa8ae36e"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_GAS_VERIFIED.json",
@@ -2589,6 +2599,11 @@
       "path": "work/encode_demo21.py",
       "bytes": 1906,
       "sha256": "25a271b554184606f8b01b69b7fdcef907df1f2c2d701481cb5dd5b778e230b4"
+    },
+    {
+      "path": "work/encode_drop_demo21.py",
+      "bytes": 437,
+      "sha256": "b1b869391a3fed670b313c9ecc477510615a0f24cfe6ef4a13b2e468e5190344"
     },
     {
       "path": "work/encode_gas_demo21.py",
@@ -3206,7 +3221,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 641,
-  "total_bytes": 914738151,
+  "file_count": 644,
+  "total_bytes": 919445041,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
