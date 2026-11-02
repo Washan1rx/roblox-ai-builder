@@ -1,0 +1,22 @@
+{
+  "kind": "Actual Roblox Studio Play recording",
+  "capture": "Studio F12 native video recording",
+  "physics_version": 21,
+  "fps": 30,
+  "width": 1644,
+  "height": 648,
+  "duration_seconds": 8.9,
+  "trim_start_seconds": 0,
+  "speed_multiplier": 1,
+  "motion_interpolation": false,
+  "audio": false,
+  "contents": [
+    "Continuous Shift hold",
+    "Repeated W throttle pulses and releases",
+    "No brake input during wheelie",
+    "Final Shift release"
+  ],
+  "game_sources_modified_for_capture": false,
+  "runtime_only_setup": "Follow camera and actual-key indicator; removed when Play stopped",
+  "source_video_uploaded": false
+}

@@ -2051,6 +2051,11 @@
       "sha256": "84b72439dc33ce76a839f7e605ef5d55f4840e073630c7b93744d533168dcb1e"
     },
     {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/DEMO_LOWER_ANGLE_21.mp4",
+      "bytes": 3997854,
+      "sha256": "86075781aa228bc6b8a1ed60295b0f4c61c9191cac6ea2002df5d9257502725b"
+    },
+    {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/DEMO_SHIFT_21.mp4",
       "bytes": 3626181,
       "sha256": "cdd6320123563aaf2ed0dfa34037b12ddd7998438e68b3321d6ada8e1eb97715"
@@ -2077,8 +2082,8 @@
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/README_RU.md",
-      "bytes": 9908,
-      "sha256": "f0ad24cb47053429f6900fa07cbff7733c922a5acfb098a891ef5b26d12732dd"
+      "bytes": 10259,
+      "sha256": "542d6e91da0668a3c623dde1fe9a43dc894e170870d1e938c0d233cdae4c8072"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/REFERENCE_ANALYSIS.md",
@@ -2104,6 +2109,11 @@
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_GAS_VERIFIED.json",
       "bytes": 672,
       "sha256": "ccee9bc223a9143773daa2b7a6983e9314ce7f6ee84a788b91398c6093abfe1c"
+    },
+    {
+      "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_LOW_VERIFIED.json",
+      "bytes": 657,
+      "sha256": "666e63d0b02e7b6c587feefb4aa6674c71c372011be08459703fb5331351600c"
     },
     {
       "path": "outputs/YZ250_SHIFT_REFERENCE_21/VIDEO_POSTER.png",
@@ -2584,6 +2594,11 @@
       "path": "work/encode_gas_demo21.py",
       "bytes": 575,
       "sha256": "5b49c1ebc607a65eff11d0a263a6c7bdbfdf5486caa043efad3c258c11f181bc"
+    },
+    {
+      "path": "work/encode_low_demo21.py",
+      "bytes": 308,
+      "sha256": "b3c1e7a37b13c7ffe44a9cb3ba5f3b984af1a25836bac989dce713b0843fc428"
     },
     {
       "path": "work/eu_product.json",
@@ -3191,7 +3206,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 638,
-  "total_bytes": 910738981,
+  "file_count": 641,
+  "total_bytes": 914738151,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }
