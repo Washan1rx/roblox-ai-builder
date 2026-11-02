@@ -1,0 +1,17 @@
++{
+  "version": 23,
+  "place": "yamaha1",
+  "front_air_omega_from": 37.2487057628037,
+  "front_air_omega_to": 19.905326313340964,
+  "front_air_duration": 4.8390882999956375,
+  "air_front_omega_monotone": true,
+  "front_contact_omega_after": 42.20712400777885,
+  "max_axle_error": 0.00042869095341302454,
+  "front_extension_forced_in_air": false,
+  "max_rear_drive_load": 0.9764461395158645,
+  "rear_sag_gas_sample": 0.6430977410369078,
+  "rear_sag_coast_sample": 0.6233465511955966,
+  "throttle_pose_joint": "RightHand.RightWrist only; waist throttle term removed",
+  "known_warning": "EditableMesh rear coil visual still unavailable in current experience. Physical rear spring forces and swingarm respond.",
+  "published_to_live_game": false
+}

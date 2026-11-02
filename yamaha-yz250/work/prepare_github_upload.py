@@ -220,4 +220,17 @@ if (root/'outputs/YZ250_REFINEMENT_22/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая физика Roblox',section+'## Предыдущая физика Roblox',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_WHEEL_DYNAMICS_23/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая механика Roblox — версия 23
+
+Колёса вращаются независимо: переднее сохраняет обороты после отрыва, постепенно замедляется и синхронизируется при касании; газ приводит заднее. Убрано принудительное выдвижение передней вилки, газ анимирует только правую кисть, тяга меняет нагрузку задней пружины и положение маятника. Проверено в Play в yamaha1.
+
+- [Описание и ограничения](outputs/YZ250_WHEEL_DYNAMICS_23/README_RU.md)
+- [Установщик](outputs/YZ250_WHEEL_DYNAMICS_23/INSTALL_WHEEL_DYNAMICS_23.luau)
+- [Проверка](outputs/YZ250_WHEEL_DYNAMICS_23/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая доработка Roblox',section+'## Предыдущая доработка Roblox',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
