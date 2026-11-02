@@ -160,4 +160,17 @@ F переключает режим. Газ поднимает нос, торм�
 '''
  readme=readme.replace('## Вилли и подвеска',section+'## Вилли и подвеска',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_RESPONSE_19/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Реакция газа и тормоза — версия 19
+
+Подъём резче от интенсивности газа, опускание быстрее от тормоза и отпускания газа. Накат отделён от движения носа; торможение на дороге мягче, включение F больше не выбирает сниженный предел скорости. Проверены импульс газа, посадка переднего колеса, накат и торможение в обоих режимах.
+
+- [Описание и настройки](outputs/YZ250_RESPONSE_19/README_RU.md)
+- [Установщик](outputs/YZ250_RESPONSE_19/INSTALL_RESPONSE_19.luau)
+- [Проверка](outputs/YZ250_RESPONSE_19/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Управление вилли и исправление вилки',section+'## Управление вилли и исправление вилки',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

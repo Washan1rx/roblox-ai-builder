@@ -1,0 +1,72 @@
+{
+  "version": 19,
+  "place": "Place2",
+  "proportional_model": {
+    "gas_25": 30.500977446089102,
+    "offgas_after_08s": 8.114621696723866,
+    "gas_60": 37.25771213326747,
+    "ready": true,
+    "full_gas_after_04s": 45.85785989042511,
+    "gas_100": 45.85785989042511,
+    "brake_100_after_03s": 17.65298235675265,
+    "brake_25_after_03s": 26.879597995579765
+  },
+  "coast": {
+    "start": 60.21067810058594,
+    "after_1s": 58.16222381591797,
+    "after_2s": 56.01102066040039
+  },
+  "wheelie_road_brake": {
+    "start": 46.7258186340332,
+    "after_1s": 32.30658721923828
+  },
+  "normal_road_brake": {
+    "start": 41.63509750366211,
+    "after_1s": 17.39452362060547,
+    "road_brake": 24
+  },
+  "short_pulse": {
+    "peak": 11.116714149027004,
+    "samples": [
+      {
+        "speed": 18.108633041381836,
+        "angle": 3.777491708756202,
+        "time": 0.6000000000000001
+      },
+      {
+        "speed": 21.624073028564453,
+        "angle": 10.397804579233535,
+        "time": 1
+      },
+      {
+        "speed": 21.2932186126709,
+        "angle": 0,
+        "time": 1.5
+      },
+      {
+        "speed": 20.977813720703125,
+        "angle": 0,
+        "time": 2
+      }
+    ]
+  },
+  "comparison": {
+    "new_off_gas_08s": 8.114621696723866,
+    "old_full_gas_04s": 37.97185847027306,
+    "new_full_gas_04s": 45.85785989042511,
+    "old_off_gas_08s": 30.863250450696405
+  },
+  "ride": {
+    "final_speed": 27.82360076904297,
+    "up_y": 0.9999983906745911,
+    "final_angle": 0,
+    "max_speed": 42.32889175415039,
+    "contacts": 2,
+    "peak_angle": 48.08196655134905
+  },
+  "reverse_verified": true,
+  "console_errors": 0,
+  "max_angle_preserved": 180,
+  "new_cloud_assets_created": false,
+  "place_saved_to_disk": false
+}
