@@ -1551,6 +1551,61 @@
       "sha256": "a17455b8e7c020617ed73523c318e6f71ee179cf07d2f0e414ef723b04a056d6"
     },
     {
+      "path": "outputs/YZ250_LIVERY_34/BUILD.json",
+      "bytes": 513,
+      "sha256": "91efd52e149670cc5ac8ab72272b88ec2bf4cdf08d77a29b17b461d22c0afca7"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/INSTALL_LIVERY_34.luau",
+      "bytes": 1294,
+      "sha256": "1f848776fe185ae8700e3744d62959b57fe61e6e9271b2ff0dc5eb06e2116a82"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/PREVIEW_LEFT.png",
+      "bytes": 611524,
+      "sha256": "6eee0964070a5c82b8aa7dcb9aa470d985d312377b1995bd7cfb1362936cbea5"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/PREVIEW_RIGHT.png",
+      "bytes": 601634,
+      "sha256": "a30842fd0dd0a78c501ebbfb4779ac3c5c9f75cf7d503fdf95f743e937c5a3fc"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/README_RU.md",
+      "bytes": 2951,
+      "sha256": "7f333830b81feb2d2a8ac4b8227a976d1b361c4f6cb90628bcee14559ed5e00a"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/ROBLOX_TEXTURE_IDS.json",
+      "bytes": 144,
+      "sha256": "d70822292a319def3ce1533903c88a4d58454b2db2236e2b2cc9cb277d567231"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/textures/ForkLower_Color_34.png",
+      "bytes": 128722,
+      "sha256": "4a46e3723670627f0471c233ca6a28ad2b69def40104c845c63cc5e565b272bc"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/textures/ForkUpper_Fat_Color_34.png",
+      "bytes": 547267,
+      "sha256": "63e821d9b6763ae7b4cbb9b6b42e6622d5f7065e499745e2864428a59668d880"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/textures/Frame_Color_34.png",
+      "bytes": 1040217,
+      "sha256": "b62541d44e1acc26737d5f90312330a1d219e88c1de8238c7887b0f40bff3cbf"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/VERIFIED.json",
+      "bytes": 466,
+      "sha256": "7676e109eebaf2fbe6cd769c086f7bab905ed4790e26373b8734cb44a803c26c"
+    },
+    {
+      "path": "outputs/YZ250_LIVERY_34/YZ250_LIVERY_34.blend",
+      "bytes": 32717465,
+      "sha256": "7531f251432837c3a04c5c15ac7e895c2ac951131c7f7d639bf354e95d073c9c"
+    },
+    {
       "path": "outputs/YZ250_MOTORCYCLE_STAGE01/build_report.json",
       "bytes": 1131,
       "sha256": "5077bc57a2494571054822a4ee97f78d4a60063dd8f2def0158a32c651eab95c"
@@ -3021,6 +3076,11 @@
       "sha256": "d9bdfdfeb2e7718ef628e8f3885cdfc611df6cd79a35883b41facbea04e3da78"
     },
     {
+      "path": "work/build_livery34.py",
+      "bytes": 5174,
+      "sha256": "976362d17c5bb4ed728cef7658199d88b511d75718ad5f1bdb1b4790a1bf5459"
+    },
+    {
       "path": "work/build_multiview_workspace.py",
       "bytes": 5388,
       "sha256": "48ce534c82463487b93df8ca0e7ac827b5d52989f9237f5ea9779477152472a5"
@@ -3134,6 +3194,11 @@
       "path": "work/check_speed32.client.luau",
       "bytes": 720,
       "sha256": "26e5b2ded94c81ed51e6920aa21a71bef21d54c16a8ade4bc55ca1aba43e3647"
+    },
+    {
+      "path": "work/check_uv34.py",
+      "bytes": 644,
+      "sha256": "d7a70071883ce49f5bce53b10046fda5fe4c838409c9ea1764b6d24ebcf5899a"
     },
     {
       "path": "work/check_wheel_gaps.py",
@@ -3421,6 +3486,11 @@
       "sha256": "26269459b67fd9093cc52e292877b02361e69477e892e65935669517bcdd78d3"
     },
     {
+      "path": "work/inspect_livery34.py",
+      "bytes": 262,
+      "sha256": "e6d47082a8ee84d865eec9dca3180037ea9f1634d037b1e1d300eacbc45dd5de"
+    },
+    {
       "path": "work/inspect_pad_component.py",
       "bytes": 875,
       "sha256": "9f630fb851e8b0b2a138124145f6be4eb2e4b9c65e8c60b466a5d10dede57dfd"
@@ -3512,8 +3582,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 33072,
-      "sha256": "02ea010095479a49885809313e2959a385232c735a6378a73b87304e02e12c95"
+      "bytes": 34175,
+      "sha256": "870a5c8670eebdf4c1a19707d406a737e16902fe6f50551a31af780e7d8ab9f9"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -3609,6 +3679,11 @@
       "path": "work/render_axial09.py",
       "bytes": 523,
       "sha256": "bb480371e76810542f30638b2c482bfb1aec7a80707bd46c550150e22ef8b0bf"
+    },
+    {
+      "path": "work/render_livery34.py",
+      "bytes": 639,
+      "sha256": "7a000b388167f459c607664fad7faf9749d0bdbcc2e925c19aae802997e76e0a"
     },
     {
       "path": "work/render_rebuild_studio.py",
@@ -3866,7 +3941,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 773,
-  "total_bytes": 934502165,
+  "file_count": 788,
+  "total_bytes": 970162184,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

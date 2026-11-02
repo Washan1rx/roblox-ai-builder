@@ -351,4 +351,18 @@ if (root/'outputs/YZ250_RIDER_STABLE_33/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая версия Roblox — 32',section+'## Предыдущая версия Roblox — 32',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_LIVERY_34/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 34: синяя графика YZ 250F
+
+Оформление по скриншоту пользователя: синий пластик и обода, чёрная защита вилки, чёрно-бирюзовые YZ 250F и YAMAHA. Сохранены дорожные колёса и физика версии 33. Мелкие неразборчивые надписи не выдумывались.
+
+- [Описание и ограничения](outputs/YZ250_LIVERY_34/README_RU.md)
+- [Отдельная Blender-копия](outputs/YZ250_LIVERY_34/YZ250_LIVERY_34.blend)
+- [Установщик оформления](outputs/YZ250_LIVERY_34/INSTALL_LIVERY_34.luau)
+- [Проверка](outputs/YZ250_LIVERY_34/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 33',section+'## Предыдущая версия Roblox — 33',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
