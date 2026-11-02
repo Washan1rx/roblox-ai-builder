@@ -270,4 +270,17 @@ if (root/'outputs/YZ250_CHAIN_DIRECTION_27/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Текущая версия Roblox — 26',section+'## Предыдущая версия Roblox — 26',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_STABLE_RIDE_28/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Текущая версия Roblox — 28: стабильная камера и езда
+
+Камера не повторяет вилли и мелкие движения подвески. Колёса вращаются плавно на клиенте, дорожное демпфирование усилено. В контрольном отрезке колебания корпуса по высоте уменьшились примерно на 43%. Проверены разгон, вилли, торможение и восстановление камеры после выхода в yamaha1. Исходная цепь и вращение существующей звезды версии 27 сохранены.
+
+- [Описание и ограничения](outputs/YZ250_STABLE_RIDE_28/README_RU.md)
+- [Установщик](outputs/YZ250_STABLE_RIDE_28/INSTALL_STABLE_RIDE_28.luau)
+- [Проверка](outputs/YZ250_STABLE_RIDE_28/VERIFIED.json)
+
+'''
+ readme=readme.replace('## Текущая версия Roblox — 27',section+'## Предыдущая версия Roblox — 27',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

@@ -1,0 +1,64 @@
+{
+  "version": 28,
+  "savedToRoblox": true,
+  "saveConfirmation": "Saved new changes in yamaha1 to Roblox, 2026-11-02 22:04:07.204",
+  "placeId": 118597069817844,
+  "roadWindow": [
+    3,
+    5.5
+  ],
+  "before": {
+    "y": {
+      "min": 2.5839643478393555,
+      "max": 2.590831756591797,
+      "span": 0.006867408752441406
+    },
+    "vy": {
+      "min": -0.006773192901164293,
+      "max": 0.009195175021886826,
+      "span": 0.01596836792305112
+    },
+    "cy": {
+      "min": 9.928772926330566,
+      "max": 10.317220687866211,
+      "span": 0.38844776153564453
+    },
+    "pitch": {
+      "min": 0.3560504480710266,
+      "max": 1.4195476467157668,
+      "span": 1.0634971986447401
+    }
+  },
+  "after": {
+    "y": {
+      "min": 2.5888407230377197,
+      "max": 2.592780351638794,
+      "span": 0.003939628601074219
+    },
+    "vy": {
+      "min": 0.00130058778449893,
+      "max": 0.0052473582327365875,
+      "span": 0.0039467704482376575
+    },
+    "cy": {
+      "min": 8.014552116394043,
+      "max": 8.014552116394043,
+      "span": 0
+    },
+    "pitch": {
+      "min": 0.14302891214438126,
+      "max": 0.573219367965765,
+      "span": 0.4301904558213837
+    }
+  },
+  "wheelieMaxPitch": 73.61221177157252,
+  "maxAxleError": 0,
+  "cameraType": "Custom",
+  "errors": [],
+  "subject": "Humanoid",
+  "targetExists": false,
+  "limitations": [
+    "Single-client Studio play test; network and mobile testing not performed.",
+    "Existing EditableMesh restriction keeps rear coil mesh static; suspension physics remains active."
+  ]
+}
