@@ -997,13 +997,13 @@
     },
     {
       "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.blend",
-      "bytes": 30773814,
-      "sha256": "0204f6e243c0e9fbd0677c7858c14122cad2b0d3551b6e5a1a021befef4d9b58"
+      "bytes": 30792661,
+      "sha256": "e8c47c3720fa1e04e23df8f431f124fa07bfbfb5424175f7889cedbbfccaf1e8"
     },
     {
       "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.blend1",
-      "bytes": 30749389,
-      "sha256": "0e8ea6c5a6eefcb06e38714a6cc7d8147e89fd7fe352715fb32b71ecc2734e74"
+      "bytes": 30773814,
+      "sha256": "0204f6e243c0e9fbd0677c7858c14122cad2b0d3551b6e5a1a021befef4d9b58"
     },
     {
       "path": "outputs/YZ250_CONTROLS_REPAIR_12/YZ250_SUPERMOTO_CONTROLS_REPAIR_12.fbm/RENTHAL_P275_OFFICIAL_REFERENCE.jpg",
@@ -2091,6 +2091,46 @@
       "sha256": "e25fe1aeeef140f235aaf93d990b714ba21814528ed567f2ceb5b565c2acc61d"
     },
     {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/Controller.server.luau",
+      "bytes": 9353,
+      "sha256": "31a14236fe6982547e1aa476e1faefbe751cd2ddf33e1db5658addcdbcb49b30"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/Input.client.luau",
+      "bytes": 2026,
+      "sha256": "d7bb2ee45b9009b9c3f272536efe6b552a39c375224166e92ac69502ed91a044"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/INSTALL_WHEELIE_SUSPENSION_17.luau",
+      "bytes": 18062,
+      "sha256": "e31f7abffbc6578b885a4823a3b359b089dd30febfc91224f485ace4dbe90617"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/PREVIEW.png",
+      "bytes": 220966,
+      "sha256": "2c9d1fc41f299ebe723be5512f07416bc77a92291db7e6e2dd357a92e23a113d"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/README_RU.md",
+      "bytes": 7337,
+      "sha256": "706e0bae77cd35ae28e39c236cb6568396a525752eba2a51997555d7c9e5eff2"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/ShockVisual.client.luau",
+      "bytes": 3133,
+      "sha256": "37d544cf60e6391dc511d62b5032bada5d563f7053bf5271bf3289a619bc41e0"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/SuspensionConfig.luau",
+      "bytes": 295,
+      "sha256": "7cabbb8a3983b986f3ae2e802e9848b754d340a103c488575a3aad811e4d31d4"
+    },
+    {
+      "path": "outputs/YZ250_WHEELIE_SUSPENSION_17/VERIFIED.json",
+      "bytes": 1889,
+      "sha256": "917ddedbcf069916cb3a04ff1a0c19b70d4c95ec1d38bcc50a1704e2cbff06cd"
+    },
+    {
       "path": "outputs/ГЕОМЕТРИЯ_ЗАПУСК.md",
       "bytes": 4215,
       "sha256": "34df3399e299b9204d45e73369235fd6ce5b3442eb6e3a88a9a474f0ad3b8177"
@@ -2244,6 +2284,11 @@
       "path": "work/build_supermoto.py",
       "bytes": 15809,
       "sha256": "6388328d0dc990a466f96c28cd91b683c2c539920f57b7e11d9e1cebfc7a86eb"
+    },
+    {
+      "path": "work/build_wheelie17.py",
+      "bytes": 9575,
+      "sha256": "ee883e4b6a40dff90713ec7e1647e657574950cb279aacaa5c0202f6cd5e1a06"
     },
     {
       "path": "work/build_wheels.py",
@@ -2486,6 +2531,11 @@
       "sha256": "9f630fb851e8b0b2a138124145f6be4eb2e4b9c65e8c60b466a5d10dede57dfd"
     },
     {
+      "path": "work/inspect_rear17.py",
+      "bytes": 772,
+      "sha256": "42a050d2bb1572f7aad169a660fe55f632a6701e09b24a1e499a6516ce631092"
+    },
+    {
       "path": "work/inspect_renthal_uv.py",
       "bytes": 489,
       "sha256": "81b06bfb081b494cb9432efe0a1dd93315628163286577289ccb5619c98df085"
@@ -2547,8 +2597,8 @@
     },
     {
       "path": "work/prepare_github_upload.py",
-      "bytes": 11562,
-      "sha256": "3981bb8164b9fbb4540426815a094f80fa08ce3a5fb2649616cd23097765b8f1"
+      "bytes": 13059,
+      "sha256": "65257966ad33754a28cb3f0089f8b992b30ed164e595d1c1c6280565d6db2bdf"
     },
     {
       "path": "work/prepare_highdetail.py",
@@ -2891,7 +2941,7 @@
       "sha256": "dd8f159c7f91b7a99ee2dc6f2646cec3ceb0f008f1bdf11b61f372f58adb6f25"
     }
   ],
-  "file_count": 578,
-  "total_bytes": 899629314,
+  "file_count": 588,
+  "total_bytes": 899947491,
   "excluded": "Git clone, Python bytecode caches and temporary gate-test directories"
 }

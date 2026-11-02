@@ -1,0 +1,67 @@
+{
+  "version": 17,
+  "place": "Place2",
+  "dry": {
+    "pitch": 0.00000656195309617486,
+    "velocity": 0.000003814784122369019,
+    "dry": 29.332664489746094,
+    "rear": 0.000001978874206720606,
+    "loaded": 29.332664489746094,
+    "contacts": 2,
+    "height": 2.7919068336486816,
+    "front": -0.000001001358032048926
+  },
+  "loaded": {
+    "pitch": 0.0004970724988477846,
+    "mass": 45.29273986816406,
+    "front": 0.1976124756023338,
+    "rear": 0.1976776434656155,
+    "height": 2.59426212310791,
+    "contacts": 2,
+    "velocity": 0.000024757810024311766
+  },
+  "unloaded": {
+    "seated": false,
+    "mass": 29.332664489746094,
+    "front": -0.0009949342270129458,
+    "rear": 0.001304424883495198,
+    "height": 2.7917520999908447,
+    "contacts": 2
+  },
+  "additional_sag_studs": 0.19764471054077148,
+  "additional_sag_cm": 5.534051895141602,
+  "coil_length_empty_studs": 1.1777184009552002,
+  "coil_length_loaded_studs": 1.134124517440796,
+  "coil_length_after_dismount_studs": 1.1774444580078125,
+  "wheelie_drive": {
+    "peak_horizontal_speed": 66.14013671875,
+    "final_speed": 0.00007984590774867684,
+    "min_front_compression": -0.3499999999999998,
+    "distance": 382.5852966308594,
+    "rear_only_contact": true,
+    "max_heading_change_deg": 21.703400007623355,
+    "peak_pitch": 32.022546117566904,
+    "final_pitch": -0.02436446611260679,
+    "max_rear_compression": 0.6278789577077938,
+    "final_contacts": 2
+  },
+  "landing": {
+    "pitch_degrees": 0.004391858748246934,
+    "speed": 0.000037344674638006836,
+    "contacts": 2
+  },
+  "keys_tested": [
+    "W",
+    "F",
+    "D",
+    "LeftShift",
+    "Space"
+  ],
+  "editable_mesh_status": "Active",
+  "new_cloud_assets_created": false,
+  "physics_assisted": true,
+  "published_game_editable_mesh_setting_required": true,
+  "source_blend_modified": false,
+  "place_saved_to_disk": false,
+  "console_errors": 0
+}

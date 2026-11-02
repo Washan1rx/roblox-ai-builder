@@ -130,4 +130,19 @@ if (root/'outputs/YZ250_STEERING_16/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Посадка водителя',section+'## Посадка водителя',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_WHEELIE_SUSPENSION_17/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Вилли и подвеска — версия 17
+
+F + W поднимают переднее колесо примерно до 32°, A/D сохраняют управляемость, отпускание F и тормоз возвращают мотоцикл на два колеса. Это игровая физика с помощью равновесия. Пружины имеют постоянную жёсткость и демпфирование: текущий водитель добавил около 5,5 см просадки. Вилка, маятник и исходная пружина движутся согласованно. Деформация пружины в опубликованной игре требует доступа Mesh / Image APIs; в Studio проверена.
+
+- [Управление, установка и ограничения](outputs/YZ250_WHEELIE_SUSPENSION_17/README_RU.md)
+- [Установщик](outputs/YZ250_WHEELIE_SUSPENSION_17/INSTALL_WHEELIE_SUSPENSION_17.luau)
+- [Проверка](outputs/YZ250_WHEELIE_SUSPENSION_17/VERIFIED.json)
+
+![Вилли в Studio](outputs/YZ250_WHEELIE_SUSPENSION_17/PREVIEW.png)
+
+'''
+ readme=readme.replace('## Руль, вилка и колесо',section+'## Руль, вилка и колесо',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))
