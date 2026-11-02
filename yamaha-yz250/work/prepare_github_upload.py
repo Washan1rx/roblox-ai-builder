@@ -173,4 +173,20 @@ if (root/'outputs/YZ250_RESPONSE_19/VERIFIED.json').exists():
 '''
  readme=readme.replace('## Управление вилли и исправление вилки',section+'## Управление вилли и исправление вилки',1)
  (target/'README.md').write_text(readme,encoding='utf-8')
+if (root/'outputs/YZ250_BIKELIFE_20/VERIFIED.json').exists():
+ readme=(target/'README.md').read_text(encoding='utf-8')
+ section='''## Настройка по видео Project Bikelife — версия 20
+
+Применена в yamaha1. Быстрый подъём дополнен мягкой зоной высокого баланса, точными импульсами газа/тормоза и боковыми перекладками до 24°. Проверены удержание около 68–70°, накат и опускание переднего колеса. Это настройка по видимому поведению ролика, а не исходный код Project Bikelife.
+
+- [Управление и ограничения](outputs/YZ250_BIKELIFE_20/README_RU.md)
+- [Разбор референса](outputs/YZ250_BIKELIFE_20/REFERENCE_ANALYSIS.md)
+- [Установщик](outputs/YZ250_BIKELIFE_20/INSTALL_BIKELIFE_20.luau)
+- [Проверка](outputs/YZ250_BIKELIFE_20/VERIFIED.json)
+
+![Баланс и перекладка](outputs/YZ250_BIKELIFE_20/PREVIEW.png)
+
+'''
+ readme=readme.replace('## Реакция газа и тормоза',section+'## Реакция газа и тормоза',1)
+ (target/'README.md').write_text(readme,encoding='utf-8')
 print(json.dumps({'files':len(records),'bytes':sum(r['bytes'] for r in records),'target':str(target),'secrets_detected':False}))

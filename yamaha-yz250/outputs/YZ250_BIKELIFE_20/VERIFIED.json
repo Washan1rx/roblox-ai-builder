@@ -1,0 +1,70 @@
+{
+  "version": 20,
+  "place": "yamaha1",
+  "place_id": 118597069817844,
+  "user_confirmed_target": true,
+  "reference": "https://www.youtube.com/watch?v=hbFqgPPoqls",
+  "reference_access": "Viewed in browser, sampled beginning/middle/end and continuous playback; exact inputs not visible",
+  "model_comparison": {
+    "balance_72_after_6s_new": 70.64140078042762,
+    "ready": true,
+    "balance_72_after_6s_old": 0
+  },
+  "drive": {
+    "lean_right": 20.25569161560781,
+    "lean_left": -21.8829791924479,
+    "samples": [
+      {
+        "speed": 64.92800903320312,
+        "angle": 67.56135659581538,
+        "time": 2.4,
+        "contacts": 1
+      },
+      {
+        "speed": 67.27152252197266,
+        "angle": 69.84573176768356,
+        "time": 4.2,
+        "contacts": 1
+      },
+      {
+        "speed": 62.29978942871094,
+        "angle": 69.3701698076123,
+        "time": 6,
+        "contacts": 1
+      },
+      {
+        "speed": 56.5665168762207,
+        "angle": 68.72468987558825,
+        "time": 8.4,
+        "contacts": 1
+      }
+    ],
+    "peak": 70.13296349676362,
+    "distance": 502.0926818847656
+  },
+  "active": {
+    "front": false,
+    "lean": 23.99999196474321,
+    "speed": 67,
+    "angle": 70.58785143885297,
+    "rear": true,
+    "pos": [
+      -308.4375,
+      4.870102405548096,
+      168.40866088867188
+    ]
+  },
+  "landing": {
+    "speed": 32,
+    "angle": 0,
+    "contacts": 2,
+    "up": 0.9999966621398926
+  },
+  "max_angle_numeric_check": 180,
+  "controller_runtime_errors": 0,
+  "known_warning": "EditableMesh disabled in this experience; existing rear coil visual is static; suspension force model remains active",
+  "security_settings_changed": false,
+  "place_saved_to_disk": false,
+  "published_to_live_game": false,
+  "original_blend_modified": false
+}
