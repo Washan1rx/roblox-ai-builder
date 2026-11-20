@@ -1,0 +1,16 @@
+{
+  "title": "Светлячок-Робот",
+  "scenes": [
+    {
+      "narration": "Маленький робот потерялся в темном ночном лесу и не знал, как вернуться домой. Вдруг он увидел яркий светящийся цветок, который стал для него единственным надежным ориентиром.",
+      "image_prompt": "A small cute robot standing alone in a dark forest at night holding a glowing flower."
+    },
+    {
+      "narration": "Робот последовал за мягким сиянием цветка сквозь густые деревья и наконец нашел свой уютный дом. Теперь он знает, что даже в самый темный лес можно найти путь по яркому свету.",
+      "image_prompt": "A small cute robot walking home at night illuminated by the light of a glowing flower."
+    }
+  ],
+  "idea": "Вымышленная добрая история о маленьком роботе, который нашёл светящийся цветок в ночном лесу и вернулся домой по его свету",
+  "target_seconds": 15,
+  "script_model": "qwen3.5:4b"
+}

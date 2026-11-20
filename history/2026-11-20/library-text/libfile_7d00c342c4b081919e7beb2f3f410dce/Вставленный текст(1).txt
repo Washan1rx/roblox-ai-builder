@@ -1,0 +1,732 @@
+========== ai_director.py ==========
+import json
+import urllib.request
+
+idea = "Что будет, если во всем мире отключится электричество?"
+
+prompt = """
+Ты режиссёр 2.5D мультфильмов.
+Преврати идею в одну сцену для Blender.
+
+Верни только JSON без пояснений:
+{
+  "scene_type": "city",
+  "time": "night",
+  "buildings": 5,
+  "streetlights": 2,
+  "characters": 1,
+  "event": "blackout",
+  "duration": 10
+}
+
+Идея: """ + idea
+
+payload = {
+    "model": "shorts-agent",
+    "prompt": prompt,
+    "stream": False, "think": False,
+    "format": "json",
+    "options": {"temperature": 0.2}
+}
+
+req = urllib.request.Request(
+    "http://127.0.0.1:11434/api/generate",
+    data=json.dumps(payload).encode("utf-8"),
+    headers={"Content-Type": "application/json"}
+)
+
+with urllib.request.urlopen(req, timeout=180) as response:
+    result = json.load(response)
+
+print("OLLAMA RESPONSE:", repr(result.get("response", ""))); scene = json.loads(result["response"])
+
+with open("ai_scene.json", "w", encoding="utf-8") as f:
+    json.dump(scene, f, ensure_ascii=False, indent=2)
+
+print("AI SCENE CREATED:")
+print(json.dumps(scene, ensure_ascii=False, indent=2))
+
+
+
+========== auto_voice.py ==========
+
+import json
+import re
+import urllib.request
+from pathlib import Path
+
+import torch
+import soundfile as sf
+
+from huggingface_hub import hf_hub_download
+from f5_tts.model import DiT
+from f5_tts.infer.utils_infer import (
+    load_model,
+    load_vocoder,
+    infer_process,
+    preprocess_ref_audio_text,
+)
+from ruaccent import RUAccent
+
+
+# ==========================================
+# РќРђРЎРўР РћР™РљР
+# ==========================================
+
+OLLAMA_MODEL = "shorts-agent:latest"
+TTS_SPEED = 1.08
+
+# True: РїРµСЂРµРґР°РІР°С‚СЊ F5-TTS С‚РµРєСЃС‚ СЃ СѓРґР°СЂРµРЅРёСЏРјРё.
+# False: РёСЃРїРѕР»СЊР·РѕРІР°С‚СЊ СѓРґР°СЂРµРЅРёСЏ С‚РѕР»СЊРєРѕ РґР»СЏ РїСЂРѕРІРµСЂРєРё,
+# Р° F5-TTS РїРµСЂРµРґР°РІР°С‚СЊ РѕР±С‹С‡РЅС‹Р№ СЂСѓСЃСЃРєРёР№ С‚РµРєСЃС‚.
+USE_ACCENTS_FOR_TTS = False
+
+REFERENCE_AUDIO = "voice_samples/reference_f5.wav"
+REFERENCE_TEXT = "voice_samples/reference_f5.txt"
+
+OUTPUT_AUDIO = "auto_voice.wav"
+OUTPUT_SCRIPT = "auto_script.txt"
+OUTPUT_SUBTITLES = "auto_subtitles.json"
+
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+
+
+# ==========================================
+# 1. РџРћР›РЈР§РђР•Рњ РўР•РњРЈ
+# ==========================================
+
+topic = input("Р’РІРµРґРёС‚Рµ С‚РµРјСѓ РІРёРґРµРѕ: ").strip()
+
+if not topic:
+    raise SystemExit("РћС€РёР±РєР°: С‚РµРјР° РЅРµ СѓРєР°Р·Р°РЅР°.")
+
+print("\nOllama РїРёС€РµС‚ СЃС†РµРЅР°СЂРёР№...")
+
+prompt = (
+    "РўС‹ СЃС†РµРЅР°СЂРёСЃС‚ РїРѕР·РЅР°РІР°С‚РµР»СЊРЅС‹С… YouTube Shorts. "
+    "РќР°РїРёС€Рё РёРЅС‚РµСЂРµСЃРЅС‹Р№ СЃС†РµРЅР°СЂРёР№ РЅР° СЂСѓСЃСЃРєРѕРј СЏР·С‹РєРµ "
+    "РїСЂРёРјРµСЂРЅРѕ РЅР° 55-70 СЃР»РѕРІ. "
+    "РСЃРїРѕР»СЊР·СѓР№ 5-7 РєРѕСЂРѕС‚РєРёС… РїСЂРµРґР»РѕР¶РµРЅРёР№. "
+    "РќР°С‡РЅРё СЃ РёРЅС‚СЂРёРіСѓСЋС‰РµРіРѕ РІРѕРїСЂРѕСЃР°. "
+    "РџРёС€Рё РµСЃС‚РµСЃС‚РІРµРЅРЅРѕ Рё РіСЂР°РјРѕС‚РЅРѕ. "
+    "РСЃРїРѕР»СЊР·СѓР№ РїСЂРѕСЃС‚С‹Рµ СЃР»РѕРІР°, РєРѕС‚РѕСЂС‹Рµ Р»РµРіРєРѕ "
+    "РїСЂРѕРёР·РЅРµСЃС‚Рё РІСЃР»СѓС…. "
+    "РР·Р±РµРіР°Р№ СЃР»РѕР¶РЅС‹С… С‚РµСЂРјРёРЅРѕРІ Рё РґР»РёРЅРЅС‹С… РїСЂРµРґР»РѕР¶РµРЅРёР№. "
+    "РќРµ РёСЃРїРѕР»СЊР·СѓР№ СЃРїРёСЃРєРё, Р·Р°РіРѕР»РѕРІРєРё Рё РїРѕСЏСЃРЅРµРЅРёСЏ. "
+    "Р’РµСЂРЅРё С‚РѕР»СЊРєРѕ С‚РµРєСЃС‚ РґРёРєС‚РѕСЂР°. "
+    "РўРµРјР°: " + topic
+)
+
+payload = json.dumps({
+    "model": OLLAMA_MODEL,
+    "prompt": prompt,
+    "stream": False,
+    "think": False,
+}).encode("utf-8")
+
+request = urllib.request.Request(
+    "http://127.0.0.1:11434/api/generate",
+    data=payload,
+    headers={"Content-Type": "application/json"},
+)
+
+try:
+    with urllib.request.urlopen(
+        request,
+        timeout=300,
+    ) as response:
+        result = json.load(response)
+
+except Exception as error:
+    raise SystemExit(
+        f"РћС€РёР±РєР° РїРѕРґРєР»СЋС‡РµРЅРёСЏ Рє Ollama: {error}"
+    )
+
+script = result.get("response", "").strip()
+
+if not script:
+    raise SystemExit("РћС€РёР±РєР°: Ollama РІРµСЂРЅСѓР»Р° РїСѓСЃС‚РѕР№ СЃС†РµРЅР°СЂРёР№.")
+
+Path(OUTPUT_SCRIPT).write_text(
+    script,
+    encoding="utf-8",
+)
+
+print("\n========== РЎР¦Р•РќРђР РР™ ==========")
+print(script)
+print("==============================\n")
+
+
+# ==========================================
+# 2. Р РђР—Р‘РР’РђР•Рњ РќРђ РџР Р•Р”Р›РћР–Р•РќРРЇ
+# ==========================================
+
+sentences = [
+    s.strip()
+    for s in re.split(r"(?<=[.!?])\s+", script)
+    if s.strip()
+]
+
+if not sentences:
+    raise SystemExit("РќРµ СѓРґР°Р»РѕСЃСЊ СЂР°Р·РґРµР»РёС‚СЊ СЃС†РµРЅР°СЂРёР№.")
+
+print("РџСЂРµРґР»РѕР¶РµРЅРёР№:", len(sentences))
+
+
+# ==========================================
+# 3. Р—РђР“Р РЈР–РђР•Рњ RUACCENT
+# ==========================================
+
+print("\nР—Р°РіСЂСѓР¶Р°СЋ СЃР»РѕРІР°СЂСЊ СѓРґР°СЂРµРЅРёР№...")
+
+accentizer = None
+
+try:
+    accentizer = RUAccent()
+    accentizer.load(
+        omograph_model_size="turbo",
+        use_dictionary=True,
+    )
+    print("RUAccent РіРѕС‚РѕРІ.")
+
+except Exception as error:
+    print("РџСЂРµРґСѓРїСЂРµР¶РґРµРЅРёРµ: RUAccent РЅРµРґРѕСЃС‚СѓРїРµРЅ:", error)
+    print("РџСЂРѕРґРѕР»Р¶Р°СЋ Р±РµР· Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРёС… СѓРґР°СЂРµРЅРёР№.")
+
+
+# ==========================================
+# 4. Р—РђР“Р РЈР–РђР•Рњ F5-TTS
+# ==========================================
+
+print("\nРЈСЃС‚СЂРѕР№СЃС‚РІРѕ:", DEVICE)
+print("Р—Р°РіСЂСѓР¶Р°СЋ ESpeech-TTS...")
+
+repo = "ESpeech/ESpeech-TTS-1_podcaster"
+
+checkpoint = hf_hub_download(
+    repo_id=repo,
+    filename="espeech_tts_podcaster.pt",
+)
+
+vocab = hf_hub_download(
+    repo_id=repo,
+    filename="vocab.txt",
+)
+
+model = load_model(
+    DiT,
+    dict(
+        dim=1024,
+        depth=22,
+        heads=16,
+        ff_mult=2,
+        text_dim=512,
+        conv_layers=4,
+    ),
+    checkpoint,
+    vocab_file=vocab,
+    device=DEVICE,
+)
+
+vocoder = load_vocoder(device=DEVICE)
+
+
+# ==========================================
+# 5. РџРћР”Р“РћРўРђР’Р›РР’РђР•Рњ Р“РћР›РћРЎ
+# ==========================================
+
+if not Path(REFERENCE_AUDIO).exists():
+    raise SystemExit(
+        f"РќРµ РЅР°Р№РґРµРЅ РіРѕР»РѕСЃРѕРІРѕР№ РѕР±СЂР°Р·РµС†: {REFERENCE_AUDIO}"
+    )
+
+if not Path(REFERENCE_TEXT).exists():
+    raise SystemExit(
+        f"РќРµ РЅР°Р№РґРµРЅР° СЂР°СЃС€РёС„СЂРѕРІРєР°: {REFERENCE_TEXT}"
+    )
+
+ref_text = Path(REFERENCE_TEXT).read_text(
+    encoding="utf-8-sig",
+).strip()
+
+ref_audio, ref_text = preprocess_ref_audio_text(
+    REFERENCE_AUDIO,
+    ref_text,
+)
+
+
+# ==========================================
+# 6. РћР—Р’РЈР§РР’РђР•Рњ РЎР¦Р•РќРђР РР™
+# ==========================================
+
+audio_parts = []
+subtitles = []
+
+current_time = 0.0
+sample_rate = None
+
+for i, sentence in enumerate(sentences, start=1):
+
+    print(f"\n[{i}/{len(sentences)}]")
+    print("РўРµРєСЃС‚:", sentence)
+
+    accented_sentence = sentence
+
+    if accentizer is not None:
+        try:
+            accented_sentence = accentizer.process_all(
+                sentence
+            )
+            print("РЈРґР°СЂРµРЅРёСЏ:", accented_sentence)
+
+        except Exception as error:
+            print("РћС€РёР±РєР° РѕР±СЂР°Р±РѕС‚РєРё СѓРґР°СЂРµРЅРёР№:", error)
+
+    # РќРµ РІСЃРµ F5-TTS РјРѕРґРµР»Рё РїСЂР°РІРёР»СЊРЅРѕ
+    # РІРѕСЃРїСЂРёРЅРёРјР°СЋС‚ СЃРїРµС†РёР°Р»СЊРЅС‹Рµ СЃРёРјРІРѕР»С‹ СѓРґР°СЂРµРЅРёСЏ.
+    # РџРѕСЌС‚РѕРјСѓ РїРѕ СѓРјРѕР»С‡Р°РЅРёСЋ РїРµСЂРµРґР°С‘Рј РѕР±С‹С‡РЅС‹Р№ С‚РµРєСЃС‚.
+    tts_text = (
+        accented_sentence
+        if USE_ACCENTS_FOR_TTS
+        else sentence
+    )
+
+    print("Р“РµРЅРµСЂРёСЂСѓСЋ РѕР·РІСѓС‡РєСѓ...")
+
+    audio, sr, _ = infer_process(
+        ref_audio,
+        ref_text,
+        tts_text,
+        model,
+        vocoder,
+
+========== generate_f5_working.py ==========
+
+import torch
+import soundfile as sf
+
+from huggingface_hub import hf_hub_download
+from f5_tts.model import DiT
+from f5_tts.infer.utils_infer import (
+    load_model,
+    load_vocoder,
+    infer_process,
+    preprocess_ref_audio_text,
+)
+
+print("GPU:", torch.cuda.get_device_name(0))
+
+repo = "ESpeech/ESpeech-TTS-1_podcaster"
+
+checkpoint = hf_hub_download(
+    repo_id=repo,
+    filename="espeech_tts_podcaster.pt"
+)
+
+vocab = hf_hub_download(
+    repo_id=repo,
+    filename="vocab.txt"
+)
+
+print("Loading model...")
+
+model = load_model(
+    DiT,
+    dict(
+        dim=1024,
+        depth=22,
+        heads=16,
+        ff_mult=2,
+        text_dim=512,
+        conv_layers=4,
+    ),
+    checkpoint,
+    vocab_file=vocab,
+    device="cuda",
+)
+
+vocoder = load_vocoder(device="cuda")
+
+ref_audio = "voice_samples/reference_f5.wav"
+
+with open(
+    "voice_samples/reference_f5.txt",
+    "r",
+    encoding="utf-8-sig",
+) as f:
+    ref_text = f.read().strip()
+
+ref_audio, ref_text = preprocess_ref_audio_text(
+    ref_audio,
+    ref_text
+)
+
+text = (
+    "А вы задумывались, что произойдёт, "
+    "если во всём мире внезапно отключится электричество?"
+)
+
+print("Generating Russian voice...")
+
+audio, sr, _ = infer_process(
+    ref_audio,
+    ref_text,
+    text,
+    model,
+    vocoder,
+    speed=1.08,
+    device="cuda",
+)
+
+sf.write("f5_retest.wav", audio, sr)
+
+print("DONE: f5_retest.wav")
+
+
+========== make_short.py ==========
+
+import json
+import math
+import subprocess
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+import soundfile as sf
+
+# ====================================
+# РќРђРЎРўР РћР™РљР
+# ====================================
+
+WIDTH = 540
+HEIGHT = 960
+FPS = 24
+
+AUDIO = "auto_voice.wav"
+SUBTITLES = "auto_subtitles.json"
+OUTPUT = "first_short.mp4"
+
+FONT_PATH = r"C:\Windows\Fonts\arialbd.ttf"
+
+# ====================================
+# РџР РћР’Р•Р РљРђ Р¤РђР™Р›РћР’
+# ====================================
+
+for filename in (AUDIO, SUBTITLES):
+    if not Path(filename).exists():
+        raise SystemExit(f"РќРµ РЅР°Р№РґРµРЅ С„Р°Р№Р»: {filename}")
+
+audio, sample_rate = sf.read(AUDIO)
+duration = len(audio) / sample_rate
+
+subtitles = json.loads(
+    Path(SUBTITLES).read_text(encoding="utf-8")
+)
+
+font = ImageFont.truetype(FONT_PATH, 36)
+small_font = ImageFont.truetype(FONT_PATH, 24)
+
+# ====================================
+# РџРћР”Р“РћРўРћР’РљРђ РЎР¦Р•Рќ
+# ====================================
+
+buildings = [
+    (0, 340, 120, 600),
+    (110, 250, 145, 690),
+    (250, 380, 110, 570),
+    (350, 210, 190, 750),
+]
+
+def wrap_text(draw, text, font, max_width):
+    words = text.split()
+    lines = []
+    current = ""
+
+    for word in words:
+        test = (current + " " + word).strip()
+
+        if draw.textbbox((0, 0), test, font=font)[2] <= max_width:
+            current = test
+        else:
+            if current:
+                lines.append(current)
+            current = word
+
+    if current:
+        lines.append(current)
+
+    return lines
+
+def current_subtitle(t):
+    for item in subtitles:
+        if item["start"] <= t < item["end"]:
+            return item["text"]
+    return ""
+
+def draw_scene(t):
+    img = Image.new("RGB", (WIDTH, HEIGHT), (12, 17, 35))
+    draw = ImageDraw.Draw(img)
+
+    blackout_time = duration * 0.4
+    lights_on = t < blackout_time
+
+    # РќРµР±Рѕ
+    if lights_on:
+        draw.rectangle((0, 0, WIDTH, 600), fill=(20, 32, 65))
+    else:
+        draw.rectangle((0, 0, WIDTH, 600), fill=(7, 10, 22))
+
+    # Р›СѓРЅР°
+    draw.ellipse((390, 100, 465, 175), fill=(230, 235, 250))
+
+    # Р—РґР°РЅРёСЏ СЃ РґРІРёР¶РµРЅРёРµРј РєР°РјРµСЂС‹
+    offset = int(math.sin(t * 0.25) * 16)
+
+    for i, (x, y, w, h) in enumerate(buildings):
+        x += offset
+        draw.rectangle(
+            (x, y, x + w, y + h),
+            fill=(36 + i * 5, 42 + i * 5, 62 + i * 5),
+        )
+
+        for wx in range(x + 18, x + w - 10, 32):
+            for wy in range(y + 30, y + h - 20, 55):
+                color = (255, 208, 92) if lights_on else (15, 19, 32)
+                draw.rectangle(
+                    (wx, wy, wx + 14, wy + 22),
+                    fill=color,
+                )
+
+    # Р”РѕСЂРѕРіР°
+    draw.rectangle((0, 790, WIDTH, HEIGHT), fill=(18, 23, 36))
+
+    for x in range(-100, WIDTH + 100, 130):
+        road_x = int(x - (t * 30) % 130)
+        draw.rectangle(
+            (road_x, 875, road_x + 65, 883),
+            fill=(170, 175, 185),
+        )
+
+    # РЈР»РёС‡РЅС‹Р№ С„РѕРЅР°СЂСЊ
+    draw.line((90, 790, 90, 520), fill=(110, 120, 140), width=9)
+    draw.line((90, 520, 170, 520), fill=(110, 120, 140), width=8)
+
+    if lights_on:
+        draw.ellipse((145, 510, 190, 535), fill=(255, 220, 115))
+
+    # Р—Р°РіРѕР»РѕРІРѕРє
+    draw.text(
+        (WIDTH // 2, 60),
+        "РњРР  Р‘Р•Р— Р­Р›Р•РљРўР РР§Р•РЎРўР’Рђ",
+        font=small_font,
+        anchor="mm",
+        fill=(245, 245, 255),
+        stroke_width=1,
+        stroke_fill=(0, 0, 0),
+    )
+
+    # РЎСѓР±С‚РёС‚СЂС‹
+    subtitle = current_subtitle(t)
+
+    if subtitle:
+        lines = wrap_text(draw, subtitle, font, WIDTH - 65)
+        lines = lines[:5]
+
+        line_height = 48
+        start_y = 680 - len(lines) * line_height // 2
+
+        for i, line in enumerate(lines):
+            draw.text(
+                (WIDTH // 2, start_y + i * line_height),
+                line,
+                font=font,
+                anchor="mm",
+                fill=(255, 255, 255),
+                stroke_width=4,
+                stroke_fill=(0, 0, 0),
+            )
+
+    return img
+
+# ====================================
+# РЎРћР—Р”РђРЃРњ MP4 Р§Р•Р Р•Р— FFMPEG
+# ====================================
+
+command = [
+    "ffmpeg",
+    "-y",
+    "-f", "rawvideo",
+    "-vcodec", "rawvideo",
+    "-s", f"{WIDTH}x{HEIGHT}",
+    "-pix_fmt", "rgb24",
+    "-r", str(FPS),
+    "-i", "-",
+    "-i", AUDIO,
+    "-c:v", "libx264",
+    "-preset", "veryfast",
+    "-crf", "20",
+    "-pix_fmt", "yuv420p",
+    "-c:a", "aac",
+    "-b:a", "192k",
+    "-shortest",
+    OUTPUT,
+]
+
+print(f"РЎРѕР·РґР°СЋ РІРёРґРµРѕ: {duration:.1f} СЃРµРє.")
+
+process = subprocess.Popen(
+    command,
+    stdin=subprocess.PIPE,
+    stderr=subprocess.DEVNULL,
+)
+
+try:
+    total_frames = math.ceil(duration * FPS)
+
+    for frame in range(total_frames):
+        t = frame / FPS
+        img = draw_scene(t)
+        process.stdin.write(img.tobytes())
+
+        if frame % FPS == 0:
+            print(f"РћР±СЂР°Р±РѕС‚Р°РЅРѕ: {int(t)} / {int(duration)} СЃРµРє.")
+
+except BrokenPipeError:
+    print("FFmpeg Р·Р°РІРµСЂС€РёР»СЃСЏ СЂР°РЅСЊС€Рµ РІСЂРµРјРµРЅРё.")
+
+finally:
+    process.stdin.close()
+    result = process.wait()
+
+if result != 0:
+    raise SystemExit("РћС€РёР±РєР° СЃРѕР·РґР°РЅРёСЏ РІРёРґРµРѕ С‡РµСЂРµР· FFmpeg.")
+
+print("Р“РћРўРћР’Рћ:", OUTPUT)
+
+========== animation_engine.py ==========
+import json
+import math
+import subprocess
+from pathlib import Path
+from PIL import Image, ImageDraw
+
+W, H = 576, 1024
+FPS = 24
+
+def render(scene, output="cartoon.mp4"):
+    duration = float(scene.get("duration", 10))
+    frames = int(duration * FPS)
+    blackout = float(scene.get("blackout_at", 5))
+    buildings = scene.get("buildings", 5)
+    buildings = max(1, min(8, int(buildings)))
+
+    cmd = [
+        "ffmpeg", "-y", "-loglevel", "error",
+        "-f", "rawvideo", "-vcodec", "rawvideo",
+        "-s", f"{W}x{H}", "-pix_fmt", "rgb24",
+        "-r", str(FPS), "-i", "-",
+        "-an", "-c:v", "libx264", "-preset", "ultrafast",
+        "-pix_fmt", "yuv420p", output
+    ]
+
+    process = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+
+    try:
+        for frame in range(frames):
+            t = frame / FPS
+            lights_on = t < blackout
+
+            img = Image.new("RGB", (W, H), (9, 16, 38))
+            d = ImageDraw.Draw(img)
+
+            # Moon
+            d.ellipse((420, 90, 490, 160), fill=(220, 225, 240))
+
+            # Buildings
+            for i in range(buildings):
+                x = i * 110 - 25
+                top = 330 + (i * 71) % 190
+                d.rectangle((x, top, x + 100, 780),
+                            fill=(34, 43, 66))
+
+                for wy in range(top + 30, 750, 65):
+                    for wx in range(x + 15, x + 95, 35):
+                        color = (255, 207, 85) if lights_on else (16, 24, 39)
+                        d.rectangle((wx, wy, wx + 18, wy + 28),
+                                    fill=color)
+
+            # Road
+            d.rectangle((0, 780, W, H), fill=(31, 35, 49))
+            d.rectangle((0, 780, W, 810), fill=(90, 91, 102))
+
+            # Streetlights
+            for x in (90, 490):
+                d.line((x, 780, x, 550), fill=(100, 105, 120), width=9)
+                d.line((x, 550, x + 42, 550), fill=(100, 105, 120), width=7)
+                lamp = (255, 220, 90) if lights_on else (38, 42, 53)
+                d.ellipse((x + 27, 540, x + 57, 565), fill=lamp)
+
+            # Walking character
+            cx = 280 + int(math.sin(t * 0.8) * 60)
+            cy = 735 + int(abs(math.sin(t * 8)) * 4)
+            step = math.sin(t * 9)
+
+            # Legs
+            d.line((cx, cy + 90, cx - 17 + int(step * 16), cy + 150),
+                   fill=(55, 95, 155), width=16)
+            d.line((cx, cy + 90, cx + 17 - int(step * 16), cy + 150),
+                   fill=(55, 95, 155), width=16)
+
+            # Body
+            d.rounded_rectangle((cx - 27, cy, cx + 27, cy + 100),
+                                radius=12, fill=(45, 130, 215))
+
+            # Arms
+            d.line((cx - 23, cy + 15, cx - 35 - int(step * 15), cy + 75),
+                   fill=(230, 175, 125), width=13)
+            d.line((cx + 23, cy + 15, cx + 35 + int(step * 15), cy + 75),
+                   fill=(230, 175, 125), width=13)
+
+            # Head
+            d.ellipse((cx - 34, cy - 65, cx + 34, cy + 3),
+                      fill=(239, 185, 137))
+            d.ellipse((cx - 15, cy - 36, cx - 9, cy - 29), fill="black")
+            d.ellipse((cx + 9, cy - 36, cx + 15, cy - 29), fill="black")
+
+            # Blackout reaction
+            if not lights_on:
+                d.ellipse((cx - 17, cy - 38, cx - 7, cy - 25),
+                          fill="white")
+                d.ellipse((cx + 7, cy - 38, cx + 17, cy - 25),
+                          fill="white")
+                d.ellipse((cx - 13, cy - 34, cx - 9, cy - 29),
+                          fill="black")
+                d.ellipse((cx + 11, cy - 34, cx + 15, cy - 29),
+                          fill="black")
+                d.ellipse((cx - 6, cy - 15, cx + 6, cy + 1),
+                          fill=(60, 30, 40))
+
+            process.stdin.write(img.tobytes())
+
+        process.stdin.close()
+        result = process.wait()
+        if result != 0:
+            raise RuntimeError(f"FFmpeg exited with code {result}")
+
+        print(f"VIDEO READY: {Path(output).resolve()}")
+
+    except Exception:
+        if process.stdin and not process.stdin.closed:
+            process.stdin.close()
+        process.kill()
+        process.wait()
+        raise
+
+
+if __name__ == "__main__":
+    scene_path = Path("scene.json")
+    if scene_path.exists():
+        scene = json.loads(scene_path.read_text(encoding="utf-8-sig"))
+    else:
+        scene = {"duration": 10, "blackout_at": 5, "buildings": 5}
+
+    render(scene)

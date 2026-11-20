@@ -1,0 +1,52 @@
+Synthesizing Russian narration on CPU...
+Narration: 3.22s; generated in 2.77s
+Recognizing words on CPU (int8)...
+{
+  "duration": 3.215963718820862,
+  "tts_seconds": 2.769127900002786,
+  "recognition_seconds": 2.4325833000002604,
+  "recognized_text": "Это работает так же, как зеркало в темноте.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "text": "Это"
+    },
+    {
+      "start": 0.24,
+      "end": 0.72,
+      "text": "работает"
+    },
+    {
+      "start": 0.72,
+      "end": 1.12,
+      "text": "так"
+    },
+    {
+      "start": 1.12,
+      "end": 1.34,
+      "text": "же,"
+    },
+    {
+      "start": 1.7,
+      "end": 1.86,
+      "text": "как"
+    },
+    {
+      "start": 1.86,
+      "end": 2.32,
+      "text": "зеркало"
+    },
+    {
+      "start": 2.32,
+      "end": 2.38,
+      "text": "в"
+    },
+    {
+      "start": 2.38,
+      "end": 2.86,
+      "text": "темноте."
+    }
+  ]
+}
+Finished: C:\Users\vladr\Documents\Codex\2026-11-07\referenced-chatgpt-conversation-this-is-an\outputs\auto-demo\scene-02\speech

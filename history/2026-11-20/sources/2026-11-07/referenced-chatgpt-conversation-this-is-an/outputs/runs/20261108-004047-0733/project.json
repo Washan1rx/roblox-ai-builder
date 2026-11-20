@@ -1,0 +1,20 @@
+{
+  "title": "Без интернета: мир в тишине",
+  "scenes": [
+    {
+      "narration": "Представьте себе город, где молчат экраны и не работают сети. Люди выходят на улицу, чтобы найти ответы друг у друга.",
+      "image_prompt": "A quiet city street at dusk with people talking in small groups and empty smartphone screens reflecting the sunset, realistic cinematic photography, vertical composition, no text, no collage"
+    },
+    {
+      "narration": "Магазины закрываются без онлайн-заказов, а новости приходят только через газеты. Общество возвращается к прямым и живым разговорам.",
+      "image_prompt": "An old newspaper seller standing on a corner while customers read physical papers in a bustling market, realistic cinematic photography, vertical composition, no text, no collage"
+    },
+    {
+      "narration": "Вечером семьи собираются за одним столом без гаджетов. Мысль о цифровом мире кажется теперь лишь далёкой легендой.",
+      "image_prompt": "A cozy living room at night with a family gathered around a wooden table reading books, realistic cinematic photography, vertical composition, no text, no collage"
+    }
+  ],
+  "idea": "Что будет, если исчезнет интернет?",
+  "target_seconds": 15,
+  "script_model": "qwen3.5:4b"
+}

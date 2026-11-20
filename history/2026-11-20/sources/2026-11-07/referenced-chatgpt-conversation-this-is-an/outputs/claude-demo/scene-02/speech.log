@@ -1,0 +1,85 @@
+Synthesizing Russian narration on CPU...
+Narration: 3.27s; generated in 2.73s
+Recognizing words on CPU (int8)...
+{
+  "duration": 3.274013605442177,
+  "tts_seconds": 2.729858400001831,
+  "recognition_seconds": 2.426260200001707,
+  "recognized_text": "Он нашел светящийся цветок и стал счастлив.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.18,
+      "text": "Он"
+    },
+    {
+      "start": 0.18,
+      "end": 0.54,
+      "text": "нашел"
+    },
+    {
+      "start": 0.54,
+      "end": 1.24,
+      "text": "светящийся"
+    },
+    {
+      "start": 1.24,
+      "end": 1.76,
+      "text": "цветок"
+    },
+    {
+      "start": 1.76,
+      "end": 2.2,
+      "text": "и"
+    },
+    {
+      "start": 2.2,
+      "end": 2.44,
+      "text": "стал"
+    },
+    {
+      "start": 2.44,
+      "end": 3.02,
+      "text": "счастлив."
+    }
+  ],
+  "asr_words": [
+    {
+      "start": 0.0,
+      "end": 0.18,
+      "text": "Он"
+    },
+    {
+      "start": 0.18,
+      "end": 0.54,
+      "text": "нашел"
+    },
+    {
+      "start": 0.54,
+      "end": 1.24,
+      "text": "светящийся"
+    },
+    {
+      "start": 1.24,
+      "end": 1.76,
+      "text": "цветок"
+    },
+    {
+      "start": 1.76,
+      "end": 2.2,
+      "text": "и"
+    },
+    {
+      "start": 2.2,
+      "end": 2.44,
+      "text": "стал"
+    },
+    {
+      "start": 2.44,
+      "end": 3.02,
+      "text": "счастлив."
+    }
+  ],
+  "subtitle_method": "source_text_with_approximate_asr_timings"
+}
+Finished: C:\Users\vladr\Documents\Codex\2026-11-07\referenced-chatgpt-conversation-this-is-an\outputs\claude-demo\scene-02\speech

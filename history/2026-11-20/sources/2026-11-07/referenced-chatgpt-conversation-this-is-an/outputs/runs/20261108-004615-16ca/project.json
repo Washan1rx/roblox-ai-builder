@@ -1,0 +1,16 @@
+{
+  "title": "Городской кот",
+  "scenes": [
+    {
+      "narration": "Маленький рыжий кот уверенно шагает по влажной асфальтной дороге в дождливый вечер.",
+      "image_prompt": "A small orange cat walking confidently on a wet asphalt road during a rainy evening, realistic cinematic photography, vertical composition, no text"
+    },
+    {
+      "narration": "Собака с мокрой шерстью смотрит вверх и ждет своего владельца в темном дворе.",
+      "image_prompt": "A dog with wet fur looking up and waiting for its owner in a dark courtyard, realistic cinematic photography, vertical composition, no text"
+    }
+  ],
+  "idea": "Кот гуляет по городу",
+  "target_seconds": 10,
+  "script_model": "qwen3.5:4b"
+}

@@ -1,0 +1,1614 @@
+{
+  "note": "Binary assets remain at listed source paths; this manifest is not a byte backup.",
+  "assets": [
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-03\\cl\\outputs\\Place1-AutoRecovery-2026-11-03.rbxl",
+      "relative": "2026-11-03/cl/outputs/Place1-AutoRecovery-2026-11-03.rbxl",
+      "size": 1635953,
+      "ext": ".rbxl",
+      "sha256": "789ff34adae3cf1f61dfbeac4745c18394dd3e01b394727f07bd3108884ecc4e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-03\\new-chat\\work\\references\\ebm-circuit.jpg",
+      "relative": "2026-11-03/new-chat/work/references/ebm-circuit.jpg",
+      "size": 130495,
+      "ext": ".jpg",
+      "sha256": "7b6c0d9d4beba05bc1569325d921a79897e5f2b0b86b9221abd2e4d47b595d7e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-03\\new-chat\\work\\references\\hiroshima-dimensions.jpg",
+      "relative": "2026-11-03/new-chat/work/references/hiroshima-dimensions.jpg",
+      "size": 377051,
+      "ext": ".jpg",
+      "sha256": "0e0f134b4daa256e561660e7c35e9ce86cf07d3806fe7e9f99cf8caec5b95d7d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-03\\new-chat\\work\\references\\hiroshima-frlegends.jpg",
+      "relative": "2026-11-03/new-chat/work/references/hiroshima-frlegends.jpg",
+      "size": 104616,
+      "ext": ".jpg",
+      "sha256": "488caf268f57fde3e24486ba73139aabdf4da78b0222175a907e0024aa839783",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-03\\new-chat\\work\\references\\hiroshima-gameplay.png",
+      "relative": "2026-11-03/new-chat/work/references/hiroshima-gameplay.png",
+      "size": 365832,
+      "ext": ".png",
+      "sha256": "5ad53353163e396d1d746d085a3ff32fc5b5306e25f55003bf1068515cf575ea",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-03\\new-chat\\work\\references\\hiroshima-overview.jpg",
+      "relative": "2026-11-03/new-chat/work/references/hiroshima-overview.jpg",
+      "size": 356181,
+      "ext": ".jpg",
+      "sha256": "4869e2e58605104bcebb16018c67159b4bed678c55033f3629728897dc1f1979",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-03\\new-chat\\work\\references\\school-course.jpg",
+      "relative": "2026-11-03/new-chat/work/references/school-course.jpg",
+      "size": 119990,
+      "ext": ".jpg",
+      "sha256": "aca466c9e9f1aa0f851424270105c1ccfb94e1569a6344f0fa8d04da98e33520",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\outputs\\YZ250_Physics.zip",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/outputs/YZ250_Physics.zip",
+      "size": 12928,
+      "ext": ".zip",
+      "sha256": "b2126631079e48e57635f7ab86da91414d8ee02882e25df6eb3dd4393f6abfa3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\brakebounce0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/brakebounce0.jpg",
+      "size": 186509,
+      "ext": ".jpg",
+      "sha256": "2a95f27df3ccf8d5bb9d4cf68633ba896d9eb0bcd25296f1d39b11323d1ef5f4",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip0.jpg",
+      "size": 303261,
+      "ext": ".jpg",
+      "sha256": "4f193529272f762c4e044950d1c0dd1302021e079153bdb775b70872bd58f2ae",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip1.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip1.jpg",
+      "size": 308623,
+      "ext": ".jpg",
+      "sha256": "975ad240113b279960f74555ac792b069d1d60abfdf85427aa7dda649c7724fd",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip10.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip10.jpg",
+      "size": 282598,
+      "ext": ".jpg",
+      "sha256": "1ce0ac8a8ee0f6636f18c4cfb8ff3f9a68dc46b81e58f2f5b9e70d97f95d2360",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip11.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip11.jpg",
+      "size": 323825,
+      "ext": ".jpg",
+      "sha256": "b7e8c4b7239285992515c1619a27fc9485c6fd77f37938fc662f7a26d5be7902",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip12.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip12.jpg",
+      "size": 283353,
+      "ext": ".jpg",
+      "sha256": "128371958c2d2ed0c6d8b883f952b1528b4f9e50aab779a916dd5519dafca2b7",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip13.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip13.jpg",
+      "size": 294169,
+      "ext": ".jpg",
+      "sha256": "592d4e55e013e235ef2d5a03225fa980fb81edca5aa2ce8db51974f09232afed",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip14.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip14.jpg",
+      "size": 278388,
+      "ext": ".jpg",
+      "sha256": "610f30eeaf92486ead85bd18f726a020537cba78f2558eebe74d42eb3ad408d9",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip2.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip2.jpg",
+      "size": 282347,
+      "ext": ".jpg",
+      "sha256": "4691c0f1c8a5b7144378fcc06dd31b800841b2ca85cc6474a89a428c52d28a1c",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip3.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip3.jpg",
+      "size": 324178,
+      "ext": ".jpg",
+      "sha256": "aeb4883c9282d7cd204d0250086fbd7bdc27fb70f8bede9ae80852f5e3fca353",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip4.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip4.jpg",
+      "size": 292839,
+      "ext": ".jpg",
+      "sha256": "1f17ced681deff1e45b0e8387be0ac77a471fb3e358318afc04fdd4742b04aad",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip5.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip5.jpg",
+      "size": 293004,
+      "ext": ".jpg",
+      "sha256": "e6b0b0aef34a9971d04269b55b437410fe860d5e14017482c531002eea2ccbbb",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip6.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip6.jpg",
+      "size": 278372,
+      "ext": ".jpg",
+      "sha256": "03a5538c3d7ee73d36c0050d5e34d2b575f89642a60fb3894d02f1556f788284",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip7.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip7.jpg",
+      "size": 284865,
+      "ext": ".jpg",
+      "sha256": "1fc05eb923d35edc81a641390a80ae77950cea2ce23402ffa9d1b2ce5ae7aa44",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip8.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip8.jpg",
+      "size": 298524,
+      "ext": ".jpg",
+      "sha256": "0856b806bd6dbf847312b8b84787a8d7771947b3e72c26bf06628efd2cfd5a77",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\clip9.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/clip9.jpg",
+      "size": 305606,
+      "ext": ".jpg",
+      "sha256": "00f173aa99d35ee8d60ebbc7532764d90b9cb09a2ecfc4755a2aa1eeb8800699",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\compare0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/compare0.jpg",
+      "size": 179571,
+      "ext": ".jpg",
+      "sha256": "7e97880f59d2cbc3ec22399038aa71b6c78459b52d762e842bd3ae66a676a00d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\compare1.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/compare1.jpg",
+      "size": 279309,
+      "ext": ".jpg",
+      "sha256": "a0eaf69149c2cb8ca166d009a9aebc60eb229986da62c5474d25cd89be30dd20",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\frames0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/frames0.jpg",
+      "size": 322884,
+      "ext": ".jpg",
+      "sha256": "77dc60b9387f38071ce7b88319478cda5817c2109020e5fc760da0a752ebdc1f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\frames12.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/frames12.jpg",
+      "size": 301914,
+      "ext": ".jpg",
+      "sha256": "bcdc1cb0315fe81826716e4edf34930f1c8da504c5be9a21340e53d96a8b7270",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\frames24.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/frames24.jpg",
+      "size": 344664,
+      "ext": ".jpg",
+      "sha256": "ebaeefc05d02c51d79158134a965377b6a9860c0277babfcd69a97528ccd114f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\landing0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/landing0.jpg",
+      "size": 195587,
+      "ext": ".jpg",
+      "sha256": "cfc010128e4f7bf298e418fcfa8a0f39ab6e686b09c1168c71601d66c0c52e07",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\latest0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/latest0.jpg",
+      "size": 181137,
+      "ext": ".jpg",
+      "sha256": "56dac11421e6a5b46f6df56b5f9f69b1b9eab9881b1d204c6b17eafe2fb3d1ac",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\latest1.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/latest1.jpg",
+      "size": 293588,
+      "ext": ".jpg",
+      "sha256": "30b53469931570faa7fb9fa9bb6e61a7b8bb8a87fcecc4666b7316821788a41d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\lift0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/lift0.jpg",
+      "size": 197587,
+      "ext": ".jpg",
+      "sha256": "9f85faacc5b7225fd90143ba43f4ddf1e24228ab359059c8a2ca494d9ee22665",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-05\\referenced-chatgpt-conversation-this-is-an\\work\\penetration0.jpg",
+      "relative": "2026-11-05/referenced-chatgpt-conversation-this-is-an/work/penetration0.jpg",
+      "size": 188599,
+      "ext": ".jpg",
+      "sha256": "ca5652ccf8a7c52bbd65b613a82001bb63941acec06a5f956db3501f7d01063a",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\moon-closeup.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/moon-closeup.png",
+      "size": 680573,
+      "ext": ".png",
+      "sha256": "505a6fee65c06dbea71120ce049389ade554b1ae903ca957b64a3c3e4c81548f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\moon-short.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/moon-short.mp4",
+      "size": 2014445,
+      "ext": ".mp4",
+      "sha256": "f397894f225732cdbb28892d8309b807eff393a6f45b64f5af5c047d24adb72d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\moon-test.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/moon-test.png",
+      "size": 778264,
+      "ext": ".png",
+      "sha256": "46fd8c108caf4b164557aea8f02834f04c3abc4eaeb277c3e1eabbdaa186e858",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\setup-test.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/setup-test.mp4",
+      "size": 5583516,
+      "ext": ".mp4",
+      "sha256": "328430c31cbbdb0d7b331175f8b47657d4a1f47247ba924af16654268446f2b7",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\short.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/short.mp4",
+      "size": 3542177,
+      "ext": ".mp4",
+      "sha256": "5a5a0230c1bfa70a5d0a12497e1e9000392bcd8571e72e0d43598aa62bcdf5db",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-01\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-01/clip.mp4",
+      "size": 1328869,
+      "ext": ".mp4",
+      "sha256": "87a64de6f75ded7aee064f46f408f680dbea3a9041b164cb0deb7becf58c5865",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-01\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-01/image.png",
+      "size": 904585,
+      "ext": ".png",
+      "sha256": "7bb6b0c1606306980a848ae4af992ece96b8e5787763288024da9ffde83f44f3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-01\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-01/speech/narration.wav",
+      "size": 153644,
+      "ext": ".wav",
+      "sha256": "f534078a7bb2f06d2d96cd5ff6047aedf0ae306d738d9d0cbf684961911af28e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-02\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-02/clip.mp4",
+      "size": 1185120,
+      "ext": ".mp4",
+      "sha256": "18fc24f50b0a114dcae211f4c9c0cfaf3108b22526eedc470a970eb82f224d6c",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-02\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-02/image.png",
+      "size": 1020376,
+      "ext": ".png",
+      "sha256": "e2074051a1bc15a3a06abe0e385c4a9160c32857f9917e4fb0deefba0738135d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-02\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-02/speech/narration.wav",
+      "size": 141868,
+      "ext": ".wav",
+      "sha256": "4c950bc75c666ad73aee9877bf7fbd90349cb28461bc36fd3dc9c9b523ffb35b",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-03\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-03/clip.mp4",
+      "size": 1033947,
+      "ext": ".mp4",
+      "sha256": "10e686b390c85f39d38bd2685c07f9ec67391a20dbb1932903731c10c8cd7353",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-03\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-03/image.png",
+      "size": 950308,
+      "ext": ".png",
+      "sha256": "dc9ee1fc47729dfcefd980a970126f7265bec5986ebe742ebef06c620ff369ca",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\auto-demo\\scene-03\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/auto-demo/scene-03/speech/narration.wav",
+      "size": 130092,
+      "ext": ".wav",
+      "sha256": "40ba69aa07421bbc102feea9b51cd9eef2eb86b27a03a6643bcc7ae6ed8ed86e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\short.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/claude-demo/short.mp4",
+      "size": 1847652,
+      "ext": ".mp4",
+      "sha256": "a4eaa2ca792ae39c32f8e5f28a08ffba821fa3ba8c54ff2faa2a117e4ec7a33b",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\scene-01\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/claude-demo/scene-01/clip.mp4",
+      "size": 965257,
+      "ext": ".mp4",
+      "sha256": "bef2fcecf34e9b40b70d8bdf494ec90d26d995a79ee63a9d04ccc605f47a5029",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\scene-01\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/claude-demo/scene-01/image.png",
+      "size": 944275,
+      "ext": ".png",
+      "sha256": "0a3dff8967c110fc1e0422c10ccc20b12b2849e1979e24697ce48c4a8b076940",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\scene-01\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/claude-demo/scene-01/speech/narration.wav",
+      "size": 123436,
+      "ext": ".wav",
+      "sha256": "9a92b792770cf5433540a383be1034aaa01421173767028873984fb3b5120654",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\scene-02\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/claude-demo/scene-02/clip.mp4",
+      "size": 884482,
+      "ext": ".mp4",
+      "sha256": "12f831631df688db4af104b6481dea1ccda8faa47f62b558a3cd363bef0ed7c9",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\scene-02\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/claude-demo/scene-02/image.png",
+      "size": 800406,
+      "ext": ".png",
+      "sha256": "6dfd2bbdb2ff4c3f2afb54bb4022aaba6035f14b891eebb746b27bdcaec9b692",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\scene-02\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/claude-demo/scene-02/speech/narration.wav",
+      "size": 144428,
+      "ext": ".wav",
+      "sha256": "3144e50b2344f9688700c8d0684e4f11356c92c55ea981ea855a40775cf36859",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00001_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00001_.png",
+      "size": 778264,
+      "ext": ".png",
+      "sha256": "46fd8c108caf4b164557aea8f02834f04c3abc4eaeb277c3e1eabbdaa186e858",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00002_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00002_.png",
+      "size": 680573,
+      "ext": ".png",
+      "sha256": "505a6fee65c06dbea71120ce049389ade554b1ae903ca957b64a3c3e4c81548f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00003_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00003_.png",
+      "size": 904585,
+      "ext": ".png",
+      "sha256": "7bb6b0c1606306980a848ae4af992ece96b8e5787763288024da9ffde83f44f3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00004_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00004_.png",
+      "size": 1020376,
+      "ext": ".png",
+      "sha256": "e2074051a1bc15a3a06abe0e385c4a9160c32857f9917e4fb0deefba0738135d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00005_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00005_.png",
+      "size": 950308,
+      "ext": ".png",
+      "sha256": "dc9ee1fc47729dfcefd980a970126f7265bec5986ebe742ebef06c620ff369ca",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00006_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00006_.png",
+      "size": 944275,
+      "ext": ".png",
+      "sha256": "0a3dff8967c110fc1e0422c10ccc20b12b2849e1979e24697ce48c4a8b076940",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00007_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00007_.png",
+      "size": 800406,
+      "ext": ".png",
+      "sha256": "6dfd2bbdb2ff4c3f2afb54bb4022aaba6035f14b891eebb746b27bdcaec9b692",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00008_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00008_.png",
+      "size": 828232,
+      "ext": ".png",
+      "sha256": "636ba1dda584ce44c8331f387fbd72dda455bd6af6fed1cfd3380fdadebb1068",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00009_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00009_.png",
+      "size": 732170,
+      "ext": ".png",
+      "sha256": "2251ebe4a3b655ba02c832a5370c62b53d13e0e5a1935f37c15e8c0550f68e7e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00010_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00010_.png",
+      "size": 850461,
+      "ext": ".png",
+      "sha256": "4e0cf5b9cd1d3669c96d9c270d19d9032db39dff76053d51c49d6a8ec3866dd3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00011_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00011_.png",
+      "size": 985844,
+      "ext": ".png",
+      "sha256": "906e1a85289e5156c68cf16ad4503bc65480142dbac5e2cbb00955140e1ecdce",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00012_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00012_.png",
+      "size": 795200,
+      "ext": ".png",
+      "sha256": "2a68d5bff87168c14fb88e48b8049608623e0c3379ed9a5b0c0f555a997c46c2",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00013_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00013_.png",
+      "size": 818192,
+      "ext": ".png",
+      "sha256": "96ab8e2395059812927cbc1df0e5dc70d76fa66bf3ddb55cc9839a3f5e1564ae",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00014_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00014_.png",
+      "size": 909965,
+      "ext": ".png",
+      "sha256": "149f64681d9ed80ac20108280d960022c80f61ed5c2605897703729bb425a43e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\comfy-images\\shorts\\scene_00015_.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/comfy-images/shorts/scene_00015_.png",
+      "size": 871000,
+      "ext": ".png",
+      "sha256": "30aae5b8b5779a23a2f2f6473f9800dd94f7c3b82f06713f0599fa68e90b5e83",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\short.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/final-demo/short.mp4",
+      "size": 5957402,
+      "ext": ".mp4",
+      "sha256": "5af4c7cdaec148f840529aa66a1f12b7c68d32cb155599daaf828e94558338fe",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\scene-01\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/final-demo/scene-01/clip.mp4",
+      "size": 2831059,
+      "ext": ".mp4",
+      "sha256": "38bf23c86f2d9be8d8428009ad7f2f59695215874f522471a3e0c8415457f880",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\scene-01\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/final-demo/scene-01/image.png",
+      "size": 828232,
+      "ext": ".png",
+      "sha256": "636ba1dda584ce44c8331f387fbd72dda455bd6af6fed1cfd3380fdadebb1068",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\scene-01\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/final-demo/scene-01/speech/narration.wav",
+      "size": 547372,
+      "ext": ".wav",
+      "sha256": "5e60dab1ae4cda893469217cb7d4a494f58b04bbfdd8bcfe39635b634d45e83e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\scene-02\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/final-demo/scene-02/clip.mp4",
+      "size": 2594224,
+      "ext": ".mp4",
+      "sha256": "15c1cd946be19e1d5dd37cbcc74540e3fd8b470fd0c3e7452abc5f3781c44c4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\scene-02\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/final-demo/scene-02/image.png",
+      "size": 732170,
+      "ext": ".png",
+      "sha256": "2251ebe4a3b655ba02c832a5370c62b53d13e0e5a1935f37c15e8c0550f68e7e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\scene-02\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/final-demo/scene-02/speech/narration.wav",
+      "size": 544812,
+      "ext": ".wav",
+      "sha256": "fd938f40213f72fd4af555583a29691a97be20e464bf1dbb931e9abcdd8366f6",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-01\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-01/clip.mp4",
+      "size": 2738679,
+      "ext": ".mp4",
+      "sha256": "075c9de9bd184c68f8371523c1b9ef404e52a3785fdf474aebdf504d15442dbc",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-01\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-01/image.png",
+      "size": 850461,
+      "ext": ".png",
+      "sha256": "4e0cf5b9cd1d3669c96d9c270d19d9032db39dff76053d51c49d6a8ec3866dd3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-01\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-01/speech/narration.wav",
+      "size": 522284,
+      "ext": ".wav",
+      "sha256": "6d58564dbb31389f88894dd90a8e7392573b92d5ffa74f0537c727d9c21ebf95",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-02\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-02/clip.mp4",
+      "size": 3802799,
+      "ext": ".mp4",
+      "sha256": "243fe8cce3563b7eafc7ab3c98d3854e37562e42484d6fe2fc0c7cbe512dda0b",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-02\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-02/image.png",
+      "size": 985844,
+      "ext": ".png",
+      "sha256": "906e1a85289e5156c68cf16ad4503bc65480142dbac5e2cbb00955140e1ecdce",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-02\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-02/speech/narration.wav",
+      "size": 502316,
+      "ext": ".wav",
+      "sha256": "b0bdaac6a17cc89489ce81a96086293a73b2d6fb6d4a88f8643727db8734d142",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-03\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-03/clip.mp4",
+      "size": 2105447,
+      "ext": ".mp4",
+      "sha256": "5a3d98ea88d3443a74b69788e51920c7c4079dce1f195a89e20e755a0bf8a0ef",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-03\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-03/image.png",
+      "size": 795200,
+      "ext": ".png",
+      "sha256": "2a68d5bff87168c14fb88e48b8049608623e0c3379ed9a5b0c0f555a997c46c2",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-03\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-03/speech/narration.wav",
+      "size": 454700,
+      "ext": ".wav",
+      "sha256": "1328a888a50851f53a70ea859b39d8a2d4ff6daabc4c1bb9e514e949649b5c27",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-003647-1274\\scene-04\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-003647-1274/scene-04/speech/narration.wav",
+      "size": 456236,
+      "ext": ".wav",
+      "sha256": "2a7cb26d17315b322d45a248cdaccb23a836dcd5fc552a89880b634f963cc338",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004047-0733\\scene-01\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004047-0733/scene-01/speech/narration.wav",
+      "size": 397868,
+      "ext": ".wav",
+      "sha256": "9f5b4daa3b22f1f2c4e50fdfbff3b57dad65fec0de23a71c7bb275a900c6f058",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\short.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004615-16ca/short.mp4",
+      "size": 3527331,
+      "ext": ".mp4",
+      "sha256": "2043449ec32d909438ac9892f0abbf8b002bf91da3d4d7664d6abc8b06149aad",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\scene-01\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004615-16ca/scene-01/clip.mp4",
+      "size": 1643731,
+      "ext": ".mp4",
+      "sha256": "160fdb4d9950267da3f44b8a0ed778def92468b72650582c5dea34d470ac2173",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\scene-01\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004615-16ca/scene-01/image.png",
+      "size": 909965,
+      "ext": ".png",
+      "sha256": "149f64681d9ed80ac20108280d960022c80f61ed5c2605897703729bb425a43e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\scene-01\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004615-16ca/scene-01/speech/narration.wav",
+      "size": 241708,
+      "ext": ".wav",
+      "sha256": "a7c915ecee5c3d6c57730e3f9845c4f55d4b4408208ddf77351db58cd60fc5cf",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\scene-02\\clip.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004615-16ca/scene-02/clip.mp4",
+      "size": 1544928,
+      "ext": ".mp4",
+      "sha256": "35848f40fe1086799112e648341e2575e659dd1bb8f274c25292dfbf691b6639",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\scene-02\\image.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004615-16ca/scene-02/image.png",
+      "size": 871000,
+      "ext": ".png",
+      "sha256": "30aae5b8b5779a23a2f2f6473f9800dd94f7c3b82f06713f0599fa68e90b5e83",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\scene-02\\speech\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/runs/20261108-004615-16ca/scene-02/speech/narration.wav",
+      "size": 263212,
+      "ext": ".wav",
+      "sha256": "50fe0111ae893b3c7b179842e1cf666f2cc346ab6f2da81b0972fa5139ea4171",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\speech-demo\\narration.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/speech-demo/narration.wav",
+      "size": 380972,
+      "ext": ".wav",
+      "sha256": "4191a348e1a5195c058a9ffc76911a8796dcd6ab091d9e28eadd22e400ed8389",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\speech-demo\\preview.mp4",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/outputs/speech-demo/preview.mp4",
+      "size": 169149,
+      "ext": ".mp4",
+      "sha256": "a207bebc17c3f6def3d11e6e1950688d1a68ba679e7f61f97b51421189d2367f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\final-demo-frame.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/final-demo-frame.png",
+      "size": 2367066,
+      "ext": ".png",
+      "sha256": "b5cbb8e296960ad4dab2d79cc46335f99f6f45b5e21465dff20b6871e023d409",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\moon-short-check.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/moon-short-check.png",
+      "size": 1243632,
+      "ext": ".png",
+      "sha256": "11a9872e78b65c93de5197c23d6bcbbc034dbc6ebd9b608d27eb237e9909e1f1",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\piper-check.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/piper-check.wav",
+      "size": 374316,
+      "ext": ".wav",
+      "sha256": "1580344ab3198ceb37a883cbd64f53849f1b6d080c6e6833a286c6ed37661d21",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\subtitles-check.png",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/subtitles-check.png",
+      "size": 74565,
+      "ext": ".png",
+      "sha256": "2394868b227137c2b2f5d6290d458dd23ae95705bde41118c195b3d410704a4a",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\reference-review\\contact.jpg",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/reference-review/contact.jpg",
+      "size": 170263,
+      "ext": ".jpg",
+      "sha256": "db0190dc8240b7bf2a7ccba3a28f4b1ddcf70501380fe64b353806fc708c98d5",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\reference-review\\intro.wav",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/reference-review/intro.wav",
+      "size": 2080124,
+      "ext": ".wav",
+      "sha256": "de5f9d7503b89b03d892aeedc538ad28096de7d07fceb4cec7427e01f293b62b",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\reference-review\\later.jpg",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/reference-review/later.jpg",
+      "size": 143832,
+      "ext": ".jpg",
+      "sha256": "cc066eb8e08711ff68c38f1692e005f2e46884cfe21253e3a470520a19c5cf68",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\reference-review\\motion.jpg",
+      "relative": "2026-11-07/referenced-chatgpt-conversation-this-is-an/work/reference-review/motion.jpg",
+      "size": 73269,
+      "ext": ".jpg",
+      "sha256": "865ef135ccd4e0176fe7f96ba5dde9d8476abccc65d2c484a51dc614eca28fd4",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\2019-honda-civic-type-r-fk8.zip",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/2019-honda-civic-type-r-fk8.zip",
+      "size": 11047171,
+      "ext": ".zip",
+      "sha256": "79f05503854f6d5fee23106c87aad01a0d495d9ed118d4429016db3cc65a6533",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\2019 Honda Civic Type R.mtl",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/2019 Honda Civic Type R.mtl",
+      "size": 2159,
+      "ext": ".mtl",
+      "sha256": "53ebfe9e0c69520138d7b7a04be034112b12bddd3e415fd6ad969cfd495652bc",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\2019 Honda Civic Type R.obj",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/2019 Honda Civic Type R.obj",
+      "size": 6616777,
+      "ext": ".obj",
+      "sha256": "57aba22e6c10dd1fdd26eeb560a5bb6e65555c90395ce9d997b10415caa26a10",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Bodyrefunblend005bodyrefunblend0071_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Bodyrefunblend005bodyrefunblend0071_diff.png",
+      "size": 46647,
+      "ext": ".png",
+      "sha256": "93d2d49e1b27f77b6d6a4e1a38012b112b1e8748db758f74f405e236caf4405a",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Bodyunrefunblend1bodyunrefunblend10041_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Bodyunrefunblend1bodyunrefunblend10041_diff.png",
+      "size": 431193,
+      "ext": ".png",
+      "sha256": "ba5af5cf12acd970c1e342c4a28f3ef4815a97159d13988c8c409264ace976d3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Bodyunrefunblendbodyunrefunblend0041_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Bodyunrefunblendbodyunrefunblend0041_diff.png",
+      "size": 431193,
+      "ext": ".png",
+      "sha256": "ba5af5cf12acd970c1e342c4a28f3ef4815a97159d13988c8c409264ace976d3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Bonnetunrefunblend1_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Bonnetunrefunblend1_diff.png",
+      "size": 20975,
+      "ext": ".png",
+      "sha256": "db250193021dba341c4b82233e880bd2f147da11b2c6b40dd4f9f384fc95ba32",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Gomgom0011_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Gomgom0011_diff.png",
+      "size": 7527,
+      "ext": ".png",
+      "sha256": "f0fc44bb4a83aa51c2da8765397c0d07d02d739b3b8a46d0e57f07e438bfa717",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041_diff.png",
+      "size": 589263,
+      "ext": ".png",
+      "sha256": "4c9468e7186c2bd6f0798fba8c7c15319950c5d3529da62bbbd33d6ee5889158",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Puncheffnuminnernalpha1alphaitapuncheffnuminnernalpha1alphaita0031_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Puncheffnuminnernalpha1alphaitapuncheffnuminnernalpha1alphaita0031_diff.png",
+      "size": 588257,
+      "ext": ".png",
+      "sha256": "939c9934de7ba352f285699479249b5e271334c0b292bfbfb206778bd67348c4",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\model\\Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/model/Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041_diff.png",
+      "size": 588257,
+      "ext": ".png",
+      "sha256": "939c9934de7ba352f285699479249b5e271334c0b292bfbfb206778bd67348c4",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\source\\2019 Honda Civic Type R.zip",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/source/2019 Honda Civic Type R.zip",
+      "size": 9324110,
+      "ext": ".zip",
+      "sha256": "1f43f3609e67326464c2731787806376462c16e5220927222ed5b58921bbac1c",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\textures\\Bodyrefunblend005bodyrefunblend0071_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/textures/Bodyrefunblend005bodyrefunblend0071_diff.png",
+      "size": 33110,
+      "ext": ".png",
+      "sha256": "e087a5497071841d8aa186596ea3b92fee44350b6fa8c905e03aedd21b463d98",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\textures\\Bodyunrefunblendbodyunrefunblend0041_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/textures/Bodyunrefunblendbodyunrefunblend0041_diff.png",
+      "size": 430553,
+      "ext": ".png",
+      "sha256": "56b2332f8a032191a53165e06cbf07f657de84668de02b01357f80244f70c92d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\textures\\Bonnetunrefunblend1_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/textures/Bonnetunrefunblend1_diff.png",
+      "size": 20935,
+      "ext": ".png",
+      "sha256": "186840e1710f56e2843f03e0338d03158e958b7219be07cf23b6da94577e66ba",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\textures\\Gomgom0011_diff.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/textures/Gomgom0011_diff.png",
+      "size": 2585,
+      "ext": ".png",
+      "sha256": "334630df235261e7ae033e0e9a325c4fb44e6604ea4f8f11edc38ffd627d30b3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\textures\\internal_ground_ao_texture.jpeg",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/textures/internal_ground_ao_texture.jpeg",
+      "size": 4989,
+      "ext": ".jpeg",
+      "sha256": "accfcd4949b3bf9af072b8bd1f9810aa3ea9b7702ee5539d6104742b81ff6506",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\textures\\Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddi.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/textures/Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddi.png",
+      "size": 614100,
+      "ext": ".png",
+      "sha256": "e8c3ae63868559b513e867e3ef4b02053c258e1e239eace83a6fb7a237202c76",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\inputs\\civic\\textures\\Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita.png",
+      "relative": "2026-11-17/new-chat-6/inputs/civic/textures/Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita.png",
+      "size": 615375,
+      "ext": ".png",
+      "sha256": "df2bc68037f01e54446781a9775eb8acd9dc3f32a519bc4d86185007f1e1e140",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyrefunblend005bodyrefunblend0071Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyrefunblend005bodyrefunblend0071Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "f2d99cfb106bdeba00039ded499e7c0fb0d2637fb984262a20a35d130dfafdf6",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyrefunblend005bodyrefunblend0071Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyrefunblend005bodyrefunblend0071Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyrefunblend005bodyrefunblend0071Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyrefunblend005bodyrefunblend0071Mtl_Roughness.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "471376c18f9491cfd4846a6a2ed650da60b8cd1d4adf734fe536b2628236c53f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyunrefunblend005bodyunrefunblend0061Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyunrefunblend005bodyunrefunblend0061Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "8260a179c953ca909af0cfd3ca3a59a3062d2efb59c7abf02ad5270211310dc0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyunrefunblend005bodyunrefunblend0061Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyunrefunblend005bodyunrefunblend0061Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyunrefunblend005bodyunrefunblend0061Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyunrefunblend005bodyunrefunblend0061Mtl_Roughness.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "52e4471f51aaf4083aad5413eda502972f6e1c77bf07952edbfbf2e7fffa7f4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyunrefunblendbodyunrefunblend0041Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyunrefunblendbodyunrefunblend0041Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "8260a179c953ca909af0cfd3ca3a59a3062d2efb59c7abf02ad5270211310dc0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyunrefunblendbodyunrefunblend0041Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyunrefunblendbodyunrefunblend0041Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bodyunrefunblendbodyunrefunblend0041Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bodyunrefunblendbodyunrefunblend0041Mtl_Roughness.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "52e4471f51aaf4083aad5413eda502972f6e1c77bf07952edbfbf2e7fffa7f4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bonnetunrefunblend1Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bonnetunrefunblend1Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "8260a179c953ca909af0cfd3ca3a59a3062d2efb59c7abf02ad5270211310dc0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bonnetunrefunblend1Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bonnetunrefunblend1Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Bonnetunrefunblend1Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Bonnetunrefunblend1Mtl_Roughness.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "52e4471f51aaf4083aad5413eda502972f6e1c77bf07952edbfbf2e7fffa7f4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\CivicPrepared.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/CivicPrepared.blend",
+      "size": 2878200,
+      "ext": ".blend",
+      "sha256": "2bbbf04fbf72f740b298ceeecb56d8bee9275cd717e50eb5ad3de4229d0fb6e2",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\CivicSource.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/CivicSource.blend",
+      "size": 1471484,
+      "ext": ".blend",
+      "sha256": "feb5f6fcf4c1d7e952c5b80eef63a346603b6b9992cfc81f66f95e73ed775128",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Glassglass0041Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Glassglass0041Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "8260a179c953ca909af0cfd3ca3a59a3062d2efb59c7abf02ad5270211310dc0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Glassglass0041Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Glassglass0041Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Glassglass0041Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Glassglass0041Mtl_Roughness.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "52e4471f51aaf4083aad5413eda502972f6e1c77bf07952edbfbf2e7fffa7f4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Gomgom0011Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Gomgom0011Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "8260a179c953ca909af0cfd3ca3a59a3062d2efb59c7abf02ad5270211310dc0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Gomgom0011Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Gomgom0011Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Gomgom0011Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Gomgom0011Mtl_Roughness.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "52e4471f51aaf4083aad5413eda502972f6e1c77bf07952edbfbf2e7fffa7f4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\HondaCivic.fbx",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/HondaCivic.fbx",
+      "size": 2756636,
+      "ext": ".fbx",
+      "sha256": "d6a90e1b9ba9f8480057b3a938f09b23b5dbf47ad43d68e28a1a752cc6fdff86",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\HondaCivic.glb",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/HondaCivic.glb",
+      "size": 2554504,
+      "ext": ".glb",
+      "sha256": "33b6dec4745cb2cc59a8bc891346e5d27216d8616535d7deae37d46829eca288",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\HondaCivicPrepared.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/HondaCivicPrepared.blend",
+      "size": 2767751,
+      "ext": ".blend",
+      "sha256": "98b539aa202bba3ee74a069c36283ae24a980776f7554c1912b79ab5f3dbf631",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\PreparedPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/PreparedPreview.png",
+      "size": 928355,
+      "ext": ".png",
+      "sha256": "742f2f64b2dd3b925427ed703721efafeec1dbc4d284820ff0756fe518085eab",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "8260a179c953ca909af0cfd3ca3a59a3062d2efb59c7abf02ad5270211310dc0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl_Roughness.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "52e4471f51aaf4083aad5413eda502972f6e1c77bf07952edbfbf2e7fffa7f4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl_Metallic.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl_Metallic.png",
+      "size": 268,
+      "ext": ".png",
+      "sha256": "8260a179c953ca909af0cfd3ca3a59a3062d2efb59c7abf02ad5270211310dc0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl_Normal.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl_Normal.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "abfddfc41c354f558a7ebf171e6ccf9a4d3640d66f5cb20ee6507e42beaecada",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl_Roughness.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl_Roughness.png",
+      "size": 269,
+      "ext": ".png",
+      "sha256": "52e4471f51aaf4083aad5413eda502972f6e1c77bf07952edbfbf2e7fffa7f4f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\civic\\SourcePreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/civic/SourcePreview.png",
+      "size": 901489,
+      "ext": ".png",
+      "sha256": "0751b65dfcf9d4bf31a858108a6c4b973c2572674c0bfa47e3003efc94c676b8",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\classic\\MotorBayClassic.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/classic/MotorBayClassic.blend",
+      "size": 249091,
+      "ext": ".blend",
+      "sha256": "65758f8f9a7a4b27dc36cfec5ab57825aed6583dd407c7a71c8cb133b973ccf2",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\classic\\MotorBayClassicPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/classic/MotorBayClassicPreview.png",
+      "size": 978193,
+      "ext": ".png",
+      "sha256": "1c6e3539443dffc74059f956f49f3614f267a5632e4994a537354a8e793b8815",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\gt\\MotorBayGT.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/gt/MotorBayGT.blend",
+      "size": 220675,
+      "ext": ".blend",
+      "sha256": "1c074a70ed5e2eeee7f10473f3bfe7b9287456026211106fe226adb731efc596",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\gt\\MotorBayGTPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/gt/MotorBayGTPreview.png",
+      "size": 972212,
+      "ext": ".png",
+      "sha256": "d794bb6c730abf0c48365f0b00b544d3035edbe728c4f30d6b4765875c062943",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\ColorMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/ColorMap.png",
+      "size": 341791,
+      "ext": ".png",
+      "sha256": "66f16097c5bb4d8dd2aa7d040ecf26b1a8322d3b0ca2237592ac92fd4a493423",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\KestrelR.zip",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/KestrelR.zip",
+      "size": 7302521,
+      "ext": ".zip",
+      "sha256": "45ac97d0d0e5d876b740c766de9c43a6ac0520da375ecaba6e1d0e3dd1a10df5",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\MetalnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/MetalnessMap.png",
+      "size": 15678,
+      "ext": ".png",
+      "sha256": "ab535494991c3f1e660b8d8c2fd5912e8896fd4c034b9319f190c221bec5cb4a",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\MotorBayHatch.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/MotorBayHatch.blend",
+      "size": 2013769,
+      "ext": ".blend",
+      "sha256": "86b2721e2cd90d9fd96f704bee53e1d7fe2925f68d0e6850f3faed58a05e89f3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\MotorBayHatch.glb",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/MotorBayHatch.glb",
+      "size": 2768180,
+      "ext": ".glb",
+      "sha256": "446c063fb2c1ddd17199d9d2966371ab68827cb84ee9343ade2750d3f4c53297",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\MotorBayHatchPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/MotorBayHatchPreview.png",
+      "size": 1051934,
+      "ext": ".png",
+      "sha256": "0002529a314277bcca2a61018065a852756df77cfce2a7cfde83833c1fbc7737",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\NormalMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/NormalMap.png",
+      "size": 325400,
+      "ext": ".png",
+      "sha256": "0911a9890e15732839f92914f0c7b6eb0e8ad5bb4a09eadc95f984e604ee556e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\RoughnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/RoughnessMap.png",
+      "size": 247718,
+      "ext": ".png",
+      "sha256": "10374797945a7d7a39ae3a2962373528bb651ace7fe84bda68ea102937a34bc3",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\hatch\\StudioReview.jpg",
+      "relative": "2026-11-17/new-chat-6/outputs/hatch/StudioReview.jpg",
+      "size": 204339,
+      "ext": ".jpg",
+      "sha256": "9d77a9b786e6ec1c371cb6651cc2be3ed344c299a9ba95f58eedd0338db0b20c",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport\\ColorMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport/ColorMap.png",
+      "size": 317730,
+      "ext": ".png",
+      "sha256": "54fdf9b8099a79d438e469f92377410dddc02f6c08a23d32714b98d591da1606",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport\\MetalnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport/MetalnessMap.png",
+      "size": 15251,
+      "ext": ".png",
+      "sha256": "f91ecfa994ae83f271b3f9f8b19adbc485cab888af53a61e608a50193cd994d4",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport\\MotorBaySport.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/sport/MotorBaySport.blend",
+      "size": 1364768,
+      "ext": ".blend",
+      "sha256": "c336cf9ebb2fcd92e976c8112a8b544b99ea3a8cf4ea43aca2bdc08c2f52bf29",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport\\MotorBaySport.glb",
+      "relative": "2026-11-17/new-chat-6/outputs/sport/MotorBaySport.glb",
+      "size": 1729368,
+      "ext": ".glb",
+      "sha256": "02411b437bc7ae56c94582c1e5b693396b28508980721f11b49cedbc518d07b5",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport\\MotorBaySportPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport/MotorBaySportPreview.png",
+      "size": 987256,
+      "ext": ".png",
+      "sha256": "494b80669bfc564f7bd9e32b9a1aade491b40ce73c3c438b358e043aa481fb23",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport\\NormalMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport/NormalMap.png",
+      "size": 300106,
+      "ext": ".png",
+      "sha256": "ccd75c894c4dfb4e8f981ac734afe653b586ebcdc70b049ce3f7569a20b689e5",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport\\RoughnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport/RoughnessMap.png",
+      "size": 227892,
+      "ext": ".png",
+      "sha256": "79021efe1417b2d18bd1f08b95577616f6f16335614283283876d5fbf639a941",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\ColorMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/ColorMap.png",
+      "size": 362104,
+      "ext": ".png",
+      "sha256": "86d9fb7c50756124d4db3d3a71a526ccdc576e14548020c451cca4274032d03b",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\MetalnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/MetalnessMap.png",
+      "size": 15673,
+      "ext": ".png",
+      "sha256": "6684aab9946ce4125479d8f713f4b500c07f5c22f24d74c6872cd313de140694",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\MotorBaySport.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/MotorBaySport.blend",
+      "size": 1654605,
+      "ext": ".blend",
+      "sha256": "24d0444d3ad9f701d2c7fc8f178f8fd70e25a9cd8659e60d7c5027584edf4d1e",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\MotorBaySport.glb",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/MotorBaySport.glb",
+      "size": 2233288,
+      "ext": ".glb",
+      "sha256": "e4cadd1711ba5174801a852a6fce2e548e3ae6c5bfd8a01a7e484ccb93e4148a",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\MotorBaySport.zip",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/MotorBaySport.zip",
+      "size": 5211918,
+      "ext": ".zip",
+      "sha256": "dba5961ab0215c0d6a1ac4918cc8068f7d2b377cc7d37827ff2e151918d1799f",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\MotorBaySportPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/MotorBaySportPreview.png",
+      "size": 999399,
+      "ext": ".png",
+      "sha256": "d18bb91aae17b4fab730a7a9767f8c13f1be413a53d74249f9c576033be2edc1",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\NormalMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/NormalMap.png",
+      "size": 336424,
+      "ext": ".png",
+      "sha256": "86cae3dcb649368971c3aaab4d9c940d721e629d67c1d05a16b345f4e1fd87f9",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\RoughnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/RoughnessMap.png",
+      "size": 256297,
+      "ext": ".png",
+      "sha256": "8ba70355281c84414a306fff1bfc086edd2148b11a3083ce11c9b1ca2d7dd6a0",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-detail\\SportDetail.glb",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-detail/SportDetail.glb",
+      "size": 1327856,
+      "ext": ".glb",
+      "sha256": "d3dcc2330849e891d2e774bbfbaa58d327c0d87f3de2d8636253a5a7e2b6e45a",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\01-Front.jpg",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/01-Front.jpg",
+      "size": 758731,
+      "ext": ".jpg",
+      "sha256": "ba2f459b357cf6e5cede5bf05821e926586bbcd8ecd09d4dba5e772983912790",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\02-Rear.jpg",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/02-Rear.jpg",
+      "size": 760748,
+      "ext": ".jpg",
+      "sha256": "914c14513ae7b55feb744bb1c435f2264bfd3ea038c5f566459d238722b76ba4",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\03-Side.jpg",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/03-Side.jpg",
+      "size": 751252,
+      "ext": ".jpg",
+      "sha256": "95341649e376f90ad5a853d6d0181ade0f9abf0a15b9c11f70724da5f5299925",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\04-Top.jpg",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/04-Top.jpg",
+      "size": 589076,
+      "ext": ".jpg",
+      "sha256": "211cee1ec3dcd27d200664e409e5a3c1674c4baddae0287de97b4a568a4ffe15",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\05-ThreeQuarter.jpg",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/05-ThreeQuarter.jpg",
+      "size": 769654,
+      "ext": ".jpg",
+      "sha256": "766f18e85be567d2f395bb5e774f1122262fc95d89f108b154c1f5f8f83f48a5",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\ColorMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/ColorMap.png",
+      "size": 294454,
+      "ext": ".png",
+      "sha256": "904f4969fb38fa6c0b8979e21600ffe5638de5b4415f8b2bbdf11bda8ea36f33",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\MetalnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/MetalnessMap.png",
+      "size": 15388,
+      "ext": ".png",
+      "sha256": "21257cf1a3cabd65b77b0782d665469b71c82f47651a052dfb4f059e99b81127",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\MotorBaySport.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/MotorBaySport.blend",
+      "size": 1307370,
+      "ext": ".blend",
+      "sha256": "7c31843d68cc7cd80cda990a5ecac6fe7236a8f769116724a06f0e297784e865",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\MotorBaySport.glb",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/MotorBaySport.glb",
+      "size": 1734984,
+      "ext": ".glb",
+      "sha256": "7a86f6b67ba4b31744daf5b0c1515fd00be1eff11268acd19dd6d84c3cd12cdd",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\MotorBaySport.zip",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/MotorBaySport.zip",
+      "size": 6765583,
+      "ext": ".zip",
+      "sha256": "0d39c42c81a3b32c59a897ec2c43bcce1d40ec55087be9eee84945a17a3ec4ba",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\MotorBaySportPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/MotorBaySportPreview.png",
+      "size": 996134,
+      "ext": ".png",
+      "sha256": "df58ec66517bb47da55fb613a850deffb224732f0d178d49b2c2c7583b11fb16",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\NormalMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/NormalMap.png",
+      "size": 270687,
+      "ext": ".png",
+      "sha256": "8477052a56244809a1054237966f28c0c3bb09e628f9cde3003c0e0a138be3d4",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\review.jpg",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/review.jpg",
+      "size": 189276,
+      "ext": ".jpg",
+      "sha256": "32c732c56eb9c772cd5aebd2a65cdfd0854790a3f35517071ba256f8899f79ad",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\sport-final\\RoughnessMap.png",
+      "relative": "2026-11-17/new-chat-6/outputs/sport-final/RoughnessMap.png",
+      "size": 204387,
+      "ext": ".png",
+      "sha256": "5e94b9c2c29c11818388878fb9e33b0a5fb68ba2df077bf3fd8e9a6ee09a1f23",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\workshop\\MotorBayWorkshop.blend",
+      "relative": "2026-11-17/new-chat-6/outputs/workshop/MotorBayWorkshop.blend",
+      "size": 832706,
+      "ext": ".blend",
+      "sha256": "94ec2cc4e2e09f334a947bc3bc5ab05b237793506623c413410aa3be30fdf71d",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\outputs\\workshop\\WorkshopPreview.png",
+      "relative": "2026-11-17/new-chat-6/outputs/workshop/WorkshopPreview.png",
+      "size": 1480145,
+      "ext": ".png",
+      "sha256": "8970ab2c8db8832d31fc1d6f58c5e9f56a977945a8d48362b635b1c80be65387",
+      "copied_to_github": false
+    },
+    {
+      "path": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-17\\new-chat-6\\work\\KestrelRS.blend",
+      "relative": "2026-11-17/new-chat-6/work/KestrelRS.blend",
+      "size": 107965,
+      "ext": ".blend",
+      "sha256": "a4800f2cb95ae7159684ca5abd7653d67b84b230fad35d9776500a9de1df55c0",
+      "copied_to_github": false
+    }
+  ],
+  "excluded": []
+}

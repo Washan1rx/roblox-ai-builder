@@ -1,0 +1,12 @@
+{
+  "scenes": {
+    "1": {
+      "source": {
+        "narration": "Представьте себе город, где молчат экраны и не работают сети. Люди выходят на улицу, чтобы найти ответы друг у друга.",
+        "image_prompt": "A quiet city street at dusk with people talking in small groups and empty smartphone screens reflecting the sunset, realistic cinematic photography, vertical composition, no text, no collage"
+      },
+      "speech": true
+    }
+  },
+  "complete": false
+}

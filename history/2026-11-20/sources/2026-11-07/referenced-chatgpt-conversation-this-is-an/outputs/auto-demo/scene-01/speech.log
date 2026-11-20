@@ -1,0 +1,47 @@
+Synthesizing Russian narration on CPU...
+Narration: 3.48s; generated in 3.10s
+Recognizing words on CPU (int8)...
+{
+  "duration": 3.4829931972789114,
+  "tts_seconds": 3.1022236999997403,
+  "recognition_seconds": 2.8169913999990968,
+  "recognized_text": "Луна не горит сама, отражает свет солнца.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.44,
+      "text": "Луна"
+    },
+    {
+      "start": 0.44,
+      "end": 0.6,
+      "text": "не"
+    },
+    {
+      "start": 0.6,
+      "end": 0.92,
+      "text": "горит"
+    },
+    {
+      "start": 0.92,
+      "end": 1.24,
+      "text": "сама,"
+    },
+    {
+      "start": 1.68,
+      "end": 2.36,
+      "text": "отражает"
+    },
+    {
+      "start": 2.36,
+      "end": 2.54,
+      "text": "свет"
+    },
+    {
+      "start": 2.54,
+      "end": 3.14,
+      "text": "солнца."
+    }
+  ]
+}
+Finished: C:\Users\vladr\Documents\Codex\2026-11-07\referenced-chatgpt-conversation-this-is-an\outputs\auto-demo\scene-01\speech

@@ -1,0 +1,16 @@
+{
+  "title": "Тайна ночного леса",
+  "scenes": [
+    {
+      "narration": "Маленький робот потерялся в темном лесу.",
+      "image_prompt": "A small robot standing alone in a dark forest at night, surrounded by tall trees with no visible light sources."
+    },
+    {
+      "narration": "Он нашел светящийся цветок и стал счастлив.",
+      "image_prompt": "A glowing flower emitting soft light illuminating a small robot standing beneath it in a dark forest."
+    }
+  ],
+  "idea": "Вымышленная история о маленьком роботе и светящемся цветке в ночном лесу",
+  "target_seconds": 15,
+  "script_model": "qwen3.5:4b"
+}

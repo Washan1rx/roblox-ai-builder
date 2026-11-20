@@ -1,0 +1,9 @@
+{
+  "repo": "Comfy-Org/stable-diffusion-1.5",
+  "revision": "9cfd069101959ca3828bf9c04a4419870832b74f",
+  "filename": "v1-5-pruned-emaonly-fp16.safetensors",
+  "sha256": "e9476a13728cd75d8279f6ec8bad753a66a1957ca375a1464dc63b37db6e3916",
+  "size": 2132696762,
+  "package_bytes": 2817387852,
+  "conservative_total_bytes": 5350084614
+}

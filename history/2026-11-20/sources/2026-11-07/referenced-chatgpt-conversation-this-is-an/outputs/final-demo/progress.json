@@ -1,0 +1,28 @@
+{
+  "scenes": {
+    "1": {
+      "source": {
+        "narration": "Маленький робот потерялся в темном ночном лесу и не знал, как вернуться домой. Вдруг он увидел яркий светящийся цветок, который стал для него единственным надежным ориентиром.",
+        "image_prompt": "A small cute robot standing alone in a dark forest at night holding a glowing flower."
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    },
+    "2": {
+      "source": {
+        "narration": "Робот последовал за мягким сиянием цветка сквозь густые деревья и наконец нашел свой уютный дом. Теперь он знает, что даже в самый темный лес можно найти путь по яркому свету.",
+        "image_prompt": "A small cute robot walking home at night illuminated by the light of a glowing flower."
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    }
+  },
+  "complete": true,
+  "duration_seconds": 24.833333,
+  "processing_seconds": 31.210854299999482,
+  "result": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\final-demo\\short.mp4",
+  "duration_note": "Narration length differs from the requested approximate duration.",
+  "fps": 30
+}

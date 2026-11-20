@@ -1,0 +1,187 @@
+[
+  {
+    "name": "WheelRR_00",
+    "triangles": 1038,
+    "material": "Bodyrefunblend005bodyrefunblend0071Mtl"
+  },
+  {
+    "name": "Windows_01",
+    "triangles": 970,
+    "material": "Glassglass0041Mtl"
+  },
+  {
+    "name": "OpticsAndTrim_02",
+    "triangles": 995,
+    "material": "Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl"
+  },
+  {
+    "name": "OpticsAndTrim_03",
+    "triangles": 158,
+    "material": "Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl"
+  },
+  {
+    "name": "WheelFL_04",
+    "triangles": 252,
+    "material": "Gomgom0011Mtl"
+  },
+  {
+    "name": "Hood_05",
+    "triangles": 714,
+    "material": "Bonnetunrefunblend1Mtl"
+  },
+  {
+    "name": "BodyTrim_06",
+    "triangles": 3268,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "WheelRR_07",
+    "triangles": 58,
+    "material": "Bodyunrefunblend005bodyunrefunblend0061Mtl"
+  },
+  {
+    "name": "WheelRL_08",
+    "triangles": 1038,
+    "material": "Bodyrefunblend005bodyrefunblend0071Mtl"
+  },
+  {
+    "name": "WheelFR_09",
+    "triangles": 1038,
+    "material": "Bodyrefunblend005bodyrefunblend0071Mtl"
+  },
+  {
+    "name": "WheelFL_10",
+    "triangles": 1038,
+    "material": "Bodyrefunblend005bodyrefunblend0071Mtl"
+  },
+  {
+    "name": "WheelFL_11",
+    "triangles": 42,
+    "material": "Glassglass0041Mtl"
+  },
+  {
+    "name": "WheelFR_12",
+    "triangles": 42,
+    "material": "Glassglass0041Mtl"
+  },
+  {
+    "name": "WheelRR_13",
+    "triangles": 13,
+    "material": "Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl"
+  },
+  {
+    "name": "WheelRL_14",
+    "triangles": 13,
+    "material": "Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl"
+  },
+  {
+    "name": "FrontBumper_15",
+    "triangles": 446,
+    "material": "Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl"
+  },
+  {
+    "name": "WheelFR_16",
+    "triangles": 101,
+    "material": "Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl"
+  },
+  {
+    "name": "WheelFL_17",
+    "triangles": 101,
+    "material": "Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl"
+  },
+  {
+    "name": "RearBumper_18",
+    "triangles": 24,
+    "material": "Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl"
+  },
+  {
+    "name": "WheelFR_19",
+    "triangles": 47,
+    "material": "Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl"
+  },
+  {
+    "name": "WheelFL_20",
+    "triangles": 47,
+    "material": "Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl"
+  },
+  {
+    "name": "FrontBumper_21",
+    "triangles": 80,
+    "material": "Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl"
+  },
+  {
+    "name": "WheelRR_22",
+    "triangles": 252,
+    "material": "Gomgom0011Mtl"
+  },
+  {
+    "name": "WheelRL_23",
+    "triangles": 252,
+    "material": "Gomgom0011Mtl"
+  },
+  {
+    "name": "WheelFR_24",
+    "triangles": 252,
+    "material": "Gomgom0011Mtl"
+  },
+  {
+    "name": "BodyShell_25",
+    "triangles": 6763,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "RearBumper_26",
+    "triangles": 1954,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "FrontBumper_27",
+    "triangles": 2990,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "Interior_28",
+    "triangles": 1481,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "SpoilerAndRoof_29",
+    "triangles": 1050,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "WheelFR_30",
+    "triangles": 229,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "WheelFL_31",
+    "triangles": 218,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "WheelRL_32",
+    "triangles": 71,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "WheelRR_33",
+    "triangles": 71,
+    "material": "Bodyunrefunblendbodyunrefunblend0041Mtl"
+  },
+  {
+    "name": "WheelRL_34",
+    "triangles": 58,
+    "material": "Bodyunrefunblend005bodyunrefunblend0061Mtl"
+  },
+  {
+    "name": "WheelFR_35",
+    "triangles": 58,
+    "material": "Bodyunrefunblend005bodyunrefunblend0061Mtl"
+  },
+  {
+    "name": "WheelFL_36",
+    "triangles": 58,
+    "material": "Bodyunrefunblend005bodyunrefunblend0061Mtl"
+  }
+]

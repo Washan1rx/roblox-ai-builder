@@ -1,0 +1,66 @@
+[
+  {
+    "repo": "rhasspy/piper-voices",
+    "revision": "e7229f7d33a10e145e109b886d661984201ac3c4",
+    "remote": "ru/ru_RU/irina/medium/ru_RU-irina-medium.onnx",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\piper\\ru_RU-irina-medium.onnx",
+    "size": 63201294,
+    "sha256": "8ff38212d23da300bbe3705c645e6e5b9475f0bfde01558eb17813e22acaaaaa"
+  },
+  {
+    "repo": "rhasspy/piper-voices",
+    "revision": "e7229f7d33a10e145e109b886d661984201ac3c4",
+    "remote": "ru/ru_RU/irina/medium/ru_RU-irina-medium.onnx.json",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\piper\\ru_RU-irina-medium.onnx.json",
+    "size": 4765,
+    "sha256": null
+  },
+  {
+    "repo": "rhasspy/piper-voices",
+    "revision": "e7229f7d33a10e145e109b886d661984201ac3c4",
+    "remote": "ru/ru_RU/irina/medium/MODEL_CARD",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\piper\\MODEL_CARD",
+    "size": 271,
+    "sha256": null
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "remote": "config.json",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\whisper-small\\config.json",
+    "size": 2370,
+    "sha256": null
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "remote": "model.bin",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\whisper-small\\model.bin",
+    "size": 483546902,
+    "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "remote": "tokenizer.json",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\whisper-small\\tokenizer.json",
+    "size": 2203239,
+    "sha256": null
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "remote": "vocabulary.txt",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\whisper-small\\vocabulary.txt",
+    "size": 459861,
+    "sha256": null
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "remote": "README.md",
+    "local": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\work\\models\\whisper-small\\README.md",
+    "size": 1998,
+    "sha256": null
+  }
+]

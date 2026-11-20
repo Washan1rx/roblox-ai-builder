@@ -1,0 +1,28 @@
+[
+  {
+    "name": "2019 Honda Civic Type R",
+    "verts": 62519,
+    "tris": 27281,
+    "dimensions": [
+      8.113960266113281,
+      5.438179969787598,
+      17.518470764160156
+    ],
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "Glassglass0041Mtl",
+      "Puncheffnuminnernalphaalphaitapuncheffnuminnernalphaalphaita0041Mtl",
+      "Puncheffnuminnernaddlightadditapuncheffnuminnernaddlightaddita0041Mtl",
+      "Gomgom0011Mtl",
+      "Bonnetunrefunblend1Mtl",
+      "Bodyunrefunblendbodyunrefunblend0041Mtl",
+      "Bodyunrefunblend005bodyunrefunblend0061Mtl",
+      "Bodyrefunblend005bodyrefunblend0071Mtl"
+    ],
+    "uv": 1
+  }
+]

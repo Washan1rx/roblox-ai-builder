@@ -1,0 +1,90 @@
+{
+  "_id": "66d0dccb3866d4d3087d3a9f",
+  "id": "Comfy-Org/stable-diffusion-1.5",
+  "private": false,
+  "library_name": "diffusion-single-file",
+  "tags": [
+    "diffusion-single-file",
+    "comfyui",
+    "en",
+    "base_model:runwayml/stable-diffusion-v1-5",
+    "base_model:finetune:runwayml/stable-diffusion-v1-5",
+    "license:creativeml-openrail-m",
+    "region:us"
+  ],
+  "downloads": 564590,
+  "likes": 203,
+  "modelId": "Comfy-Org/stable-diffusion-1.5",
+  "author": "Comfy-Org",
+  "sha": "9cfd069101959ca3828bf9c04a4419870832b74f",
+  "lastModified": "2026-08-17T06:14:30Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "creativeml-openrail-m",
+    "language": [
+      "en"
+    ],
+    "tags": [
+      "comfyui",
+      "diffusion-single-file"
+    ],
+    "base_model": [
+      "runwayml/stable-diffusion-v1-5"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "23ce0281a25e06ff0ecfb1bddf1f37874983b75e",
+      "size": 1294
+    },
+    {
+      "rfilename": "interiordesignsuperm_v2.safetensors",
+      "blobId": "22955cd925cbf1fb5db4af53235559cbd65be69a",
+      "size": 2132625644,
+      "lfs": {
+        "sha256": "febd4483167b22ba467689dcc6289e63a6ebf484425be2c0a6e1b1f6ebbd7adf",
+        "size": 2132625644,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "v1-5-pruned-emaonly-fp16.safetensors",
+      "blobId": "2b9f5265289c9cc66100187c4db39636dd376122",
+      "size": 2132696762,
+      "lfs": {
+        "sha256": "e9476a13728cd75d8279f6ec8bad753a66a1957ca375a1464dc63b37db6e3916",
+        "size": 2132696762,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "v1-5-pruned-emaonly.safetensors",
+      "blobId": "b72f1e8260a0b1d4ad3bc9b4b4ffd0ea175e33fb",
+      "size": 4265146304,
+      "lfs": {
+        "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+        "size": 4265146304,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "spaces": [
+    "emanforhelp/model-pulse",
+    "nef7/my-comfyui-workflow",
+    "sangche/bottle",
+    "thamnt/COMFY_WINDOW",
+    "mohamedsobhi777/FramerComfy_Simple_Image2Image_9268381027",
+    "mohamedsobhi777/FramerComfy_Basicflow_3191895845"
+  ],
+  "createdAt": "2024-08-29T20:40:43Z",
+  "usedStorage": 19226186440
+}

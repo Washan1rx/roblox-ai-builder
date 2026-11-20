@@ -1,0 +1,38 @@
+{
+  "scenes": {
+    "1": {
+      "source": {
+        "narration": "Представьте себе мир, где мгновенная связь полностью прекратилась на один день. Люди вдруг осознают ценность тихих разговоров и настоящего присутствия друг с другом.",
+        "image_prompt": "A busy city street with people holding phones but looking at each other and smiling, realistic cinematic photography, vertical composition, no text, no collage"
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    },
+    "2": {
+      "source": {
+        "narration": "Магазины работают без онлайн-заказов, а люди выстраиваются в очереди, чтобы лично обсудить свои потребности. Ощущение живого общения возвращается в повседневную жизнь.",
+        "image_prompt": "A long queue of diverse people in a local market discussing products face to face, realistic cinematic photography, vertical composition, no text, no collage"
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    },
+    "3": {
+      "source": {
+        "narration": "Дети играют на улице без гаджетов и взрослых смотрят старые фильмы в кругу семьи. Тишина заполняет пространство новыми звуками природы и смехом.",
+        "image_prompt": "A family sitting on a park bench watching an old film projector with children playing nearby, realistic cinematic photography, vertical composition, no text, no collage"
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    },
+    "4": {
+      "source": {
+        "narration": "Сотрудники встречаются в офисе за столом, чтобы решить задачи лично и обсудить идеи без экранов. Эффективность работы меняется через честное взаимодействие.",
+        "image_prompt": "Colleagues sitting around a large wooden table discussing documents and ideas without any screens visible, realistic cinematic photography, vertical composition, no text, no collage"
+      }
+    }
+  },
+  "complete": false
+}

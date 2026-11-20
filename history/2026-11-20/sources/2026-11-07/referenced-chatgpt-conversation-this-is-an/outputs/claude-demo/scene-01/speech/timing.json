@@ -1,0 +1,71 @@
+{
+  "duration": 2.7980045351473923,
+  "tts_seconds": 2.8834869000020262,
+  "recognition_seconds": 2.777096999998321,
+  "recognized_text": "Маленький робот потерялся в темном лесу.",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.56,
+      "text": "Маленький"
+    },
+    {
+      "start": 0.56,
+      "end": 0.92,
+      "text": "робот"
+    },
+    {
+      "start": 0.92,
+      "end": 1.5,
+      "text": "потерялся"
+    },
+    {
+      "start": 1.5,
+      "end": 1.58,
+      "text": "в"
+    },
+    {
+      "start": 1.58,
+      "end": 1.98,
+      "text": "темном"
+    },
+    {
+      "start": 1.98,
+      "end": 2.5,
+      "text": "лесу."
+    }
+  ],
+  "asr_words": [
+    {
+      "start": 0.0,
+      "end": 0.56,
+      "text": "Маленький"
+    },
+    {
+      "start": 0.56,
+      "end": 0.92,
+      "text": "робот"
+    },
+    {
+      "start": 0.92,
+      "end": 1.5,
+      "text": "потерялся"
+    },
+    {
+      "start": 1.5,
+      "end": 1.58,
+      "text": "в"
+    },
+    {
+      "start": 1.58,
+      "end": 1.98,
+      "text": "темном"
+    },
+    {
+      "start": 1.98,
+      "end": 2.5,
+      "text": "лесу."
+    }
+  ],
+  "subtitle_method": "source_text_with_approximate_asr_timings"
+}

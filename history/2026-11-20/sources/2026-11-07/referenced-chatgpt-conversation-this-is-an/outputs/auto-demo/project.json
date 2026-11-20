@@ -1,0 +1,20 @@
+{
+  "title": "Как Луна светит ночью",
+  "scenes": [
+    {
+      "narration": "Луна не горит сама, а отражает свет Солнца.",
+      "image_prompt": "A bright moon reflecting sunlight against a dark night sky, realistic cinematic photography, vertical composition, no text, no collage"
+    },
+    {
+      "narration": "Это работает так же, как зеркало в темноте.",
+      "image_prompt": "The surface of the moon acting like a mirror reflecting starlight and sunlight, realistic cinematic photography, vertical composition, no text, no collage"
+    },
+    {
+      "narration": "Без Солнца наша Луна была бы полной тьмой.",
+      "image_prompt": "A dark lunar surface without any reflected light, realistic cinematic photography, vertical composition, no text, no collage"
+    }
+  ],
+  "idea": "Почему Луна светится ночью: короткое объяснение отражённого солнечного света",
+  "target_seconds": 15,
+  "script_model": "qwen3.5:4b"
+}

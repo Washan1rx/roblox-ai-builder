@@ -1,0 +1,26 @@
+{
+  "scenes": {
+    "1": {
+      "source": {
+        "narration": "Маленький робот потерялся в темном лесу.",
+        "image_prompt": "A small robot standing alone in a dark forest at night, surrounded by tall trees with no visible light sources."
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    },
+    "2": {
+      "source": {
+        "narration": "Он нашел светящийся цветок и стал счастлив.",
+        "image_prompt": "A glowing flower emitting soft light illuminating a small robot standing beneath it in a dark forest."
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    }
+  },
+  "complete": true,
+  "duration_seconds": 6.120454,
+  "processing_seconds": 26.47787740000058,
+  "result": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\claude-demo\\short.mp4"
+}

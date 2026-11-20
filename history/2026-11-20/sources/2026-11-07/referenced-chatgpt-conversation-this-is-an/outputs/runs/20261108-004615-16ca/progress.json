@@ -1,0 +1,26 @@
+{
+  "scenes": {
+    "1": {
+      "source": {
+        "narration": "Маленький рыжий кот уверенно шагает по влажной асфальтной дороге в дождливый вечер.",
+        "image_prompt": "A small orange cat walking confidently on a wet asphalt road during a rainy evening, realistic cinematic photography, vertical composition, no text"
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    },
+    "2": {
+      "source": {
+        "narration": "Собака с мокрой шерстью смотрит вверх и ждет своего владельца в темном дворе.",
+        "image_prompt": "A dog with wet fur looking up and waiting for its owner in a dark courtyard, realistic cinematic photography, vertical composition, no text"
+      },
+      "speech": true,
+      "image": true,
+      "clip": true
+    }
+  },
+  "complete": true,
+  "duration_seconds": 11.5,
+  "processing_seconds": 30.55438090000098,
+  "result": "C:\\Users\\vladr\\Documents\\Codex\\2026-11-07\\referenced-chatgpt-conversation-this-is-an\\outputs\\runs\\20261108-004615-16ca\\short.mp4"
+}
