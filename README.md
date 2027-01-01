@@ -12,7 +12,7 @@ Experimental tools for generating Roblox Studio environments and assets through 
 | `npm run build:hypercar` | `hypercar-builder.mjs` | Connects to Roblox Studio and generates a procedural hypercar model. |
 | `npm run check` | Node.js syntax checks | Checks both JavaScript entry points without connecting to Studio. |
 
-The city builder asks for an explicit `YES` confirmation before executing its generation script. The hypercar builder currently runs its generation script after finding a connected Studio session.
+The city and hypercar builders both require an explicit `YES` confirmation. If multiple Studio sessions are connected, each script asks you to select the exact Studio ID. The hypercar builder warns that it replaces existing models with its reserved names.
 
 ## Requirements
 

@@ -9,9 +9,9 @@
     "build:city": "node roblox-ai-builder.mjs",
     "build:hypercar": "node hypercar-builder.mjs",
     "check": "node --check roblox-ai-builder.mjs && node --check hypercar-builder.mjs",
-    "test": "npm run check"
+    "test": "npm run check && node --test"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2"
+    "@modelcontextprotocol/sdk": "^1.32.3"
   }
 }

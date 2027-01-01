@@ -869,20 +869,32 @@ async function main() {
 
   const studios = JSON.parse(raw).studios;
 
-  if (!studios?.length) {
+  if (!Array.isArray(studios) || !studios.length) {
     throw new Error('Open Roblox Studio and enable MCP.');
   }
 
-  console.log('Connected:', studios[0].name);
+  for (const [index, studio] of studios.entries()) {
+    console.log(`${index + 1}. ${studio.name || 'Roblox Studio'} (ID: ${studio.id})`);
+  }
+
+  let selectedStudio = studios[0];
+  if (studios.length > 1) {
+    const requestedId = (await rl.question('Enter the exact Studio ID to use: ')).trim();
+    selectedStudio = studios.find(studio => String(studio.id) === requestedId);
+    if (!selectedStudio) throw new Error('Studio ID not found. Nothing was changed.');
+  }
+
+  console.log('Selected Studio:', selectedStudio.name || selectedStudio.id);
   console.log('Project: LOS SANTOS V7');
+  console.log('This replaces an existing LOS_SANTOS_V7 model and updates Lighting settings.');
   console.log('Cars: 0 | Pedestrians: 0');
 
   const answer = await rl.question(
-    'Generate Los Santos V7? Type YES: '
+    'Continue in this Studio session? Type YES: '
   );
 
   if (answer.trim() !== 'YES') {
-    console.log('Cancelled.');
+    console.log('Cancelled. Nothing was sent to Roblox Studio.');
     return;
   }
 
@@ -891,7 +903,7 @@ async function main() {
   const result = await client.callTool({
     name: 'execute_luau',
     arguments: {
-      studio_id: studios[0].id,
+      studio_id: selectedStudio.id,
       datamodel_type: 'Edit',
       code: LUAU
     }
