@@ -160,18 +160,17 @@ try {
   const confirmation=(await rl.question('Generate the hypercar in this Studio session? Type YES: ')).trim();
   if(confirmation!=='YES') {
     console.log('Cancelled. Nothing was sent to Roblox Studio.');
-    return;
-  }
-
-  const output=await client.callTool({name:'execute_luau',arguments:{
-    studio_id:selectedStudio.id,datamodel_type:'Edit',code:LUAU
-  }});
-  console.log('Studio execution response:', JSON.stringify(output, null, 2));
-  if(output.isError) {
-    console.error('Studio reported an execution error.');
-    process.exitCode=1;
   } else {
-    console.log('MCP request finished. Verify the car in Workspace; a nil response alone does not confirm success.');
+    const output=await client.callTool({name:'execute_luau',arguments:{
+      studio_id:selectedStudio.id,datamodel_type:'Edit',code:LUAU
+    }});
+    console.log('Studio execution response:', JSON.stringify(output, null, 2));
+    if(output.isError) {
+      console.error('Studio reported an execution error.');
+      process.exitCode=1;
+    } else {
+      console.log('MCP request finished. Verify the car in Workspace; a nil response alone does not confirm success.');
+    }
   }
 } catch(err) {
   console.error('Hypercar builder failed:',err.message);
