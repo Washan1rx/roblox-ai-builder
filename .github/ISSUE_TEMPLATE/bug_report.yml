@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a reproducible problem in a repository component
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please search existing issues first. Do not include passwords, tokens, private URLs, or personal data."
+  - type: input
+    id: component
+    attributes:
+      label: Affected component
+      description: Folder, script, or project name
+      placeholder: "e.g. path/to/component"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, software versions, and relevant dependencies
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps another person can follow
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove secrets and personal information before attaching.
+    validations:
+      required: false
