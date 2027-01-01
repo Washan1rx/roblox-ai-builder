@@ -1,6 +1,10 @@
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { join } from 'node:path';
+import { createInterface } from 'node:readline/promises';
+import { stdin, stdout } from 'node:process';
+
+const rl = createInterface({ input: stdin, output: stdout });
 
 const LUAU = String.raw`
 local W=game:GetService("Workspace")
@@ -139,9 +143,28 @@ try {
   }
   const studios=parsed?.studios;
   if(!Array.isArray(studios)||!studios.length) throw new Error('No connected Studio sessions. Check MCP panel and open place in Edit mode.');
-  console.log('Connected to Studio:', studios[0].id);
+
+  for (const [index, studio] of studios.entries()) {
+    console.log(`${index + 1}. ${studio.name || 'Roblox Studio'} (ID: ${studio.id})`);
+  }
+
+  let selectedStudio=studios[0];
+  if(studios.length>1) {
+    const requestedId=(await rl.question('Enter the exact Studio ID to use: ')).trim();
+    selectedStudio=studios.find(studio=>String(studio.id)===requestedId);
+    if(!selectedStudio) throw new Error('Studio ID not found. Nothing was sent to Roblox Studio.');
+  }
+
+  console.log('Selected Studio:',selectedStudio.name || selectedStudio.id);
+  console.log('This replaces existing LOS_SANTOS_HYPERCAR and LOS_SANTOS_SUPERCAR models in Workspace.');
+  const confirmation=(await rl.question('Generate the hypercar in this Studio session? Type YES: ')).trim();
+  if(confirmation!=='YES') {
+    console.log('Cancelled. Nothing was sent to Roblox Studio.');
+    return;
+  }
+
   const output=await client.callTool({name:'execute_luau',arguments:{
-    studio_id:studios[0].id,datamodel_type:'Edit',code:LUAU
+    studio_id:selectedStudio.id,datamodel_type:'Edit',code:LUAU
   }});
   console.log('Studio execution response:', JSON.stringify(output, null, 2));
   if(output.isError) {
@@ -155,4 +178,5 @@ try {
   process.exitCode=1;
 } finally {
   await client.close().catch(()=>{});
+  rl.close();
 }
