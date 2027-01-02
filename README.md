@@ -19,7 +19,7 @@ The city and hypercar builders both require an explicit `YES` confirmation. If m
 - Windows, because the current connection scripts launch `cmd.exe`.
 - Node.js with npm.
 - Roblox Studio installed and open with a place in Edit mode.
-- A Roblox MCP server configured and running locally, with the expected `mcp.bat` launcher available in `%LOCALAPPDATA%\Roblox`.
+- A Roblox MCP server configured and running locally, with the expected `mcp.bat` launcher available in `%LOCALAPPDATA%\\Roblox`.
 - Roblox Studio MCP tools named `list_roblox_studios` and `execute_luau`.
 
 The MCP server setup is external to this repository. This project does not install or configure that server automatically.
@@ -71,4 +71,4 @@ See [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for known limitations and t
 
 ## License
 
-No repository license has been published. All rights are reserved by default; do not assume the code or assets may be reused or redistributed.
+This project is licensed under the [MIT License](LICENSE).
